@@ -1,0 +1,1833 @@
+# syntax rules:
+# #comment
+# key = value
+# key = array(value1, value2, ..., valueN)
+
+# ======================================================================================================================
+# common & global
+# ======================================================================================================================
+
+php.default_lang = ru_RU.UTF8
+header.default_lang = ru
+
+header.greeting_member = Привет, %1%
+
+header.action_signup = Регистрация
+header.action_login = Вход
+header.action_logout = Выйти
+header.action_profile = Профиль
+header.action_playlists = Плэйлисты (%1%)
+header.action_fav_videos = Избранные видео (%1%)
+header.action_fav_albums = Избранные альбомы (%1%)
+header.action_subscriptions = Подписки (%1%)
+header.action_messages = Сообщения (%1%)
+
+header.primary_menu_home = Главная
+header.primary_menu_albums = Альбомы
+header.primary_menu_channels = Каналы
+header.primary_menu_playlists = Плэйлисты
+header.primary_menu_community = Сообщество
+header.secondary_menu_tokens = [count]%1% токенов || //11,//12,//13,//14: %1% токенов || /1: %1% токен || /2,/3,/4: %1% токена[/count]
+
+
+footer.primary_menu_home = Главная
+footer.primary_menu_profile = Профиль
+footer.primary_menu_fav_videos = Избранные видео (%1%)
+footer.primary_menu_fav_albums = Избранные альбомы (%1%)
+footer.primary_menu_signup = Регистрация
+footer.primary_menu_login = Вход
+
+footer.copyright_year = 2005
+footer.copyright_text = Все права защищены.
+footer.site_text = Copyright ©
+
+common_list.link_more_items = Больше (%1%)
+common_list.no_data = Данный список пуст.
+common_list.paginated_postfix = , стр. %1%
+common_list.load_more = Показать еще...
+
+common_forms.file_upload_btn_browse = Выбрать...
+common_forms.file_upload_btn_change = Изменить...
+common_forms.field_select_day = день...
+common_forms.field_select_month = месяц...
+common_forms.field_select_month_values.1 = Январь
+common_forms.field_select_month_values.2 = Февраль
+common_forms.field_select_month_values.3 = Март
+common_forms.field_select_month_values.4 = Апрель
+common_forms.field_select_month_values.5 = Май
+common_forms.field_select_month_values.6 = Июнь
+common_forms.field_select_month_values.7 = Июль
+common_forms.field_select_month_values.8 = Август
+common_forms.field_select_month_values.9 = Сентябрь
+common_forms.field_select_month_values.10 = Октябрь
+common_forms.field_select_month_values.11 = Ноябрь
+common_forms.field_select_month_values.12 = Декабрь
+common_forms.field_select_year = год...
+common_forms.field_select_default = выбрать...
+common_forms.field_captcha = Код защиты
+common_forms.field_captcha_image = Картинка защиты
+common_forms.field_captcha_hint = Пожалуйста, подтвердите, что вы не являетесь автоматической программой.
+common_forms.field_filter_hint = Напишите название, чтобы сократить список
+
+date_format.right_now = сейчас
+date_format.unknown = неизвестно
+
+date_format.long.seconds = [count]%1% секунд || //11,//12,//13,//14: %1% секунд || /1: %1% секунду || /2,/3,/4: %1% секунды[/count] назад
+date_format.long.minutes = [count]%1% минут || //11,//12,//13,//14: %1% минут || /1: %1% минуту || /2,/3,/4: %1% минуты[/count] назад
+date_format.long.hours = [count]%1% часов || //11,//12,//13,//14: %1% часов || /1: %1% час || /2,/3,/4: %1% часа[/count] назад
+date_format.long.days = [count]%1% дней || //11,//12,//13,//14: %1% дней || /1: %1% день || /2,/3,/4: %1% дня[/count] назад
+date_format.long.weeks = [count]%1% недель || //11,//12,//13,//14: %1% недель || /1: %1% неделю || /2,/3,/4: %1% недели[/count] назад
+date_format.long.months = [count]%1% месяцев || //11,//12,//13,//14: %1% месяцев || /1: %1% месяц || /2,/3,/4: %1% месяца[/count] назад
+date_format.long.years = [count]%1% лет || //11,//12,//13,//14: %1% лет || /1: %1% год || /2,/3,/4: %1% года[/count] назад
+
+date_format.short.seconds = [count]%1% секунд || //11,//12,//13,//14: %1% секунд || /1: %1% секунду || /2,/3,/4: %1% секунды[/count]
+date_format.short.minutes = [count]%1% минут || //11,//12,//13,//14: %1% минут || /1: %1% минуту || /2,/3,/4: %1% минуты[/count]
+date_format.short.hours = [count]%1% часов || //11,//12,//13,//14: %1% часов || /1: %1% час || /2,/3,/4: %1% часа[/count]
+date_format.short.days = [count]%1% дней || //11,//12,//13,//14: %1% дней || /1: %1% день || /2,/3,/4: %1% дня[/count]
+date_format.short.weeks = [count]%1% недель || //11,//12,//13,//14: %1% недель || /1: %1% неделю || /2,/3,/4: %1% недели[/count]
+date_format.short.months = [count]%1% месяцев || //11,//12,//13,//14: %1% месяцев || /1: %1% месяц || /2,/3,/4: %1% месяца[/count]
+date_format.short.years = [count]%1% лет || //11,//12,//13,//14: %1% лет || /1: %1% год || /2,/3,/4: %1% года[/count]
+
+search_filtering.title = Настройки поиска
+search_filtering.search_options_text = Поиск текста
+
+search_suggestions.similar_videos = Видео
+search_suggestions.similar_albums = Альбомы
+
+error_404.title = 404 / Страница не найдена
+
+# ======================================================================================================================
+# HTML page titles, descs and keywords, SE optimization
+# ======================================================================================================================
+
+html.default_title = Название сайта по умолчанию
+html.default_description = Описание сайта по умолчанию.
+html.default_keywords = ключевые слова по умолчанию
+
+# %1% - original page title, %2% - page number
+html.default_paginated_title = %1% #%2%
+html.default_paginated_description = %1% страница %2%.
+
+html.index_title = Бесплатные Порно Фильмы Онлайн  - WOW.XXX
+html.index_description =
+html.index_keywords =
+html.index_seo_text = Sample SEO text for showing on index page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.error_404_title = Извините, страница не найдена - WOW.XXX
+html.error_404_description =
+html.error_404_keywords =
+html.error_404_seo_text =
+
+html.email_links_title = Подтверждение по email
+html.email_links_description =
+html.email_links_keywords =
+
+html.payment_links_title = Обработка платежей
+html.payment_links_description =
+html.payment_links_keywords =
+
+html.advanced_search_title = Расширенный поиск
+html.advanced_search_description =
+html.advanced_search_keywords =
+
+# %search_keyword%
+html.search_title = %1% -  Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.search_description =
+html.search_keywords =
+html.search_seo_text = Sample SEO text for showing on %search_keyword% search page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.latest_videos_title = Новые Порно Фильмы Онлайн - WOW.XXX
+html.latest_videos_description =
+html.latest_videos_keywords =
+html.latest_videos_seo_text =
+
+html.top_rated_videos_keywords =
+html.top_rated_videos_seo_text =
+
+html.most_popular_videos_keywords =
+html.most_popular_videos_seo_text =
+
+html.private_videos_title = Личные видео
+html.private_videos_description =
+html.private_videos_keywords =
+html.private_videos_seo_text =
+
+html.premium_videos_title = Премиум видео
+html.premium_videos_description =
+html.premium_videos_keywords =
+html.premium_videos_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.videos_by_tag_title = Видео с тэгом %tag%
+html.videos_by_tag_description =
+html.videos_by_tag_keywords = %synonyms%
+html.videos_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_category_keywords = %synonyms%
+html.videos_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_model_keywords = %alias%, %categories_as_string%
+html.videos_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %group_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_sponsor_keywords = %categories_as_string%
+html.videos_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %today_videos%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_channel_title = Видео из канала %title%
+html.videos_by_channel_description = %description%
+html.videos_by_channel_keywords = %categories_as_string%
+html.videos_by_channel_seo_text = Sample SEO text for showing on %title% channel page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %duration%, %rating%, %rating_amount%, %video_viewed%, %post_date%, %username%, %release_year%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%, %dvd_as_string%
+html.video_details_title = [%1%] - %2%. Бесплатные Порно Фильмы  - WOW.XXX
+html.video_details_description = Полный порно фильм с участием %1%. Разрешение: 4К HD. Дата выпуска: %m% %d%, %y%.
+html.video_details_keywords = %categories_as_string%, %models_as_string%
+
+html.albums_title = Альбомы
+html.albums_description =
+html.albums_keywords =
+html.albums_seo_text =
+
+html.top_rated_albums_title = Топовые альбомы
+html.top_rated_albums_description =
+html.top_rated_albums_keywords =
+html.top_rated_albums_seo_text =
+
+html.most_popular_albums_title = Популярные альбомы
+html.most_popular_albums_description =
+html.most_popular_albums_keywords =
+html.most_popular_albums_seo_text =
+
+html.private_albums_title = Личные альбомы
+html.private_albums_description =
+html.private_albums_keywords =
+html.private_albums_seo_text =
+
+html.premium_albums_title = Премиум альбомы
+html.premium_albums_description =
+html.premium_albums_keywords =
+html.premium_albums_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.albums_by_tag_title = Альбомы с тэгом %tag%
+html.albums_by_tag_description =
+html.albums_by_tag_keywords = %synonyms%
+html.albums_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_category_title = Альбомы из категории %title%
+html.albums_by_category_description = %description%
+html.albums_by_category_keywords = %synonyms%
+html.albums_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_model_title = Альбомы с моделью %title%
+html.albums_by_model_description = %description%
+html.albums_by_model_keywords = %alias%, %categories_as_string%
+html.albums_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_sponsor_title = Альбомы от %title%
+html.albums_by_sponsor_description = %description%
+html.albums_by_sponsor_keywords = %categories_as_string%
+html.albums_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %photos_amount%, %rating%, %rating_amount%, %album_viewed%, %post_date%, %username%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%
+html.album_details_title = %title%
+html.album_details_description = %description%
+html.album_details_keywords = %categories_as_string%, %models_as_string%
+
+html.categories_videos_title = Порно Категории. Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.categories_videos_description =
+html.categories_videos_keywords =
+html.categories_videos_seo_text =
+
+html.categories_albums_title = Категории альбомов
+html.categories_albums_description =
+html.categories_albums_keywords =
+html.categories_albums_seo_text =
+
+html.sponsors_videos_keywords =
+html.sponsors_videos_seo_text =
+
+html.sponsors_albums_title = Сайты с альбомами
+html.sponsors_albums_description =
+html.sponsors_albums_keywords =
+html.sponsors_albums_seo_text =
+
+html.models_videos_keywords =
+html.models_videos_seo_text =
+
+html.models_albums_title = Модели альбомов
+html.models_albums_description =
+html.models_albums_keywords =
+html.models_albums_seo_text =
+
+html.tags_videos_title = Тэги видео
+html.tags_videos_description =
+html.tags_videos_keywords =
+html.tags_videos_seo_text =
+
+html.tags_albums_title = Тэги альбомов
+html.tags_albums_description =
+html.tags_albums_keywords =
+html.tags_albums_seo_text =
+
+html.channels_title = Каналы видео
+html.channels_description =
+html.channels_keywords =
+html.channels_seo_text =
+
+html.playlists_title = Плэйлисты
+html.playlists_description =
+html.playlists_keywords =
+html.playlists_seo_text =
+
+# %title%, %description%, %total_videos%, %rating%, %rating_amount%, %playlist_viewed%, %added_date%, %username%
+# %tags_as_string%, %categories_as_string%
+html.playlist_details_title = %title%
+html.playlist_details_description = %description%
+html.playlist_details_keywords = %categories_as_string%
+
+html.community_title = Сообщество
+html.community_description =
+html.community_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_profile_title = Профиль пользователя %display_name%
+html.memberzone_member_profile_description =
+html.memberzone_member_profile_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_videos_title = Видео пользователя %display_name%
+html.memberzone_member_videos_description =
+html.memberzone_member_videos_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_albums_title = Альбомы пользователя %display_name%
+html.memberzone_member_albums_description =
+html.memberzone_member_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_friends_title = Друзья пользователя %display_name%
+html.memberzone_member_friends_description =
+html.memberzone_member_friends_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_videos_title = Избранные видео пользователя %display_name%
+html.memberzone_member_fav_videos_description =
+html.memberzone_member_fav_videos_keywords =
+
+# %username%, %display_name%, %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_member_fav_videos_playlist_title = Плэйлист пользователя %display_name%: %title%
+html.memberzone_member_fav_videos_playlist_description =
+html.memberzone_member_fav_videos_playlist_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_albums_title = Избранные альбомы пользователя %display_name%
+html.memberzone_member_fav_albums_description =
+html.memberzone_member_fav_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_playlists_title = Плэйлисты пользователя %display_name%
+html.memberzone_member_playlists_description =
+html.memberzone_member_playlists_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_channels_title = Каналы пользователя %display_name%
+html.memberzone_member_channels_description =
+html.memberzone_member_channels_keywords =
+
+html.memberzone_my_profile_title = Мой профиль
+html.memberzone_my_profile_description =
+html.memberzone_my_profile_keywords =
+
+html.memberzone_my_videos_title = Мои видео
+html.memberzone_my_videos_description =
+html.memberzone_my_videos_keywords =
+
+html.memberzone_my_albums_title = Мои альбомы
+html.memberzone_my_albums_description =
+html.memberzone_my_albums_keywords =
+
+html.memberzone_my_friends_title = Мои друзья
+html.memberzone_my_friends_description =
+html.memberzone_my_friends_keywords =
+
+html.memberzone_my_fav_videos_title = Мои избранные видео
+html.memberzone_my_fav_videos_description =
+html.memberzone_my_fav_videos_keywords =
+
+# %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_my_fav_videos_playlist_title = Мой плэйлист: %title%
+html.memberzone_my_fav_videos_playlist_description =
+html.memberzone_my_fav_videos_playlist_keywords =
+
+html.memberzone_my_fav_albums_title = Мои избранные альбомы
+html.memberzone_my_fav_albums_description =
+html.memberzone_my_fav_albums_keywords =
+
+html.memberzone_my_playlists_title = Мои плэйлисты
+html.memberzone_my_playlists_description =
+html.memberzone_my_playlists_keywords =
+
+html.memberzone_my_channels_title = Мои каналы
+html.memberzone_my_channels_description =
+html.memberzone_my_channels_keywords =
+
+html.memberzone_my_channel_title = Управление каналами
+html.memberzone_my_channel_description =
+html.memberzone_my_channel_keywords =
+
+html.memberzone_my_subscriptions_title = Мои подписки
+html.memberzone_my_subscriptions_description =
+html.memberzone_my_subscriptions_keywords =
+
+html.memberzone_my_purchases_title = Мои покупки
+html.memberzone_my_purchases_description =
+html.memberzone_my_purchases_keywords =
+
+html.memberzone_my_video_upload_title = Загружайте Ваше Видео - WOW.XXX
+html.memberzone_my_video_upload_description =
+html.memberzone_my_video_upload_keywords =
+
+html.memberzone_my_album_upload_title = Управление фотографиями
+html.memberzone_my_album_upload_description =
+html.memberzone_my_album_upload_keywords =
+
+html.memberzone_my_messages_title = Мои сообщения
+html.memberzone_my_messages_description =
+html.memberzone_my_messages_keywords =
+
+# %display_name%
+html.memberzone_my_conversation_title = Переписка с %display_name%
+html.memberzone_my_conversation_description =
+html.memberzone_my_conversation_keywords =
+
+html.static_html_title.terms = Условия Пользования Сайтом - WOW.XXX
+html.static_html_description.terms =
+html.static_html_keywords.terms =
+
+html.static_html_title.dmca = DMCA. Бесплатные Порно Фильмы - WOW.XXX
+html.static_html_description.dmca =
+html.static_html_keywords.dmca =
+
+html.static_html_title.2257 = 18 Заявление USC 2257. Бесплатные Порно Фильмы - WOW.XXX
+html.static_html_description.2257 =
+html.static_html_keywords.2257 =
+
+# ======================================================================================================================
+# Pagination
+# ======================================================================================================================
+
+pagination.prev_page = Назад
+pagination.next_page = Вперед
+pagination.jump_left = ...
+pagination.jump_right = ...
+
+# ======================================================================================================================
+# Videos
+# ======================================================================================================================
+
+videos.list_title_error_404 = Топовые видео за сегодня
+
+videos.list_title_by_sorting.rating = Топовые видео
+videos.list_title_by_sorting.rating_month = Топовые видео за месяц
+videos.list_title_by_sorting.rating_week = Топовые видео за неделю
+videos.list_title_by_sorting.rating_today = Топовые видео за сегодня
+videos.list_title_by_sorting.video_viewed = Популярные видео
+videos.list_title_by_sorting.video_viewed_month = Популярные видео за месяц
+videos.list_title_by_sorting.video_viewed_week = Популярные видео за неделю
+videos.list_title_by_sorting.video_viewed_today = Популярные видео за сегодня
+videos.list_title_by_sorting.duration = Длительные видео
+videos.list_title_by_sorting.most_commented = Комментируемые видео
+videos.list_title_by_sorting.most_favourited = Избранные видео
+
+videos.list_title_by_tag.post_date = Новые видео с тэгом %1%
+videos.list_title_by_tag.rating = Топовые видео с тэгом %1%
+videos.list_title_by_tag.video_viewed = Популярные видео с тэгом %1%
+videos.list_title_by_tag.duration = Длительные видео с тэгом %1%
+videos.list_title_by_tag.most_commented = Комментируемые видео с тэгом %1%
+videos.list_title_by_tag.most_favourited = Избранные видео с тэгом %1%
+
+videos.list_title_by_category.duration = Длительные видео из категории %1%
+videos.list_title_by_category.most_commented = Комментируемые видео из категории %1%
+videos.list_title_by_category.most_favourited = Избранные видео из категории %1%
+
+videos.list_title_by_categories.post_date = Новые видео из категорий %1%
+videos.list_title_by_categories.rating = Топовые видео из категорий %1%
+videos.list_title_by_categories.video_viewed = Популярные видео из категорий %1%
+videos.list_title_by_categories.duration = Длительные видео из категорий %1%
+videos.list_title_by_categories.most_commented = Комментируемые видео из категорий %1%
+videos.list_title_by_categories.most_favourited = Избранные видео из категорий %1%
+
+videos.list_title_by_model.duration = Длительные видео с моделью %1%
+videos.list_title_by_model.most_commented = Комментируемые видео с моделью %1%
+videos.list_title_by_model.most_favourited = Избранные видео с моделью %1%
+
+videos.list_title_by_sponsor.duration = Длительные видео от %1%
+videos.list_title_by_sponsor.most_commented = Комментируемые видео от %1%
+videos.list_title_by_sponsor.most_favourited = Избранные видео от %1%
+
+videos.list_title_by_channel.post_date = Новые видео из канала %1%
+videos.list_title_by_channel.rating = Топовые видео из канала %1%
+videos.list_title_by_channel.video_viewed = Популярные видео из канала %1%
+videos.list_title_by_channel.duration = Длительные видео из канала %1%
+videos.list_title_by_channel.most_commented = Комментируемые видео из канала %1%
+videos.list_title_by_channel.most_favourited = Избранные видео из канала %1%
+
+videos.list_title_private.post_date = Новые личные видео
+videos.list_title_private.rating = Топовые личные видео
+videos.list_title_private.video_viewed = Популярные личные видео
+videos.list_title_private.duration = Длительные личные видео
+videos.list_title_private.most_commented = Комментируемые личные видео
+videos.list_title_private.most_favourited = Избранные личные видео
+
+videos.list_title_premium.post_date = Новые премиум видео
+videos.list_title_premium.rating = Топовые премиум видео
+videos.list_title_premium.video_viewed = Популярные премиум видео
+videos.list_title_premium.duration = Длительные премиум видео
+videos.list_title_premium.most_commented = Комментируемые премиум видео
+videos.list_title_premium.most_favourited = Избранные премиум видео
+
+videos.list_title_by_search.duration = Длительные видео по запросу: %1%
+videos.list_title_by_search.most_commented = Комментируемые видео по запросу: %1%
+videos.list_title_by_search.most_favourited = Избранные видео по запросу: %1%
+
+videos.list_sorting.duration = Длительные
+videos.list_sorting.most_commented = Комментируемые
+videos.list_sorting.most_favourited = Избранные
+
+
+videos.list_sorting_private. = Все видео
+videos.list_sorting_private.all = Все видео
+videos.list_sorting_private.0 = Публичные
+videos.list_sorting_private.1 = Личные
+videos.list_sorting_private.2 = Премиум
+
+videos.list_label_disabled = Неактивное
+videos.list_label_error = Ошибка
+videos.list_label_processing = В обработке...
+videos.list_label_private = Личное
+videos.list_label_premium = Премиум
+videos.list_label_see_more_favourites = Данный список пуст. Переключите группу закладок, чтобы увидеть видео из другой группы закладок.
+
+videos.list_action_add_to_favourites.0 = В избранные
+videos.list_action_add_to_favourites.1 = Смотреть позже
+videos.list_action_delete = Удалить
+videos.list_action_edit = Измен.
+videos.list_action_delete_confirm_favourites = Пожалуйста, подтвердите удаление видео "%1%" из ваших закладок.
+videos.list_action_delete_confirm_channel = Пожалуйста, подтвердите удаление видео "%1%" из вашего канала.
+videos.list_action_delete_confirm_uploaded = Пожалуйста, подтвердите удаление видео "%1%" с нашего сайта.
+videos.list_action_select_all = Выбрать все
+videos.list_action_delete_selected = Удалить выбранные
+videos.list_action_delete_selected_confirm_favourites = Пожалуйста, подтвердите удаление [count]%1% видео[/count] из ваших закладок.
+videos.list_action_delete_selected_confirm_channel = Пожалуйста, подтвердите удаление [count]%1% видео[/count] из вашего канала.
+videos.list_action_delete_selected_confirm_uploaded = Пожалуйста, подтвердите удаление [count]%1% видео[/count] с нашего сайта.
+videos.list_action_move_to_playlist = Переместить в плэйлист...
+videos.list_action_edit_playlist = Изменить плэйлист...
+videos.list_action_delete_playlist = Удалить плэйлист
+videos.list_action_delete_playlist_confirm = Пожалуйста, подтвердите удаление плэйлиста "%1%".
+videos.list_action_upload_channel = Загрузить видео...
+videos.list_action_edit_channel = Изменить канал...
+videos.list_action_delete_channel = Удалить канал
+videos.list_action_delete_channel_confirm = Пожалуйста, подтвердите удаление канала "%1%".
+
+videos.list_switch_videos = Видео
+videos.list_switch_albums = Альбомы
+videos.list_switch_favourites.0 = Избранные
+videos.list_switch_favourites.1 = Смотреть позже
+
+videos.video_player_limit_over_member = Вы превысили допустимое количество просмотров.
+videos.video_player_limit_over_guest = Вы превысили допустимое количество просмотров. Зарегистрированные пользователи сайта не имеют ограничений. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Залогиньтесь в личную зону</a> или <a href="%SIGNUP%" data-fancybox="ajax">зарегистрируйтесь</a> бесплатно.
+videos.video_player_not_allowed = Вы не имеете доступа к этому видео.
+videos.video_player_guest.private = Это личное видео пользователя %MEMBER%. Только зарегистрированные пользователи сайта могут иметь доступ к личным видео. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Залогиньтесь в личную зону</a> или <a href="%SIGNUP%" data-fancybox="ajax">зарегистрируйтесь</a> бесплатно.
+videos.video_player_guest.premium = Это премиум видео пользователя %MEMBER%. Только зарегистрированные пользователи сайта могут иметь доступ к премиум видео. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Залогиньтесь в личную зону</a> или <a href="%SIGNUP%" data-fancybox="ajax">зарегистрируйтесь</a> бесплатно.
+videos.video_player_tokens_not_enough.private = Это личное видео пользователя %MEMBER%. Вы можете купить доступ к этому видео за <em>%TOKENS_COST%</em> токенов. <br/><br/> Сейчас у вас есть <em>%TOKENS_AVAILABLE%</em> токенов. <br/> Вам не хватает еще <em>%TOKENS_LEFT%</em> токенов.
+videos.video_player_tokens_not_enough.premium = Это премиум видео пользователя %MEMBER%. Вы можете купить доступ к этому видео за <em>%TOKENS_COST%</em> токенов. <br/><br/> Сейчас у вас есть <em>%TOKENS_AVAILABLE%</em> токенов. <br/> Вам не хватает еще <em>%TOKENS_LEFT%</em> токенов.
+videos.video_player_tokens_purchase.private = Это личное видео пользователя %MEMBER%. Вы можете купить доступ к этому видео за <em>%TOKENS_COST%</em> токенов. <br/><br/> Сейчас у вас есть <em>%TOKENS_AVAILABLE%</em> токенов. <br/> Пожалуйста, подтвердите, что вы хотите потратить <em>%TOKENS_COST%</em> токенов на это видео.
+videos.video_player_tokens_purchase.premium = Это премиум видео пользователя %MEMBER%. Вы можете купить доступ к этому видео за <em>%TOKENS_COST%</em> токенов. <br/><br/> Сейчас у вас есть <em>%TOKENS_AVAILABLE%</em> токенов. <br/> Пожалуйста, подтвердите, что вы хотите потратить <em>%TOKENS_COST%</em> токенов на это видео.
+videos.video_player_premium_required.private = Это личное видео пользователя %MEMBER%. Только <a href="%UPGRADE%" data-fancybox="ajax">премиум</a> пользователи имеют доступ к личным видео.
+videos.video_player_premium_required.premium = Это премиум видео пользователя %MEMBER%. Только <a href="%UPGRADE%" data-fancybox="ajax">премиум</a> пользователи имеют доступ к премиум видео.
+videos.video_player_friend_required = Это личное видео пользователя %MEMBER%. Только друзья пользователя <a href="%PROFILE%">%MEMBER%</a> имеют доступ к личным видео.
+videos.video_player_tokens_btn_spend = Потратить %TOKENS_COST% токенов на это видео
+videos.video_player_tokens_btn_buy = Купить больше токенов
+videos.video_player_premium_btn_buy = Стать премиум пользователем
+videos.video_player_flash_required = Для работы страницы требуется Adobe Flash Player
+
+videos.video_details_rate_like = Мне нравится
+videos.video_details_rate_dislike = Мне не нравится
+videos.video_details_rate_not_allowed = Вы не можете голосовать за это видео
+videos.video_details_rating_votes = ([count]%1% голосов || //11,//12,//13,//14: %1% голосов || /1: %1% голос || /2,/3,/4: %1% голоса[/count])
+videos.video_details_rating_message_success = Спасибо!
+videos.video_details_rating_message_error = IP уже голосовал
+videos.video_details_tab_video_info = Информация
+videos.video_details_tab_report_error = Пожаловаться
+videos.video_details_tab_screenshots = Скриншоты
+videos.video_details_tab_share = Поделиться
+videos.video_details_tab_comments = Комментарии (%1%)
+videos.video_details_action_add_to_favourites.0 = В избранные
+videos.video_details_action_add_to_favourites.1 = Смотреть позже
+videos.video_details_action_add_to_playlist = Добавить в "%1%"
+videos.video_details_action_add_to_new_playlist = Добавить в новый плэйлист...
+videos.video_details_action_delete_from_favourites = [x]
+videos.video_details_label_description = Описание
+videos.video_details_label_duration = Длительность
+videos.video_details_label_added_date = Добавлено
+videos.video_details_label_tags = Тэги
+videos.video_details_label_channel = Канал
+videos.video_details_field_flag_action = Пожаловаться на видео
+videos.video_details_field_flag_action_flags.flag_inappropriate_video = Неподходящее
+videos.video_details_field_flag_action_flags.flag_error_video = Ошибка (нет изображения или звука)
+videos.video_details_field_flag_action_flags.flag_copyrighted_video = Нарушение авторского права
+videos.video_details_field_flag_action_flags.flag_other_video = Другое
+videos.video_details_field_flag_reason = Причина (необязательно)
+videos.video_details_btn_send_flag = Отправить
+videos.video_details_field_link = Ссылка на это видео
+videos.video_details_field_bbcode = BB код
+videos.video_details_field_embed = Embed код
+videos.video_details_field_embed_private = Embed коды недоступны для личных или премиум видео
+videos.video_details_field_embed_size = Размер embed
+videos.video_details_label_embed_size_custom = Свой
+videos.video_details_label_embed_size_size = Размер
+videos.video_details_success_message_flag = Спасибо! Мы благодарны за вашу помощь.
+
+videos.related_videos_title_default = Похожие видео
+videos.related_videos_title_by_model = Еще видео с %1%
+videos.related_videos_title_by_models = Еще видео с %1% и %2%
+videos.related_videos_title_by_sponsor = Еще видео от %1%
+
+# ======================================================================================================================
+# Albums
+# ======================================================================================================================
+
+albums.list_title_error_404 = Топовые альбомы за сегодня
+
+albums.list_title_by_sorting.post_date = Новые альбомы
+albums.list_title_by_sorting.rating = Топовые альбомы
+albums.list_title_by_sorting.rating_month = Топовые альбомы за месяц
+albums.list_title_by_sorting.rating_week = Топовые альбомы за неделю
+albums.list_title_by_sorting.rating_today = Топовые альбомы за сегодня
+albums.list_title_by_sorting.album_viewed = Популярные альбомы
+albums.list_title_by_sorting.album_viewed_month = Популярные альбомы за месяц
+albums.list_title_by_sorting.album_viewed_week = Популярные альбомы за неделю
+albums.list_title_by_sorting.album_viewed_today = Популярные альбомы за сегодня
+albums.list_title_by_sorting.most_commented = Комментируемые альбомы
+albums.list_title_by_sorting.most_favourited = Избранные альбомы
+
+albums.list_title_by_tag.post_date = Новые альбомы с тэгом %1%
+albums.list_title_by_tag.rating = Топовые альбомы с тэгом %1%
+albums.list_title_by_tag.album_viewed = Популярные альбомы с тэгом %1%
+albums.list_title_by_tag.most_commented = Комментируемые альбомы с тэгом %1%
+albums.list_title_by_tag.most_favourited = Избранные альбомы с тэгом %1%
+
+albums.list_title_by_category.post_date = Новые альбомы из категории %1%
+albums.list_title_by_category.rating = Топовые альбомы из категории %1%
+albums.list_title_by_category.album_viewed = Популярные альбомы из категории %1%
+albums.list_title_by_category.most_commented = Комментируемые альбомы из категории %1%
+albums.list_title_by_category.most_favourited = Избранные альбомы из категории %1%
+
+albums.list_title_by_categories.post_date = Новые альбомы из категорий %1%
+albums.list_title_by_categories.rating = Топовые альбомы из категорий %1%
+albums.list_title_by_categories.album_viewed = Популярные альбомы из категорий %1%
+albums.list_title_by_categories.most_commented = Комментируемые альбомы из категорий %1%
+albums.list_title_by_categories.most_favourited = Избранные альбомы из категорий %1%
+
+albums.list_title_by_model.post_date = Новые альбомы с моделью %1%
+albums.list_title_by_model.rating = Топовые альбомы с моделью %1%
+albums.list_title_by_model.album_viewed = Популярные альбомы с моделью %1%
+albums.list_title_by_model.most_commented = Комментируемые альбомы с моделью %1%
+albums.list_title_by_model.most_favourited = Избранные альбомы с моделью %1%
+
+albums.list_title_by_sponsor.post_date = Новые альбомы от %1%
+albums.list_title_by_sponsor.rating = Топовые альбомы от %1%
+albums.list_title_by_sponsor.album_viewed = Популярные альбомы от %1%
+albums.list_title_by_sponsor.most_commented = Комментируемые альбомы от %1%
+albums.list_title_by_sponsor.most_favourited = Избранные альбомы от %1%
+
+albums.list_title_private.post_date = Новые личные альбомы
+albums.list_title_private.rating = Топовые личные альбомы
+albums.list_title_private.album_viewed = Популярные личные альбомы
+albums.list_title_private.most_commented = Комментируемые личные альбомы
+albums.list_title_private.most_favourited = Избранные личные альбомы
+
+albums.list_title_premium.post_date = Новые премиум альбомы
+albums.list_title_premium.rating = Топовые премиум альбомы
+albums.list_title_premium.album_viewed = Популярные премиум альбомы
+albums.list_title_premium.most_commented = Комментируемые премиум альбомы
+albums.list_title_premium.most_favourited = Избранные премиум альбомы
+
+albums.list_title_by_search.relevance = Поиск альбомов по запросу: %1%
+albums.list_title_by_search.post_date = Новые альбомы по запросу: %1%
+albums.list_title_by_search.rating = Топовые альбомы по запросу: %1%
+albums.list_title_by_search.album_viewed = Популярные альбомы по запросу: %1%
+albums.list_title_by_search.most_commented = Комментируемые альбомы по запросу: %1%
+albums.list_title_by_search.most_favourited = Избранные альбомы по запросу: %1%
+
+albums.list_sorting.post_date = Новые
+albums.list_sorting.rating = Топовые
+albums.list_sorting.rating_month = Топовые
+albums.list_sorting.rating_week = Топовые
+albums.list_sorting.rating_today = Топовые
+albums.list_sorting.album_viewed = Популярные
+albums.list_sorting.album_viewed_month = Популярные
+albums.list_sorting.album_viewed_week = Популярные
+albums.list_sorting.album_viewed_today = Популярные
+albums.list_sorting.most_commented = Комментируемые
+albums.list_sorting.most_favourited = Избранные
+albums.list_sorting.relevance = Релевантные
+
+albums.list_sorting_period.rating = За все время
+albums.list_sorting_period.rating_month = За месяц
+albums.list_sorting_period.rating_week = За неделю
+albums.list_sorting_period.rating_today = За сегодня
+albums.list_sorting_period.album_viewed = За все время
+albums.list_sorting_period.album_viewed_month = За месяц
+albums.list_sorting_period.album_viewed_week = За неделю
+albums.list_sorting_period.album_viewed_today = За сегодня
+
+albums.list_sorting_private. = Все альбомы
+albums.list_sorting_private.all = Все альбомы
+albums.list_sorting_private.0 = Публичные
+albums.list_sorting_private.1 = Личные
+albums.list_sorting_private.2 = Премиум
+
+albums.list_label_disabled = Неактивный
+albums.list_label_error = Ошибка
+albums.list_label_processing = В обработке...
+albums.list_label_photos = [count]%1% фотографий || //11,//12,//13,//14: %1% фотографий || /1: %1% фотография || /2,/3,/4: %1% фотографии[/count]
+albums.list_label_private = Личный
+albums.list_label_premium = Премиум
+albums.list_label_see_more_favourites = Данный список пуст. Переключите группу закладок, чтобы увидеть альбомы из другой группы закладок.
+
+albums.list_action_add_to_favourites.0 = В избранные
+albums.list_action_add_to_favourites.1 = Смотреть позже
+albums.list_action_delete = Удалить
+albums.list_action_edit = Измен.
+albums.list_action_delete_confirm_favourites = Пожалуйста, подтвердите удаление альбома "%1%" из ваших закладок.
+albums.list_action_delete_confirm_uploaded = Пожалуйста, подтвердите удаление альбома "%1%" с нашего сайта.
+albums.list_action_select_all = Выбрать все
+albums.list_action_delete_selected = Удалить выбранные
+albums.list_action_delete_selected_confirm_favourites = Пожалуйста, подтвердите удаление [count]%1% альбомов || //11: %1% альбомов || /1: %1% альбома[/count] из ваших закладок.
+albums.list_action_delete_selected_confirm_uploaded = Пожалуйста, подтвердите удаление [count]%1% альбомов || //11: %1% альбомов || /1: %1% альбома[/count] с нашего сайта.
+
+albums.list_switch_videos = Видео
+albums.list_switch_albums = Альбомы
+albums.list_switch_favourites.0 = Избранные
+albums.list_switch_favourites.1 = Смотреть позже
+
+albums.album_images_limit_over_member = Вы превысили допустимое количество просмотров.
+albums.album_images_limit_over_guest = Вы превысили допустимое количество просмотров. Зарегистрированные пользователи сайта не имеют ограничений. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Залогиньтесь в личную зону</a> или <a href="%SIGNUP%" data-fancybox="ajax">зарегистрируйтесь</a> бесплатно.
+albums.album_images_not_allowed = Вы не имеете доступа к этому альбому.
+albums.album_images_guest.private = Это личный альбом пользователя %MEMBER%. Только зарегистрированные пользователи сайта могут иметь доступ к личным альбомам. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Залогиньтесь в личную зону</a> или <a href="%SIGNUP%" data-fancybox="ajax">зарегистрируйтесь</a> бесплатно.
+albums.album_images_guest.premium = Это премиум альбом пользователя %MEMBER%. Только зарегистрированные пользователи сайта могут иметь доступ к премиум альбомам. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Залогиньтесь в личную зону</a> или <a href="%SIGNUP%" data-fancybox="ajax">зарегистрируйтесь</a> бесплатно.
+albums.album_images_tokens_not_enough.private = Это личный альбом пользователя %MEMBER%. Вы можете купить доступ к этому альбому за <em>%TOKENS_COST%</em> токенов. <br/><br/> Сейчас у вас есть <em>%TOKENS_AVAILABLE%</em> токенов. <br/> Вам не хватает еще <em>%TOKENS_LEFT%</em> токенов.
+albums.album_images_tokens_not_enough.premium = Это премиум альбом пользователя %MEMBER%. Вы можете купить доступ к этому альбому за <em>%TOKENS_COST%</em> токенов. <br/><br/> Сейчас у вас есть <em>%TOKENS_AVAILABLE%</em> токенов. <br/> Вам не хватает еще <em>%TOKENS_LEFT%</em> токенов.
+albums.album_images_tokens_purchase.private = Это личный альбом пользователя %MEMBER%. Вы можете купить доступ к этому альбому за <em>%TOKENS_COST%</em> токенов. <br/><br/> Сейчас у вас есть <em>%TOKENS_AVAILABLE%</em> токенов. <br/> Пожалуйста, подтвердите, что вы хотите потратить <em>%TOKENS_COST%</em> токенов на этот альбом.
+albums.album_images_tokens_purchase.premium = Это премиум альбом пользователя %MEMBER%. Вы можете купить доступ к этому альбому за <em>%TOKENS_COST%</em> токенов. <br/><br/> Сейчас у вас есть <em>%TOKENS_AVAILABLE%</em> токенов. <br/> Пожалуйста, подтвердите, что вы хотите потратить <em>%TOKENS_COST%</em> токенов на этот альбом.
+albums.album_images_premium_required.private = Это личный альбом пользователя %MEMBER%. Только <a href="%UPGRADE%" data-fancybox="ajax">премиум</a> пользователи имеют доступ к личным альбомам.
+albums.album_images_premium_required.premium = Это премиум альбом пользователя %MEMBER%. Только <a href="%UPGRADE%" data-fancybox="ajax">премиум</a> пользователи имеют доступ к премиум альбомам.
+albums.album_images_friend_required = Это личный альбом пользователя %MEMBER%. Только друзья пользователя <a href="%PROFILE%">%MEMBER%</a> имеют доступ к личным альбомам.
+albums.album_images_tokens_btn_spend = Потратить %TOKENS_COST% токенов на этот альбом
+albums.album_images_tokens_btn_buy = Купить больше токенов
+albums.album_images_premium_btn_buy = Стать премиум пользователем
+
+albums.album_details_rate_like = Мне нравится
+albums.album_details_rate_dislike = Мне не нравится
+albums.album_details_rate_not_allowed = Вы не можете голосовать за этот альбом
+albums.album_details_rating_votes = ([count]%1% голосов || //11,//12,//13,//14: %1% голосов || /1: %1% голос || /2,/3,/4: %1% голоса[/count])
+albums.album_details_rating_message_success = Спасибо!
+albums.album_details_rating_message_error = IP уже голосовал
+albums.album_details_tab_album_info = Информация
+albums.album_details_tab_report_error = Пожаловаться
+albums.album_details_tab_share = Поделиться
+albums.album_details_tab_comments = Комментарии (%1%)
+albums.album_details_action_add_to_favourites.0 = В избранные
+albums.album_details_action_add_to_favourites.1 = Смотреть позже
+albums.album_details_action_delete_from_favourites = [x]
+albums.album_details_label_description = Описание
+albums.album_details_label_images = Фотографий
+albums.album_details_label_views = Просмотров
+albums.album_details_label_added_date = Добавлен
+albums.album_details_label_added_by = Пользователь
+albums.album_details_label_sponsor = Спонсор
+albums.album_details_label_categories = Категории
+albums.album_details_label_tags = Тэги
+albums.album_details_label_models = Модели
+albums.album_details_field_flag_action = Пожаловаться на альбом
+albums.album_details_field_flag_action_flags.flag_inappropriate_album = Неподходящий
+albums.album_details_field_flag_action_flags.flag_error_album = Ошибка
+albums.album_details_field_flag_action_flags.flag_copyrighted_album = Нарушение авторского права
+albums.album_details_field_flag_action_flags.flag_other_album = Другое
+albums.album_details_field_flag_reason = Причина (необязательно)
+albums.album_details_btn_send_flag = Отправить
+albums.album_details_field_link = Ссылка на этот альбом
+albums.album_details_field_bbcode = BB код
+albums.album_details_success_message_flag = Спасибо! Мы благодарны за вашу помощь.
+
+albums.related_albums_title_default = Похожие альбомы
+albums.related_albums_title_by_model = Еще альбомы с %1%
+albums.related_albums_title_by_models = Еще альбомы с %1% и %2%
+albums.related_albums_title_by_sponsor = Еще альбомы от %1%
+
+# ======================================================================================================================
+# Categories
+# ======================================================================================================================
+
+categories.list_title_by_sorting.avg_videos_popularity = Популярные категории
+categories.list_title_by_sorting.avg_albums_popularity = Популярные категории
+categories.list_title_by_sorting.avg_videos_rating = Топовые категории
+categories.list_title_by_sorting.avg_albums_rating = Топовые категории
+categories.list_title_by_sorting.total_videos = Категории где больше видео
+categories.list_title_by_sorting.total_albums = Категории где больше альбомов
+
+categories.list_sorting.title = По алфавиту
+categories.list_sorting.avg_videos_popularity = Популярные
+categories.list_sorting.avg_albums_popularity = Популярные
+categories.list_sorting.avg_videos_rating = Топовые
+categories.list_sorting.avg_albums_rating = Топовые
+categories.list_sorting.total_videos = Больше видео
+categories.list_sorting.total_albums = Больше альбомов
+
+categories.list_switch_videos = Видео
+categories.list_switch_albums = Альбомы
+categories.list_label_videos = [count]%1% видео[/count]
+categories.list_label_albums = [count]%1% альбомов || //11,//12,//13,//14: %1% альбомов || /1: %1% альбом || /2,/3,/4: %1% альбома[/count]
+categories.list_label_no_image = нет аватара
+
+
+# ======================================================================================================================
+# Sponsors
+# ======================================================================================================================
+
+sponsors.list_title_by_sorting.cs_viewed = Популярные сайты
+sponsors.list_title_by_sorting.avg_videos_popularity = Популярные сайты
+sponsors.list_title_by_sorting.avg_albums_popularity = Популярные сайты
+sponsors.list_title_by_sorting.avg_videos_rating = Топовые сайты
+sponsors.list_title_by_sorting.avg_albums_rating = Топовые сайты
+sponsors.list_title_by_sorting.total_albums = Сайты где больше альбомов
+
+sponsors.list_sorting.cs_viewed = Популярные
+sponsors.list_sorting.avg_videos_popularity = Популярные
+sponsors.list_sorting.avg_albums_popularity = Популярные
+sponsors.list_sorting.rating = Топовые
+sponsors.list_sorting.avg_albums_rating = Топовые
+sponsors.list_sorting.total_albums = Больше альбомов
+
+sponsors.list_switch_videos = Видео
+sponsors.list_switch_albums = Альбомы
+sponsors.list_label_videos = [count]%1% видео[/count]
+sponsors.list_label_albums = [count]%1% альбомов || //11,//12,//13,//14: %1% альбомов || /1: %1% альбом || /2,/3,/4: %1% альбома[/count]
+sponsors.list_label_no_image = нет аватара
+
+
+sponsors.info_title = %1%
+sponsors.info_criteria1 = Качество контента
+sponsors.info_criteria2 = Количество контента
+sponsors.info_criteria3 = Оригинальность
+sponsors.info_criteria4 = Рейтинг обзоров
+sponsors.info_link = Посетить сайт спонсора
+sponsors.info_no_description = Нет описания
+sponsors.info_no_image = нет аватара
+sponsors.info_action_subscribe = Подписаться
+sponsors.info_action_unsubscribe = Отписаться
+
+# ======================================================================================================================
+# Channels
+# ======================================================================================================================
+
+channels.list_title_by_sorting.title = Каналы по алфавиту
+channels.list_title_by_sorting.dvd_viewed = Популярные каналы
+channels.list_title_by_sorting.avg_videos_popularity = Популярные каналы
+channels.list_title_by_sorting.rating = Топовые каналы
+channels.list_title_by_sorting.avg_videos_rating = Топовые каналы
+channels.list_title_by_sorting.total_videos = Каналы где больше видео
+
+channels.list_sorting.title = По алфавиту
+channels.list_sorting.dvd_viewed = Популярные
+channels.list_sorting.avg_videos_popularity = Популярные
+channels.list_sorting.rating = Топовые
+channels.list_sorting.avg_videos_rating = Топовые
+channels.list_sorting.total_videos = Больше видео
+
+channels.list_label_videos = [count]%1% видео[/count]
+channels.list_label_no_image = нет аватара
+channels.list_action_edit = Измен.
+channels.list_action_delete = Удалить
+channels.list_action_delete_confirm = Пожалуйста, подтвердите удаление канала "%1%" с нашего сайта.
+channels.list_action_select_all = Выбрать все
+channels.list_action_delete_selected = Удалить выбранные
+channels.list_action_delete_selected_confirm = Пожалуйста, подтвердите удаление [count]%1% каналов || //11: %1% каналов || /1: %1% канала[/count] с нашего сайта.
+channels.list_action_create_channel = Новый канал...
+
+channels.info_title = %1%
+channels.info_no_description = Нет описания
+channels.info_no_image = нет аватара
+channels.info_owner = %1%
+channels.info_website = Сайт канала
+channels.info_action_subscribe = Подписаться
+channels.info_action_unsubscribe = Отписаться
+channels.info_action_upload = Загрузить видео в канал
+channels.info_action_upload_friends = Только друзья пользователя %1% могут загружать видео в этот канал
+
+# ======================================================================================================================
+# Models
+# ======================================================================================================================
+
+models.list_title_by_sorting.avg_albums_popularity = Популярные модели
+models.list_title_by_sorting.rating = Топовые модели
+models.list_title_by_sorting.avg_videos_rating = Топовые модели
+models.list_title_by_sorting.avg_albums_rating = Топовые модели
+models.list_title_by_sorting.total_albums = Модели где больше альбомов
+
+models.list_title_by_section_sorting.model_viewed = Популярные модели на "%1%"
+models.list_title_by_section_sorting.avg_videos_popularity = Популярные модели на "%1%"
+models.list_title_by_section_sorting.avg_albums_popularity = Популярные модели на "%1%"
+models.list_title_by_section_sorting.rating = Топовые модели на "%1%"
+models.list_title_by_section_sorting.avg_videos_rating = Топовые модели на "%1%"
+models.list_title_by_section_sorting.avg_albums_rating = Топовые модели на "%1%"
+models.list_title_by_section_sorting.total_albums = Модели на "%1%" где больше альбомов
+
+models.list_sorting.avg_albums_popularity = Популярные
+models.list_sorting.avg_albums_rating = Топовые
+models.list_sorting.total_albums = Больше альбомов
+
+models.list_switch_videos = Видео
+models.list_switch_albums = Альбомы
+models.list_label_videos = [count]%1% видео[/count]
+models.list_label_albums = [count]%1% альбомов || //11,//12,//13,//14: %1% альбомов || /1: %1% альбом || /2,/3,/4: %1% альбома[/count]
+
+
+models.alphabet_title = Модели А-Я
+models.alphabet_letters = array(А,Б,В,Г,Д,Е,Ё,Ж,З,И,Й,К,Л,М,Н,О,П,Р,С,Т,У,Ф,Х,Ц,Ч,Ш,Щ,Э,Ю,Я)
+
+models.info_title = %1%
+models.info_line2 = Город
+models.info_line3 = Возраст
+models.info_line4 = Рост
+models.info_line5 = Вес
+models.info_website = Сайт модели
+models.info_na = нет данных
+models.info_no_description = Нет описания
+models.info_no_image = нет аватара
+models.info_action_subscribe = Подписаться
+models.info_action_unsubscribe = Отписаться
+
+# ======================================================================================================================
+# Tags
+# ======================================================================================================================
+
+tags.list_switch_videos = Видео
+tags.list_switch_albums = Альбомы
+tags.list_title = Тэги
+tags.alphabet_letters = array(#,А,Б,В,Г,Д,Е,Ё,Ж,З,И,Й,К,Л,М,Н,О,П,Р,С,Т,У,Ф,Х,Ц,Ч,Ш,Щ,Э,Ю,Я)
+tags.label_all_tags = Показать все тэги
+
+# ======================================================================================================================
+# Comments
+# ======================================================================================================================
+
+comments.action_edit = Редактировать
+comments.label_anonymous_user = Аноним
+comments.label_comment_deleted = Этот комментарий был удален.
+
+comments.edit_popup_title = Редактировать комментарий
+comments.btn_add_comment = Добавить комментарий
+comments.btn_send = Отправить
+comments.field_comments = Комментарии
+comments.field_comments_hint_count = [count]%1% комментариев || //11,//12,//13,//14: %1% комментариев || /1: %1% комментарий || /2,/3,/4: %1% комментария || 0: Вы будете первым![/count]
+comments.field_comments_hint_not_allowed = Вы не можете оставлять комментарии
+comments.field_anonymous_name = Ваше имя
+comments.field_anonymous_name_hint = введите имя, если хотите персонифицировать свой комментарий
+comments.field_comment = Комментарий
+comments.success_message = Спасибо! Ваш комментарий отправлен на проверку.
+
+# ======================================================================================================================
+# Playlists
+# ======================================================================================================================
+
+playlists.list_title_by_sorting.last_content_date = Недавно обновленные плэйлисты
+playlists.list_title_by_sorting.rating = Топовые плэйлисты
+playlists.list_title_by_sorting.playlist_viewed = Популярные плэйлисты
+playlists.list_title_by_sorting.total_videos = Плэйлисты где больше видео
+playlists.list_title_by_sorting.most_commented = Комментируемые плэйлисты
+
+playlists.list_sorting.last_content_date = Недавно обновленные
+playlists.list_sorting.rating = Топовые
+playlists.list_sorting.playlist_viewed = Популярные
+playlists.list_sorting.total_videos = Больше видео
+playlists.list_sorting.most_commented = Комментируемые
+
+playlists.list_sorting_private. = Все плэйлисты
+playlists.list_sorting_private.all = Все плэйлисты
+playlists.list_sorting_private.0 = Публичные
+playlists.list_sorting_private.1 = Личные
+
+playlists.list_label_private = Личный
+playlists.list_label_disabled = Неактивный
+playlists.list_label_no_videos = Нет видео
+playlists.list_label_videos = [count]%1% видео[/count]
+playlists.list_action_edit = Измен.
+playlists.list_action_delete = Удалить
+playlists.list_action_delete_confirm = Пожалуйста, подтвердите удаление плэйлиста "%1%" с нашего сайта.
+playlists.list_action_select_all = Выбрать все
+playlists.list_action_delete_selected = Удалить выбранные
+playlists.list_action_delete_selected_confirm = Пожалуйста, подтвердите удаление [count]%1% плэйлистов || //11: %1% плэйлистов || /1: %1% плэйлиста[/count] с нашего сайта.
+playlists.list_action_create_playlist = Новый плэйлист...
+
+playlists.playlist_details_rate_like = Мне нравится
+playlists.playlist_details_rate_dislike = Мне не нравится
+playlists.playlist_details_rating_votes = ([count]%1% голосов || //11,//12,//13,//14: %1% голосов || /1: %1% голос || /2,/3,/4: %1% голоса[/count])
+playlists.playlist_details_rating_message_success = Спасибо!
+playlists.playlist_details_rating_message_error = IP уже голосовал
+playlists.playlist_details_tab_playlist_info = Информация
+playlists.playlist_details_tab_share = Поделиться
+playlists.playlist_details_tab_comments = Комментарии (%1%)
+playlists.playlist_details_action_subscribe = Подписаться
+playlists.playlist_details_action_unsubscribe = Отписаться
+playlists.playlist_details_label_no_videos = В этом плэйлисте пока нет видео.
+playlists.playlist_details_label_loading = Загрузка видео...
+playlists.playlist_details_label_description = Описание
+playlists.playlist_details_label_videos = Видео
+playlists.playlist_details_label_views = Просмотров
+playlists.playlist_details_label_content_date = Обновлен
+playlists.playlist_details_label_added_by = Пользователь
+playlists.playlist_details_label_categories = Категории
+playlists.playlist_details_label_tags = Тэги
+playlists.playlist_details_field_link = Ссылка на этот плэйлист
+playlists.playlist_details_field_bbcode = BB код
+
+# ======================================================================================================================
+# Subscriptions
+# ======================================================================================================================
+
+subscriptions.list_action_delete = Отписаться
+subscriptions.list_action_delete_confirm = Пожалуйста, подтвердите отказ от подписки на "%1%".
+subscriptions.list_action_select_all = Выбрать все
+subscriptions.list_action_delete_selected = Отписаться от выбранных
+subscriptions.list_action_delete_selected_confirm = Пожалуйста, подтвердите отказ от подписки на [count]%1% объектов || //11,//12,//13,//14: %1% объектов || /1: %1% объект || /2,/3,/4: %1% объекта[/count].
+
+# ======================================================================================================================
+# Memberzone
+# ======================================================================================================================
+
+memberzone.no_avatar = нет фото
+memberzone.search_members_title = Найти друзей
+memberzone.search_members_label_country = Страна
+memberzone.search_members_label_city = Город
+memberzone.search_members_age = Возраст
+memberzone.search_members_age_interval = -
+memberzone.search_members_label_only_with_avatar = Только с фото
+memberzone.search_members_btn_search = Искать
+memberzone.latest_comments_title = Последние комментарии
+
+memberzone.list_title_by_sorting.added_date = Новые пользователи
+memberzone.list_title_by_sorting.display_name = Пользователи по алфавиту
+memberzone.list_title_by_sorting.profile_viewed = Популярные пользователи
+memberzone.list_title_by_sorting.video_viewed = Пользователи с популярным контентом
+memberzone.list_title_by_sorting.activity = Наиболее активные пользователи
+
+memberzone.list_sorting.added_date = Новые
+memberzone.list_sorting.display_name = По алфавиту
+memberzone.list_sorting.profile_viewed = Популярные
+memberzone.list_sorting.video_viewed = Популярный контент
+memberzone.list_sorting.activity = Активные
+
+memberzone.list_label_new_messages = новые сообщения
+memberzone.list_action_delete = Удалить
+memberzone.list_action_delete_confirm = Пожалуйста, подтвердите удаление пользователя %1% из вашего круга друзей.
+memberzone.list_action_select_all = Выбрать всех
+memberzone.list_action_delete_selected = Удалить выбранных
+memberzone.list_action_delete_selected_confirm = Пожалуйста, подтвердите удаление [count]%1% пользователей || //11: %1% пользователей || /1: %1% пользователя[/count] из вашего круга друзей.
+
+memberzone.member_menu_title = Меню пользователя
+memberzone.member_menu_title_own = Мое меню
+memberzone.member_menu_profile = Обзор профиля
+memberzone.member_menu_purchases = Покупки
+memberzone.member_menu_videos = Видео
+memberzone.member_menu_albums = Альбомы
+memberzone.member_menu_friends = Друзья
+memberzone.member_menu_fav_videos.0 = Избранные видео
+memberzone.member_menu_fav_videos.1 = Видео для будущего просмотра
+memberzone.member_menu_fav_albums.0 = Избранные альбомы
+memberzone.member_menu_fav_albums.1 = Альбомы для будущего просмотра
+memberzone.member_menu_playlists = Плэйлисты
+memberzone.member_menu_channels = Каналы
+memberzone.member_menu_subscriptions = Подписки
+memberzone.member_menu_messages = Сообщения
+memberzone.member_menu_many_items = 99+
+
+memberzone.profile_member_title = %1% - Профиль
+memberzone.profile_member_fav_videos.0 = %1% - Избранные видео (%2%)
+memberzone.profile_member_fav_videos.1 = %1% - Видео для будущего просмотра (%2%)
+memberzone.profile_member_playlist_videos = %1% - Плэйлист <a href="%PLAYLIST%">%3%</a> (%2%)
+memberzone.profile_member_fav_albums.0 = %1% - Избранные альбомы (%2%)
+memberzone.profile_member_fav_albums.1 = %1% - Альбомы для будущего просмотра (%2%)
+memberzone.profile_member_videos = %1% - Видео (%2%)
+memberzone.profile_member_videos_public = %1% - Публичные видео (%2%)
+memberzone.profile_member_videos_private = %1% - Личные видео (%2%)
+memberzone.profile_member_videos_premium = %1% - Премиум видео (%2%)
+memberzone.profile_member_albums = %1% - Альбомы (%2%)
+memberzone.profile_member_albums_public = %1% - Публичные альбомы (%2%)
+memberzone.profile_member_albums_private = %1% - Личные альбомы (%2%)
+memberzone.profile_member_albums_premium = %1% - Премиум альбомы (%2%)
+memberzone.profile_member_friends = %1% - Друзья (%2%)
+memberzone.profile_member_playlists = %1% - Плэйлисты (%2%)
+memberzone.profile_member_channels = %1% - Каналы (%2%)
+
+memberzone.profile_member_label_unknown = нет данных
+memberzone.profile_member_label_country = Страна
+memberzone.profile_member_label_city = Город
+memberzone.profile_member_label_age = Возраст
+memberzone.profile_member_label_gender = Пол
+memberzone.profile_member_label_gender_values.0 = нет данных
+memberzone.profile_member_label_gender_values.1 = Мужской
+memberzone.profile_member_label_gender_values.2 = Женский
+memberzone.profile_member_label_relationship_status = Семейное положение
+memberzone.profile_member_label_relationship_status_values.0 = нет данных
+memberzone.profile_member_label_relationship_status_values.1 = Свободен / Свободна
+memberzone.profile_member_label_relationship_status_values.2 = Женат / Замужем
+memberzone.profile_member_label_relationship_status_values.3 = Открыт(а)
+memberzone.profile_member_label_relationship_status_values.4 = Разведен(а)
+memberzone.profile_member_label_relationship_status_values.5 = Вдовец / Вдова
+memberzone.profile_member_label_orientation = Ориентация
+memberzone.profile_member_label_orientation_values.0 = нет данных
+memberzone.profile_member_label_orientation_values.1 = Не уверен(а)
+memberzone.profile_member_label_orientation_values.2 = Нормальная
+memberzone.profile_member_label_orientation_values.3 = Гей
+memberzone.profile_member_label_orientation_values.4 = Лесби
+memberzone.profile_member_label_orientation_values.5 = Бисексуал(ка)
+memberzone.profile_member_label_joined = Присоединился
+memberzone.profile_member_label_content = Добавил
+memberzone.profile_member_label_favourites = Избранные
+memberzone.profile_member_label_n_videos = [count]%1% видео[/count]
+memberzone.profile_member_label_n_albums = [count]%1% альбомов || //11,//12,//13,//14: %1% альбомов || /1: %1% альбом || /2,/3,/4: %1% альбома[/count]
+memberzone.profile_member_label_n_channels = [count]%1% каналов || //11,//12,//13,//14: %1% каналов || /1: %1% канал || /2,/3,/4: %1% канала[/count]
+memberzone.profile_member_label_n_playlists = [count]%1% плэйлистов || //11,//12,//13,//14: %1% плэйлистов || /1: %1% плэйлист || /2,/3,/4: %1% плэйлиста[/count]
+memberzone.profile_member_label_n_nothing = ничего
+memberzone.profile_member_label_about_me = Обо мне
+
+memberzone.profile_member_action_subscribe = Подписаться
+memberzone.profile_member_action_unsubscribe = Отписаться
+memberzone.profile_member_action_send_message = Сообщение...
+memberzone.profile_member_action_add_to_friends = Подружиться...
+memberzone.profile_member_action_edit = Изменить...
+memberzone.profile_member_action_edit_personal = Профиль
+memberzone.profile_member_action_edit_password = Пароль
+memberzone.profile_member_action_edit_email = Email
+memberzone.profile_member_action_delete_profile = Удалить профиль
+
+memberzone.profile_my_title = Мой профиль
+memberzone.profile_my_fav_videos.0 = Мои избранные видео (%2%)
+memberzone.profile_my_fav_videos.1 = Мои видео для будущего просмотра (%2%)
+memberzone.profile_my_playlist_videos = Мой плэйлист <a href="%PLAYLIST%">%3%</a> (%2%)
+memberzone.profile_my_fav_albums.0 = Мои избранные альбомы (%2%)
+memberzone.profile_my_fav_albums.1 = Мои альбомы для будущего просмотра (%2%)
+memberzone.profile_my_videos = Мои видео (%2%)
+memberzone.profile_my_videos_public = Мои публичные видео (%2%)
+memberzone.profile_my_videos_private = Мои личные видео (%2%)
+memberzone.profile_my_videos_premium = Мои премиум видео (%2%)
+memberzone.profile_my_albums = Мои альбомы (%2%)
+memberzone.profile_my_albums_public = Мои публичные альбомы (%2%)
+memberzone.profile_my_albums_private = Мои личные альбомы (%2%)
+memberzone.profile_my_albums_premium = Мои премиум альбомы (%2%)
+memberzone.profile_my_friends = Мои друзья (%2%)
+memberzone.profile_my_playlists = Мои плэйлисты (%2%)
+memberzone.profile_my_playlists_public = Мои публичные плэйлисты (%2%)
+memberzone.profile_my_playlists_private = Мои личные плэйлисты (%2%)
+memberzone.profile_my_channels = Мои каналы (%2%)
+memberzone.profile_my_channel_videos = <a href="%CHANNELS%">Мои каналы</a> / Редактирование канала - <a href="%CHANNEL%">%3%</a> (%2%)
+memberzone.profile_my_subscriptions = Мои подписки (%2%)
+memberzone.profile_my_videos_from_subscriptions = Видео из моих подписок (%2%)
+memberzone.profile_my_albums_from_subscriptions = Альбомы из моих подписок (%2%)
+memberzone.profile_my_purchased_videos = Мои купленные видео (%2%)
+memberzone.profile_my_purchased_albums = Мои купленные альбомы (%2%)
+memberzone.profile_my_messages = Мои сообщения (%2%)
+memberzone.profile_my_conversation = Переписка с <a href="%PROFILE%">%3%</a>
+
+memberzone.access_packages.free = Спасибо, я хочу бесплатный доступ
+
+memberzone.messages_deleted = Это сообщение было удалено.
+memberzone.messages_unread = (не прочитано)
+memberzone.messages_no_data = Сообщений нет.
+memberzone.messages_system_types_received.1 = Пользователь %1% приглашает вас в свой круг друзей.
+memberzone.messages_system_types_received.2 = Пользователь %1% отклонил ваше приглашение.
+memberzone.messages_system_types_received.3 = Пользователь %1% удалил вас из круга друзей.
+memberzone.messages_system_types_received.4 = Пользователь %1% принял ваше приглашение и был добавлен в ваш круг друзей.
+memberzone.messages_system_types_sent.1 = Вы пригласили пользователя %2% в ваш круг друзей.
+memberzone.messages_system_types_sent.2 = Вы отклонили приглашение пользователя %2%.
+memberzone.messages_system_types_sent.3 = Вы удалили пользователя %2% из вашего круга друзей.
+memberzone.messages_system_types_sent.4 = Вы приняли приглашение пользователя %2% и были добавлены в его круг друзей.
+memberzone.messages_action_edit = Опции...
+memberzone.messages_action_edit_delete = Удалить переписку
+memberzone.messages_action_edit_delete_confirm = Пожалуйста, подтвердите удаление всей переписки с пользователем %1%.
+memberzone.messages_action_edit_ignore = Игнорировать
+memberzone.messages_action_edit_ignore_confirm = Пожалуйста, подтвердите что вы хотите игнорировать пользователя %1%. Вы больше не сможете получать сообщения от этого пользователя.
+
+memberzone.send_message_popup_title = Отправить сообщение пользователю %1%
+memberzone.add_to_friends_popup_title = Пригласить пользователя %1% в ваш круг друзей
+memberzone.field_message = Сообщение
+memberzone.field_invitation = Сообщение
+memberzone.field_invitation_hint = текст приглашения (необязательно)
+memberzone.btn_send = Отправить
+memberzone.btn_invite = Отправить
+memberzone.btn_confirm = Согласиться
+memberzone.btn_reject = Отклонить
+memberzone.btn_delete = Удалить
+memberzone.btn_delete_confirm = Пожалуйста, подтвердите удаление пользователя %1% из вашего круга друзей.
+
+memberzone.info_friend = Пользователь %1% в вашем кругу друзей.
+memberzone.info_friend_invitation_sent = Пользователю %1% отправлено приглашение в ваш круг друзей.
+memberzone.info_friend_invitation_received = Пользователь %1% приглашает вас в свой круг друзей.
+
+# ======================================================================================================================
+# Forms
+# ======================================================================================================================
+
+signup.title = Регистрация
+signup.sub_title_account = Данные профиля
+signup.sub_title_premium = Выберите пакет доступа
+signup.sub_title_personal = Персональные данные
+signup.field_username = Имя пользователя
+signup.field_username_hint = ваш логин, вы можете использовать свой email здесь
+signup.field_password = Пароль
+signup.field_password_hint = не менее 5 символов
+signup.field_password2 = Подтверждение пароля
+signup.field_password2_hint = повторите ввод пароля
+signup.field_email = Email
+signup.field_email_hint = будет использоваться для восстановления доступа
+signup.field_email_hint2 = будет использоваться в качестве логина
+signup.field_access_code = Код доступа
+signup.field_display_name = Ник
+signup.field_display_name_hint = другие пользователи будут видеть только его
+signup.field_avatar = Фото
+signup.field_avatar_hint = минимальный размер: %1%
+signup.field_country = Страна
+signup.field_city = Город
+signup.field_gender = Пол
+signup.field_gender_values.1 = Мужской
+signup.field_gender_values.2 = Женский
+signup.field_relationship_status = Семейное положение
+signup.field_relationship_status_values.1 = Свободен / Свободна
+signup.field_relationship_status_values.2 = Женат / Замужем
+signup.field_relationship_status_values.3 = Открыт(а)
+signup.field_relationship_status_values.4 = Разведен(а)
+signup.field_relationship_status_values.5 = Вдовец / Вдова
+signup.field_birth_date = День рождения
+signup.btn_signup = Зарегистрироваться
+signup.success_message_active_member = Спасибо! Вы стали активным пользователем нашего сайта.
+signup.success_message_premium_member = Спасибо! Вы стали премиум пользователем нашего сайта.
+signup.success_message_not_confirmed_member = Спасибо! Вы находитесь всего в одном шаге от того, чтобы стать активным пользователем нашего сайта. Инструкции по активации вашего профиля высланы на ваш email. Пожалуйста, следуйте инструкциям, которые вы найдете в письме. Если письмо не пришло по каким-либо причинам, свяжитесь с нами.
+
+login.title = Вход
+login.field_username = Имя пользователя
+login.field_username_hint = введите ваш логин
+login.field_password = Пароль
+login.field_remember_me = запомнить меня
+login.btn_log_in = Войти
+login.link_join_now = Нет профиля? Присоединяйтесь бесплатно!
+login.link_reset_password = Забыли пароль?
+login.link_resend_confirmation = Не получили email для активации?
+login.error_message_only_for_members = Эта возможность доступна только для зарегистрированных пользователей нашего сайта.
+
+reset_password.title = Сброс пароля
+reset_password.field_email = Email
+reset_password.field_email_hint = укажите email, который вы указали при регистрации
+reset_password.btn_reset_password = Сбросить
+reset_password.success_message = Спасибо! Новый пароль выслан на ваш email. Пожалуйста, следуйте инструкциям, которые вы найдете в письме. Если письмо не пришло по каким-либо причинам, свяжитесь с нами.
+
+resend_confirmation.title = Активация профиля по email
+resend_confirmation.field_email = Email
+resend_confirmation.field_email_hint = укажите email, который вы указали при регистрации
+resend_confirmation.btn_resend_confirmation = Выслать инструкции
+resend_confirmation.success_message = Спасибо! Инструкции по активации вашего профиля высланы на ваш email. Пожалуйста, следуйте инструкциям, которые вы найдете в письме. Если письмо не пришло по каким-либо причинам, свяжитесь с нами.
+
+upgrade.title = Пакет премиум доступа
+upgrade.success_message_active_member = Спасибо! Ваша транзакция успешно обработана.
+upgrade.success_message_premium_member = Спасибо! Ваша транзакция успешно обработана. Вы стали премиум пользователем нашего сайта.
+upgrade.btn_purchase = Купить
+
+feedback.title = Обратная связь
+feedback.field_message = Ваше сообщение
+feedback.field_message_hint = вы можете высказать впечатления о нашем сайте, а также сообщить об ошибках
+feedback.field_email = Email
+feedback.field_email_hint_optional = укажите свой email, если ожидаете ответа от нас
+feedback.field_email_hint_required = укажите свой email
+feedback.field_custom1 = Дополнительное поле 1
+feedback.field_custom1_hint = подсказка
+feedback.field_custom2 = Дополнительное поле 2
+feedback.field_custom2_hint = подсказка
+feedback.field_custom3 = Дополнительное поле 3
+feedback.field_custom3_hint = подсказка
+feedback.field_custom4 = Дополнительное поле 4
+feedback.field_custom4_hint = подсказка
+feedback.field_custom5 = Дополнительное поле 5
+feedback.field_custom5_hint = подсказка
+feedback.btn_send = Отправить
+feedback.success_message = Спасибо! Мы ценим ваше мнение и ответим в ближайшее время.
+
+edit_playlist.title_create_playlist = Новый плэйлист
+edit_playlist.title_edit_playlist = Редактирование плэйлиста
+edit_playlist.field_title = Название
+edit_playlist.field_description = Описание
+edit_playlist.field_category = Категория
+edit_playlist.field_categories = Категории
+edit_playlist.field_categories_hint = вы можете выбрать не более %1% категорий
+edit_playlist.field_tags = Тэги
+edit_playlist.field_tags_hint = тэги должны быть разделены запятыми
+edit_playlist.field_is_private = Область видимости
+edit_playlist.field_is_private_values.0 = Публичный, доступен всем
+edit_playlist.field_is_private_values.1 = Личный, только для вас
+edit_playlist.btn_create_playlist = Создать
+edit_playlist.btn_edit_playlist = Сохранить
+edit_playlist.success_message = Данные плэйлиста "%1%" изменены.
+edit_playlist.success_message_create = Плэйлист "%1%" создан.
+
+select_playlist.title = Выбор плэйлиста
+select_playlist.label_new_playlist = Новый плэйлист...
+select_playlist.label_private = Личный
+select_playlist.label_public = Публичный
+select_playlist.label_videos = [count]%1% видео[/count]
+select_playlist.btn_select = Выбрать
+
+edit_channel.title_create_channel = Новый канал
+edit_channel.title_edit_channel = Редактирование канала
+edit_channel.field_title = Название
+edit_channel.field_description = Описание
+edit_channel.field_cover1_front = Скриншот 1
+edit_channel.field_cover1_front_hint = для списка, минимум %1%
+edit_channel.field_cover2_front = Скриншот 2
+edit_channel.field_cover2_front_hint = для страницы просмотра, минимум %1%
+edit_channel.field_category = Категория
+edit_channel.field_categories = Категории
+edit_channel.field_categories_hint = вы можете выбрать не более %1% категорий
+edit_channel.field_tags = Тэги
+edit_channel.field_tags_hint = тэги должны быть разделены запятыми
+edit_channel.field_website = Сайт канала
+edit_channel.field_website_hint = ссылка на сайт канала
+edit_channel.field_is_video_upload_allowed = Кто может добавлять видео в этот канал
+edit_channel.field_is_video_upload_allowed_values.0 = Все
+edit_channel.field_is_video_upload_allowed_values.1 = Только ваши друзья
+edit_channel.field_is_video_upload_allowed_values.2 = Только вы
+edit_channel.btn_create_channel = Создать
+edit_channel.btn_edit_channel = Сохранить
+edit_channel.success_message = Данные канала "%1%" изменены.
+edit_channel.success_message_create = Канал "%1%" создан.
+
+edit_profile.title_edit_profile = Редактирование профиля
+edit_profile.title_edit_password = Изменение пароля
+edit_profile.title_edit_email = Изменение email
+edit_profile.sub_title_display = Отображение профиля
+edit_profile.sub_title_more = Больше о вас
+edit_profile.field_old_password = Текущий пароль
+edit_profile.field_old_email = Текущий email
+edit_profile.field_email = Новый email
+edit_profile.field_password = Новый пароль
+edit_profile.field_password_hint = не менее 5 символов
+edit_profile.field_password2 = Подтверждение нового пароля
+edit_profile.field_password2_hint = повторите ввод пароля
+edit_profile.field_display_name = Ник
+edit_profile.field_display_name_hint = как другие пользователи будут вас видеть
+edit_profile.field_avatar = Фото
+edit_profile.field_avatar_hint = минимальный размер: %1%
+edit_profile.field_country = Страна
+edit_profile.field_city = Город
+edit_profile.field_gender = Пол
+edit_profile.field_gender_values.1 = Мужской
+edit_profile.field_gender_values.2 = Женский
+edit_profile.field_relationship_status = Семейное положение
+edit_profile.field_relationship_status_values.1 = Свободен / Свободна
+edit_profile.field_relationship_status_values.2 = Женат / Замужем
+edit_profile.field_relationship_status_values.3 = Открыт(а)
+edit_profile.field_relationship_status_values.4 = Разведен(а)
+edit_profile.field_relationship_status_values.5 = Вдовец / Вдова
+edit_profile.field_orientation = Ориентация
+edit_profile.field_orientation_values.1 = Не уверен(а)
+edit_profile.field_orientation_values.2 = Нормальная
+edit_profile.field_orientation_values.3 = Гей
+edit_profile.field_orientation_values.4 = Лесби
+edit_profile.field_orientation_values.5 = Бисексуал(ка)
+edit_profile.field_birth_date = День рождения
+edit_profile.field_about_me = Напишите что-нибудь о себе
+edit_profile.btn_change = Изменить
+edit_profile.success_message_changed_profile = Данные вашего профиля изменены.
+edit_profile.success_message_changed_password = Ваш пароль изменен.
+edit_profile.success_message_changed_email = Ваш email изменен.
+edit_profile.success_message_changed_email_confirm = Инструкции по активации изменения email высланы на ваш новый email. Пожалуйста, следуйте инструкциям, которые вы найдете в письме. Если письмо не пришло по каким-либо причинам, свяжитесь с нами.
+
+delete_profile.title = Удаление профиля
+delete_profile.field_reason = Причина
+delete_profile.field_reason_hint = пожалуйста, скажите почему вы хотите удалить свой профиль
+delete_profile.btn_request = Отправить запрос
+delete_profile.success_message_submitted_request = Запрос на удаление профиля отправлен. Просим обратить внимание, что профили удаляются вручную администрацией сайта.
+
+email_links.title_confirm_signup = Активация профиля
+email_links.title_confirm_reset_password = Изменение пароля
+email_links.title_confirm_unblock = Разблокировка профиля
+email_links.title_confirm_change_email = Изменение email
+email_links.message_confirm_signup_successful = Спасибо! Ваш профиль активирован. Вы стали активным пользователем нашего сайта.
+email_links.message_confirm_reset_password_successful = Спасибо! Ваш пароль изменен. Теперь вы можете использовать новый пароль.
+email_links.message_confirm_unblock_successful = Спасибо! Ваш профиль разблокирован.
+email_links.message_confirm_email_change_successful = Спасибо! Ваш email изменен.
+email_links.message_confirm_error = Вы используете неправильную ссылку подтверждения. Возможно, вы пытаетесь использовать ее повторно? Пожалуйста, свяжитесь с нами.
+
+billing_links.title_payment_successful = Успешный платеж
+billing_links.title_payment_failed = Отклоненный платеж
+billing_links.message_payment_successful = Спасибо! Ваш платеж обработан.
+billing_links.message_payment_failed = К сожалению наш процессор оплаты не смог обработать вашу транзакцию. Пожалуйста, свяжитесь с нами.
+
+edit_video.title_upload_step1 = <a href="%VIDEOS%">Мои видео</a> / Загрузка видео
+edit_video.title_upload_channel_step1 = <a href="%CHANNEL%">%1%</a> / Загрузка видео
+edit_video.title_edit = <a href="%VIDEOS%">Мои видео</a> / Редактирование видео - <a href="%VIDEO%">%1%</a>
+edit_video.sub_title_upload = Загрузка видеофайла
+edit_video.sub_title_info = Информация о видео
+edit_video.sub_title_screenshots = Скриншоты видео
+edit_video.sub_title_preview = Обзор видео
+edit_video.sub_title_rules = Правила загрузки
+edit_video.field_upload_option_file = Загрузить файл с жесткого диска
+edit_video.field_upload_option_file_hint = выберите или перетащите файл
+edit_video.field_upload_option_url = Загрузить файл из Internet-а
+edit_video.field_upload_option_url_hint = укажите адрес видеофайла
+edit_video.field_upload_option_embed = Вставить код видео с другого сайта
+edit_video.field_embed_code = Embed код
+edit_video.field_embed_code_hint = укажите iframe код видео
+edit_video.field_embed_duration = Длительность
+edit_video.field_embed_duration_hint = укажите длительность в секундах, или в формате ММ:СС или ЧЧ:ММ:СС
+edit_video.field_embed_screenshot = Скриншот
+edit_video.field_embed_screenshot_hint = JPG, минимальный размер: %1%
+edit_video.field_file_info = %1%, %2%, %3%
+edit_video.field_title = Название
+edit_video.field_description = Описание
+edit_video.field_category = Категория
+edit_video.field_categories = Категории
+edit_video.field_categories_hint = вы можете выбрать не более %1% категорий
+edit_video.field_tags = Тэги
+edit_video.field_tags_hint = тэги должны быть разделены запятыми
+edit_video.field_models = Модели
+edit_video.field_models_hint = выберите моделей из этого видео
+edit_video.field_sponsor = Спонсор видео
+edit_video.field_channel = Канал
+edit_video.field_screenshot = Изменить главный скриншот
+edit_video.field_screenshot_hint = JPG, минимальный размер: %1%
+edit_video.field_is_private = Область видимости
+edit_video.field_is_private_values.0 = Публичное, доступно для всех
+edit_video.field_is_private_values.1 = Личное, только для зарегистрированных пользователей
+edit_video.field.upload_rules.1 = Загружайте только те видео, которые вы сделали сами, или имеете право использовать.
+edit_video.field.upload_rules.2 = Любые видео могут быть удалены администрацией сайта без оповещения.
+edit_video.label_disabled = Неактивное
+edit_video.label_main = Главный
+edit_video.btn_continue = Продолжить  >>
+edit_video.btn_upload = Загрузить
+edit_video.btn_edit = Сохранить
+edit_video.success_message_upload = Спасибо! Видео загружено успешно. Его обработка может занять некоторое время.
+edit_video.success_message_edit = Данные видео изменены.
+
+edit_album.title_upload_step1 = <a href="%ALBUMS%">Мои альбомы</a> / Загрузка фотографий
+edit_album.title_edit = <a href="%ALBUMS%">Мои альбомы</a> / Редактирование альбома - <a href="%ALBUM%">%1%</a>
+edit_album.sub_title_upload = Загрузка файлов
+edit_album.sub_title_info = Информация об альбоме
+edit_album.sub_title_images = Фотографии альбома
+edit_album.sub_title_preview = Обзор альбома
+edit_album.sub_title_rules = Правила загрузки
+edit_album.field_file_info = [count]%1% файлов || //11,//12,//13,//14: %1% файлов || /1: %1% файл || /2,/3,/4: %1% файла[/count], %2%, [count]%3% файлов пропущено || //11,//12,//13,//14: %3% файлов пропущено || /1: %3% файл пропущен || /2,/3,/4: %3% файла пропущено[/count]
+edit_album.field_file_info2 = [count]%1% файлов || //11,//12,//13,//14: %1% файлов || /1: %1% файл || /2,/3,/4: %1% файла[/count], %2%
+edit_album.field_upload_files = Загрузить файлы с жесткого диска
+edit_album.field_upload_files_hint = выберите или перетащите файлы, минимальный размер: %1%
+edit_album.field_title = Название
+edit_album.field_description = Описание
+edit_album.field_category = Категория
+edit_album.field_categories = Категории
+edit_album.field_categories_hint = вы можете выбрать не более %1% категорий
+edit_album.field_tags = Тэги
+edit_album.field_tags_hint = тэги должны быть разделены запятыми
+edit_album.field_models = Модели
+edit_album.field_models_hint = выберите моделей из этого альбома
+edit_album.field_sponsor = Спонсор альбома
+edit_album.field_is_private = Область видимости
+edit_album.field_is_private_values.0 = Публичный, доступен для всех
+edit_album.field_is_private_values.1 = Личный, только для зарегистрированных пользователей
+edit_album.field.upload_rules.1 = Загружайте только те фотографии, которые вы сделали сами, или имеете право использовать.
+edit_album.field.upload_rules.2 = Любые фотографии могут быть удалены администрацией сайта без оповещения.
+edit_album.label_disabled = Неактивный
+edit_album.label_delete = Удалить
+edit_album.label_main = Главная
+edit_album.label_no_image = В обработке...
+edit_album.btn_continue = Продолжить  >>
+edit_album.btn_upload = Загрузить
+edit_album.btn_edit = Сохранить
+edit_album.success_message_upload = Спасибо! Альбом загружен успешно. Его обработка может занять некоторое время.
+edit_album.success_message_edit = Данные альбома изменены. Любые изменения в фотографиях станут видимыми только после их обработки через некоторое время.
+edit_album.success_message_processing_new_photos = В обработке находится [count]%1% новых фотографий || //11,//12,//13,//14: %1% новых фотографий || /1: %1% новая фотография || /2,/3,/4: %1% новые фотографии[/count].
+
+# ======================================================================================================================
+# Error messages
+# ======================================================================================================================
+
+validation.common.not_logged_in = Эта возможность доступна только для зарегистрированных пользователей нашего сайта.
+validation.common.invalid_params = Возникла непредвиденная ошибка. Пожалуйста, свяжитесь с нами.
+validation.common.unknown_error = Возникла непредвиденная ошибка (%1%). Пожалуйста, свяжитесь с нами.
+validation.common.required = Поле обязательно к заполнению
+validation.common.email_invalid = Указанный email не является корректным
+validation.common.code_invalid = Указанный код не является корректным, попробуйте еще раз
+validation.common.access_code_invalid = Указанный код доступа не является корректным
+validation.common.comment_minimum = Комментарий должен содержать минимум %1% символов
+validation.common.playlist_locked = Редактирование этого плэйлиста заблокировано администрацией.
+validation.common.video_locked = Редактирование этого видео заблокировано администрацией.
+validation.common.video_screenshots_locked = Редактирование скриншотов этого видео заблокировано администрацией.
+validation.common.album_locked = Редактирование этого альбома заблокировано администрацией.
+validation.common.album_images_locked = Редактирование фотографий этого альбома заблокировано администрацией.
+validation.common.dvd_locked = Редактирование этого канала заблокировано администрацией.
+validation.common.title_minimum = Название должно содержать не менее %1% символов
+validation.common.category_ids_maximum = Вы можете выбрать не более %1% категорий
+validation.common.tokens_required_integer = Вы должны ввести целое число
+validation.common.flagging_not_enough_tokens = У вас не достаточно токенов для голосования за этот флаг.
+validation.common.message_not_enough_tokens = У вас не достаточно токенов для отправки сообщений другим пользователям.
+
+validation.signup.username_minimum = Имя пользователя должно содержать не менее %1% символов
+validation.signup.username_characters = Вы можете использовать только латинские символы: 0-9, A-Z, a-z, '_', '-', '@' и '.'
+validation.signup.username_exists = Такое имя пользователя уже используется
+validation.signup.pass_minimum = Пароль должен содержать не менее %1% символов
+validation.signup.pass2_invalid = Пароли не совпадают
+validation.signup.email_exists = Такой email уже используется
+validation.signup.email_blocked = Извините, ваш email заблокирован
+validation.signup.email_doesnt_exist = Профиля с таким email-ом не существует, проверьте правильность написания
+validation.signup.email_already_confirmed = Этот профиль уже активирован
+validation.signup.display_name_minimum = Ник должен содержать не менее %1% символов
+validation.signup.display_name_exists = Такой ник уже используется
+validation.signup.birth_date_invalid = Вы должны выбрать значения во всех полях
+validation.signup.birth_date_min_age = Вам должно быть как минимум %1% лет
+validation.signup.avatar_invalid_format = Поддерживаются только файлы изображений
+validation.signup.avatar_invalid_size = Размер фото должен быть больше %1%
+validation.signup.cover_invalid_format = Поддерживаются только файлы изображений
+validation.signup.cover_invalid_size = Размер фото должен быть больше %1%
+validation.signup.payment_option_required = Вы должны выбрать тип доступа
+validation.signup.ip_blocked = Извините, ваш IP заблокирован
+
+validation.logon.please_wait = Сработала защита. Пожалуйста, подождите несколько минут перед следующей попыткой.
+validation.logon.not_confirmed = Ваш профиль еще не активирован. Сообщение с информацией об активации профиля было отправлено на email, который вы указали при регистрации. Пожалуйста, следуйте инструкциям, которые вы найдете в письме. Если письмо не пришло по каким-либо причинам, свяжитесь с нами.
+validation.logon.invalid_login = Некорректное имя пользователя или пароль. Регистр букв (большие / маленькие) имеет значение.
+validation.logon.disabled_login = Ваш профиль был выключен администрацией сайта. Пожалуйста, свяжитесь с нами для снятия блокировки.
+validation.logon.tempbanned_login = Ваш профиль был заблокирован, поскольку у нас есть подозрения, что он используется разными людьми. Инструкции по снятию блокировки были высланы на ваш email. Пожалуйста, следуйте инструкциям, которые вы найдете в письме. Если письмо не пришло по каким-либо причинам, свяжитесь с нами.
+validation.logon.banned_login = Ваш профиль был заблокирован, поскольку у нас есть подозрения, что он используется разными людьми. Пожалуйста, свяжитесь с нами для снятия блокировки.
+
+validation.video_view.ip_already_voted = Вы уже голосовали за это видео.
+validation.video_view.not_enough_tokens = У вас не достаточно токенов для покупки доступа к этому видео.
+validation.album_view.ip_already_voted = Вы уже голосовали за этот альбом.
+validation.album_view.not_enough_tokens = У вас не достаточно токенов для покупки доступа к этому альбому.
+
+validation.member_profile_edit.old_pass_invalid = Пароль не верный
+validation.member_profile_edit.pass_minimum = Пароль должен содержать не менее %1% символов
+validation.member_profile_edit.pass_blocked = Этот пароль заблокирован, выберите другой пароль
+validation.member_profile_edit.pass2_invalid = Пароли не совпадают
+validation.member_profile_edit.email_exists = Такой email уже используется
+validation.member_profile_edit.email_not_changed = Вы не можете изменить email на точно такой же
+validation.member_profile_edit.display_name_minimum = Ник должен содержать не менее %1% символов
+validation.member_profile_edit.display_name_exists = Такой ник уже используется
+validation.member_profile_edit.birth_date_invalid = Вы должны выбрать значения во всех полях
+validation.member_profile_edit.birth_date_min_age = Вам должно быть как минимум %1% лет
+validation.member_profile_edit.avatar_invalid_format = Поддерживаются только файлы изображений
+validation.member_profile_edit.avatar_invalid_size = Размер фото должен быть больше %1%
+validation.member_profile_edit.cover_invalid_format = Поддерживаются только файлы изображений
+validation.member_profile_edit.cover_invalid_size = Размер фото должен быть больше %1%
+
+validation.playlist_edit.title_exists = У вас уже есть плэйлист с таким названием
+
+validation.dvd_edit.title_exists = Канал с таким названием уже существует
+validation.dvd_edit.cover1_front_invalid_format = Поддерживаются только файлы изображений
+validation.dvd_edit.cover1_front_invalid_size = Размер фото должен быть больше %1%
+validation.dvd_edit.cover2_front_invalid_format = Поддерживаются только файлы изображений
+validation.dvd_edit.cover2_front_invalid_size = Размер фото должен быть больше %1%
+
+validation.video_edit.upload_forbidden = Загрузка видео для вашего IP или профиля заблокирована.
+validation.video_edit.invalid_file_key = Загруженного видеофайла больше не существует, загрузите файл еще раз.
+validation.video_edit.content_filesize_limit = Размер видеофайла больше допустимого
+validation.video_edit.content_invalid_format = Формат загруженного файла не поддерживается. Поддерживаемые форматы: %1%
+validation.video_edit.content_duration_minimum = Длительность видео должна быть больше %1% секунд
+validation.video_edit.content_duration_maximum = Длительность видео должна быть меньше %1% секунд
+validation.video_edit.content_duplicate = Такой видеофайл уже был загружен на наш сайт
+validation.video_edit.url_filesize_limit = Размер видеофайла больше допустимого
+validation.video_edit.url_invalid = Указанная ссылка не работает, или по ссылке не скачивается видеофайл
+validation.video_edit.url_invalid_format = Формат загруженного файла не поддерживается. Поддерживаемые форматы: %1%
+validation.video_edit.url_duration_minimum = Длительность видео должна быть больше %1% секунд
+validation.video_edit.url_duration_maximum = Длительность видео должна быть меньше %1% секунд
+validation.video_edit.url_duplicate = Такой видеофайл уже был загружен на наш сайт
+validation.video_edit.embed_invalid = Указанный код не является корректным embed кодом
+validation.video_edit.embed_domain_forbidden = Embed коды с сайта %1% не разрешены
+validation.video_edit.embed_duplicate = Такое видео уже добавлено на наш сайт
+validation.video_edit.duration_invalid = Указанный формат длительности не является корректным
+validation.video_edit.dvd_id_forbidden = Вы не можете загружать видео в этот канал
+validation.video_edit.screenshot_invalid_format = Поддерживаются только JPG файлы изображений
+validation.video_edit.screenshot_invalid_size = Размер скриншота должен быть больше %1%
+
+validation.album_edit.upload_forbidden = Загрузка альбомов для вашего IP или профиля заблокирована.
+validation.album_edit.invalid_files_key = Загруженных фотографий больше не существует, загрузите файлы еще раз.
+validation.album_edit.content_filesize_limit = Размер файлов фотографий больше допустимого
+validation.album_edit.content_images_empty = Загруженные файлы не являются JPG фотографиями или их размер меньше %1%
+validation.album_edit.content_images_minimum = Для создания альбома необходимо минимум %1% фотографий
+
+validation.list_videos.delete_forbidden = Свяжитесь с нами для удаления ваших видео.
+validation.list_albums.delete_forbidden = Свяжитесь с нами для удаления ваших альбомов.
+validation.list_dvds.delete_forbidden = Свяжитесь с нами для удаления ваших каналов.
+
+# ======================================================================================================================
+# Custom texts added by user
+# ======================================================================================================================
+header.primary_menu_videos = Видео
+header.primary_menu_latest = Самые новые
+header.primary_menu_top_rated = Самые лучшие
+header.primary_menu_most_popular = Самые популярные
+header.primary_menu_categories = Категории
+header.primary_menu_models = Порнозвезды
+header.primary_menu_sponsors = Порно сайты
+videos.list_label_full = Полное видео
+videos.load_more = Больше видео
+categories.list_title_top_categories_sidebar = Топ Категории
+models.list_title_top_models_sidebar = Топ Порнозвезды
+sponsors.list_title_top_sponsors_sidebar = Топ Сайты
+search_box.search_hint = Поиск
+search_box.search_action = Поиск
+search_suggestions.similar_models = Порнозвезды
+search_suggestions.similar_categories = Категории
+search_suggestions.similar_sponsors = Порно сайты
+btn.view_all = Показать все
+lang.country.pt = Português
+lang.country.br = Português (BR)
+lang.country.en = English
+lang.country.bi = Bahasa Indonesia
+lang.country.ms = Bahasa Melayu
+lang.country.cs = Čeština
+lang.country.nl = Nederlands
+lang.country.ro = Română
+lang.country.sv = Svenska
+lang.country.vi = Tiếng Việt
+lang.country.hi = हिन्दी
+lang.country.th = ภาษาไทย
+lang.country.ko = 한국어
+lang.country.uk = Українська
+lang.country.ja = 日本語
+lang.country.zh = 中文
+lang.country.es = Español
+lang.country.it = Italiano
+lang.country.fr = Français
+lang.country.de = Deutsch
+lang.country.ru = Русский
+videos.list_title_by_sorting.post_date = Новые Порно Фильмы
+sponsors.list_title_index = Порно Сайты в Трендах
+categories.list_title_index = Топ Категории
+models.list_title_index = Порнозвезды в Трендах
+footer.primary_menu_terms = Условия использования
+footer.primary_menu_privacy = Политика конфиденциальности
+footer.primary_menu_dmca = DCMA
+footer.primary_menu_2257 = 18 USG 2257
+footer.primary_menu_support = Свяжитесь с нами
+pagination.last_page = Последняя
+pagination.first_page = Первая
+btn.see_all = Больше
+models.list_label_no_image = нет изображения
+search.related_search_title_default = Трендовые поисковые запросы
+videos.video_details_label_sponsor = Канал
+videos.video_details_label_categories = Категории
+videos.video_details_label_models = Порнозвезды
+videos.video_details_label_added_by = Добавлено пользователем
+videos.video_details_label_download = Скачать
+common_list.load_more_related = Больше похожих видео
+common_list.load_more_related_m = Больше видео
+categories.list_title_by_sorting.title = Категории по Алфавиту
+list_sorting_btn_filters = Фильтры
+list_sorting_text_sort = Сортировка
+models.list_sorting.title = По Алфавиту
+models.list_sorting.total_videos = С Наибольшим Кол-вом Видео
+models.list_title_by_sorting.model_viewed = Самые Просматриваемые Порнозвезды
+models.list_title_by_sorting.avg_videos_popularity = Самые Просматриваемые Порнозвезды
+models.list_title_by_sorting.total_videos = Порнозвезды с Наибльшим Кол-вом Видео
+models.list_title_by_section_sorting.total_videos = Порнозвезды с Наибльшим Кол-вом Видео
+models.list_title_by_sorting.title = Порнозвезды по Алфавиту
+models.list_title_by_section_sorting.title = Порнозвезды по Алфавиту
+cookies.banner.text = Мы используем файлы cookie. Чтобы узнать больше, прочтите Политику использования файлов cookie.
+cookies.banner.btn = Узнать больше...
+list_404_tex = Не найдено
+list_404_btn = На Главную
+videos.list_title_by_search.relevance = %1%
+videos.list_title_by_search.post_date = Бесплатные Порно %1% - Новые
+videos.list_title_by_search.rating = Бесплатные Порно %1% - Топовые
+videos.list_title_by_search.video_viewed = Бесплатные Порно %1% - Популярные
+videos.list_sorting.relevance = Самые Релевантные
+videos.list_sorting.post_date = Самые Последние
+videos.list_sorting.rating = Самые Лучшие
+videos.list_sorting.video_viewed = Самые Популярные
+sponsors.list_title_by_sorting.rating = Лучшие Сайты
+sponsors.list_title_by_sorting.title = По Алфавиту Z-A
+sponsors.list_title_by_sorting.title2 = По Алфавиту A-Z
+sponsors.list_title_by_sorting.last_content_date = Недавно Обновленные
+sponsors.list_title_by_sorting.total_videos = Сайты с Наибльшим Кол-вом Видео
+sponsors.list_sorting.avg_videos_rating = Самые Лучшие
+sponsors.list_sorting.last_content_date = Дата обновления
+sponsors.list_sorting.title = По Алфавиту Z-A
+sponsors.list_sorting.title2 = По Алфавиту A-Z
+sponsors.list_sorting.total_videos = Много Видео
+videos.list_title_by_sponsor.post_date = Видео от %1%
+videos.list_title_by_sponsor.rating = Видео от %1%
+videos.list_title_by_sponsor.video_viewed = Видео от %1%
+videos.list_title_by_model.post_date = Видео с Участием %1%
+videos.list_title_by_model.rating = Видео с Участием %1%
+videos.list_title_by_model.video_viewed = Видео с Участием %1%
+sponsors.list_cs.all_videos = Посмотреть все %1% видео
+html.seo_title = Бесплатные Порно Фильмы. Смотрите Премиум порно бесплатно!
+videos.list_sorting_post_date_all = За все время
+videos.list_sorting_post_date.3 = За последние 3 дня
+videos.list_sorting_post_date.7 = За неделю
+videos.list_sorting_post_date.30 = За месяц
+videos.list_sorting_post_date.90 = За последние 3 месяца
+videos.list_sorting_post_date.180 = За последние 6 месяцев
+models.gender_female = Женский
+models.gender_male = Мужской
+memberzone.search_members_label_gender = Пол
+models.info_line1 = Страна
+models.alphabet_all = Все
+models.list_sorting.model_viewed = Самые популярные
+models.list_sorting.rating = Самые лучшие
+videos.video_details_label_views = Просмотров
+advertisement.text_after_player = Реклама
+advertisement.text_right_player = Реклама
+header.primary_menu_upload = Загрузить
+videos.list_title_watched_right_now = Бесплатные Порно Фильмы
+videos.list_title_by_category.post_date = Бесплатные Порно %1% - Новые
+videos.list_title_by_category.video_viewed = Бесплатные Порно %1% - Популярные
+videos.list_title_by_category.rating = Бесплатные Порно %1% - Топовые
+html.seo_text = WOW.XXX — лучшее место для просмотра бесплатных порнофильмов с лучших премиум порносайтов. Наслаждайтесь бесплатным порно полной длины с таких сайтов, как Brazzers, Blacked, Team Skeet, MYLF, Bangbros, Adult Time и многих других! Все видео доступны в максимально возможном разрешении. Больше обновлений, меньше рекламы. Вы только что нашли "Тот Самый" Порносайт!
+videos.list_sorting_period.rating = За все время
+videos.list_sorting_period.rating_month = За месяц
+videos.list_sorting_period.rating_week = За неделю
+videos.list_sorting_period.rating_today = Сегодня
+videos.list_sorting_period.video_viewed = За все время
+videos.list_sorting_period.video_viewed_month = За месяц
+videos.list_sorting_period.video_viewed_week = За неделю
+videos.list_sorting_period.video_viewed_today = Сегодня
+search_filtering.search_options_categories = Категории
+models.list_sorting.avg_videos_popularity = Самые популярные
+models.list_sorting.avg_videos_rating = Самые лучшие
+html.latest_videos_title_3 = Новое за 3 Дня — Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.latest_videos_title_7 = Новое за Неделю - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.latest_videos_title_30 = Новое за Месяц - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.latest_videos_title_90 = Новое за 3 Месяца — Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.latest_videos_title_180 = Новое за 6 Месяцев - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.top_rated_videos_title.rating = Лучшие Бесплатные Порно Фильмы - WOW.XXX
+html.top_rated_videos_title.rating_month = «Топ Месяца» - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.top_rated_videos_title.rating_week = «Топ Недели»- Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.top_rated_videos_title.rating_today = «Топ за Сегодня» - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.most_popular_videos_title.video_viewed = «Тренды» - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.most_popular_videos_title.video_viewed_month = Тенды месяца - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.most_popular_videos_title.video_viewed_week = Тренды Недели - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.most_popular_videos_title.video_viewed_today = Тренды за Сегодня. Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.search_title_sort.post_date = %1% - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.search_title_sort.video_viewed = %1% - Бесплатные Порно Фильмы - Популярное - WOW.XXX
+html.search_title_sort.rating = %1% - Бесплатные Порно Фильмы Онлайн - Тренды - WOW.XXX
+html.videos_by_category_title.ctr = Порно %1% - Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.models_videos_title.avg_videos_popularity = Порнозвезды. Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.models_videos_country_title.avg_videos_popularity = Популярные Порнозвезды в  %1%. Бесплатные Порно Фильмы - WOW.XXX
+html.models_videos_title.avg_videos_rating = Топовые Порнозвезды. Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.models_videos_country_title.avg_videos_rating = Топовые Порнозвезды в %1%. Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.models_videos_title.title = Порнозвезды от А до Я. Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.models_videos_country_title.title = Порнозвезды от А до Я в %1%. Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.models_videos_title.total_videos = Порнозвезды. Бесплатные Порно Фильмы Онлайн - WOW.XXX
+html.models_videos_country_title.total_videos = Популярные Порнозвезды в %1%. Бесплатные Порно Фильмы - WOW.XXX
+html.videos_by_model_title.post_date = Порно %1%. Бесплатные Порно Фильмы - WOW.XXX
+html.videos_by_model_title.rating = Порно %1%. Бесплатные Порно Фильмы - Лучшее - WOW.XXX
+html.videos_by_model_title.video_viewed = Порно %1% Бесплатные Порно Фильмы. Тренды - WOW.XXX
+html.sponsors_videos_title2 = Порно Сайты - Бесплатные Порно Фильмы - WOW.XXX
+html.sponsors_videos_title3.az = Порно Сайты от А до Я. Бесплатные Порно Фильмы - WOW.XXX
+html.sponsors_videos_title3.za = Порно Сайты от Я до А. Бесплатные Порно Фильмы - WOW.XXX
+html.sponsors_videos_title.last_content_date = Новые Порно Сайты. Бесплатные Порно Фильмы - WOW.XXX
+html.sponsors_videos_title.total_videos = Крупнейшие Порно Сайты. Бесплатные Порно Фильмы - WOW.XXX
+html.videos_by_sponsor_title.post_date = Порно %1%. Бесплатные Порно Фильмы - WOW.XXX
+html.videos_by_sponsor_title.video_viewed = 😜Тренды - Порно %1%. Бесплатные Порно Фильмы - WOW.XXX
+html.videos_by_sponsor_title.rating = ⭐️ Лучшее - Порно %1%. Бесплатные Порно Фильмы - WOW.XXX
+html.static_html_title.privacy = Политика Конфиденциальности - WOW.XXX
+html.static_html_title.support = Связаться с Поддержкой - WOW.XXX
+html.videos_by_model_category_title.post_date = Порно %1% %2%. Бесплатные Порно Фильмы - WOW.XXX
+html.videos_by_sponsor_groups_title.post_date = Порно %1%. Бесплатные Порно Фильмы  - WOW.XXX
+html.index_description = WOW.XXX — ежедневно обновляемая коллекция бесплатных порнофильмов полной длины с крупнейших порносайтов премиум-класса: MYLF, Brazzers, BLACKED, TeamSkeet и многих других!
+html.latest_videos_description = Смотрите ежедневные обновления бесплатных полнометражных порнофильмов с крупнейших порносайтов премиум-класса: MYLF, Brazzers, Blacked, Team Skeet и многих других!
+html.latest_videos_description_3 = Смотрите ежедневные обновления бесплатных полнометражных порнофильмов с крупнейших порносайтов премиум-класса: MYLF, Private, TUSHY, KINK, RK и многих других!
+html.latest_videos_description_7 = Последние обновления этой недели! Смотрите бесплатные полнометражные порнофильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.latest_videos_description_30 = Последние обновления этого месяца! Смотрите бесплатные полнометражные порнофильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.latest_videos_description_90 = Последние обновления за последние 3 месяца! Смотрите бесплатные полнометражные порнофильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.latest_videos_description_180 = Последние обновления за последние 6 месяцев! Смотрите бесплатные полнометражные порнофильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.top_rated_videos_description.rating = Топ рейтингов порнофильмов! Смотрите бесплатные секс-видео в полном объеме с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.top_rated_videos_description.rating_month = Топ рейтинговых порнофильмов месяца! Смотрите бесплатные секс-видео в полном объеме с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.top_rated_videos_description.rating_week = Топ рейтинговых порнофильмов недели! Смотрите бесплатные секс-видео в полном объеме с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.top_rated_videos_description.rating_today = Сегодняшние самые рейтинговые порнофильмы! Смотрите бесплатные секс-видео в полном объеме с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.most_popular_videos_description.video_viewed = Самые популярные порнофильмы — смотрите бесплатные секс-видео в полном объеме с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.most_popular_videos_description.video_viewed_today = Самые популярные порнофильмы на сегодняшний день — смотрите бесплатные секс-видео во всю длину с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.most_popular_videos_description.video_viewed_week = Самые популярные порнофильмы недели — смотрите бесплатные секс-видео во всю длину с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.most_popular_videos_description.video_viewed_month = Самые популярные порнофильмы месяца — смотрите бесплатные секс-видео во всю длину с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.search_description = Смотрите бесплатное %1% порно с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.categories_videos_description = Список популярных порно категорий! Смотрите полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.videos_by_category_description.ctr = Смотрите бесплатные полнометражные порнофильмы %1% с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих других!
+html.models_videos_description.avg_videos_popularity = Список самых горячих порнозвезд, отсортированный по популярности. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.models_videos_country_description.avg_videos_popularity = Список самых горячих порнозвезд из %1%, отсортированный по популярности. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.models_videos_description.avg_videos_rating = Список самых горячих порнозвезд, отсортированный по рейтингу видео. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.models_videos_country_description.avg_videos_rating = Список самых горячих порнозвезд из %1%, отсортированный по рейтингу видео. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.models_videos_description.title = Список самых горячих порнозвезд, отсортированный по А-Я. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.models_videos_country_description.title = Список самых горячих порнозвезд из %1%, отсортированный по А-Я. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.models_videos_description.total_videos = Список самых горячих порнозвезд, отсортированный по количеству видео. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.models_videos_country_description.total_videos = Список самых горячих порнозвезд из %1%, отсортированный по количеству видео. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.videos_by_model_description.post_date = Лучшая коллекция порно с участием %1%, отсортированная по дате. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.videos_by_model_description.rating = Лучшая коллекция порнофильмов, отсортированная по рейтингу видео. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.videos_by_model_description.video_viewed = Лучшая коллекция порнофильмов с участием %1%, отсортированная по популярности. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.sponsors_videos_description2 = Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.sponsors_videos_description3.az = Список крупнейших порносайтов премиум-класса от А до Я. Смотрите полнометражные секс-фильмы!
+html.sponsors_videos_description3.za = Z-A Список крупнейших порносайтов премиум-класса. Смотрите полнометражные секс-фильмы!
+html.sponsors_videos_description.last_content_date = Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса, отсортированные по дате. Смотрите полнометражные секс-фильмы!
+html.sponsors_videos_description.total_videos = Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса, отсортированные по количеству видео. Смотрите полнометражные секс-фильмы!
+html.videos_by_sponsor_description.post_date = Завершенная коллекция полнометражного порно %1%! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.videos_by_sponsor_description.video_viewed = Завершенная коллекция полнометражного %1% порно, отсортированная по популярности! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.videos_by_sponsor_description.rating = Завершенная коллекция полнометражного %1% порно, отсортированная по рейтингу видео! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.error_404_description = WOW.XXX — ежедневно обновляемая коллекция бесплатных порнофильмов в полном объеме с крупнейших порносайтов премиум-класса: MYLF, Brazzers, BLACKED, TeamSkeet и многих других!
+html.static_html_description.terms = WOW.XXX — ежедневно обновляемая коллекция бесплатных порнофильмов в полном объеме с крупнейших порносайтов премиум-класса: MYLF, Brazzers, BLACKED, TeamSkeet и многих других!
+html.static_html_description.privacy = WOW.XXX — ежедневно обновляемая коллекция бесплатных порнофильмов в полном объеме с крупнейших порносайтов премиум-класса: MYLF, Brazzers, BLACKED, TeamSkeet и многих других!
+html.static_html_description.dmca = WOW.XXX — ежедневно обновляемая коллекция бесплатных порнофильмов в полном объеме с крупнейших порносайтов премиум-класса: MYLF, Brazzers, BLACKED, TeamSkeet и многих других!
+html.static_html_description.2257 = WOW.XXX — ежедневно обновляемая коллекция бесплатных порнофильмов в полном объеме с крупнейших порносайтов премиум-класса: MYLF, Brazzers, BLACKED, TeamSkeet и многих других!
+html.static_html_description.support = WOW.XXX — ежедневно обновляемая коллекция бесплатных порнофильмов в полном объеме с крупнейших порносайтов премиум-класса: MYLF, Brazzers, BLACKED, TeamSkeet и многих других!
+html.memberzone_my_video_upload_description = WOW.XXX — ежедневно обновляемая коллекция бесплатных порнофильмов в полном объеме с крупнейших порносайтов премиум-класса: MYLF, Brazzers, BLACKED, TeamSkeet и многих других!
+html.videos_by_model_category_description.post_date = Полная коллекция полнометражного %2% порно с %1%, отсортированного по дате! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.videos_by_sponsor_groups_description.post_date = Полная коллекция полнометражного порно %1%, отсортированная по дате! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.video_details_description2 = Полный порнофильм, в главных ролях %1% и %2%. Разрешение: 4К HD. Дата выпуска: %m% %d%, %y%.
+html.video_details_description3 = Полный порнофильм, в главных ролях %1% и %2%. Разрешение: 4К HD. Дата выпуска: %m% %d%, %y%.
+html.search_description_sort.post_date = Смотрите бесплатое %1% порно, отсортированное по дате. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.search_description_sort.video_viewed = Смотрите бесплатное %1% порно, отсортированное по популярности. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.search_description_sort.rating = Смотрите бесплатное %1% порно, отсортированное по рейтингу. Полнометражные секс-фильмы с крупнейших порносайтов премиум-класса: Brazzers, MYLF, Private, TUSHY, KINK, RK и многих-многих других!
+html.videos_by_category_title.post_date = Порно %1%. Бесплатные Порно Фильмы - WOW.XXX
+html.videos_by_category_title.rating = Порно %1%. Бесплатные Порно Фильмы - Топовое 😜 - WOW.XXX
+html.videos_by_category_title.video_viewed = Порно %1%. Бесплатные Порно Фильмы - Популярные 😜 - WOW.XXX
+html.sponsors_videos_title.avg_videos_rating = Бесплатное Порно %1% - WOW.XXX
+html.videos_by_sponsor_groups_title.video_viewed = Бесплатное Порно %1% - Популярные 😜 - WOW.XXX
+html.videos_by_sponsor_groups_title.rating = Бесплатное Порно %1% - Топовое 😜 - WOW.XXX
+html.videos_by_category_description.post_date = Полная коллекция полнометражного %1% порно, отсортированная по дате! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.videos_by_category_description.rating = Полная коллекция полнометражного %1% порно, отсортированная по рейтингу видео! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.videos_by_category_description.video_viewed = Полная коллекция полнометражного %1% порно, отсортированная по популярности! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.sponsors_videos_description.avg_videos_rating = Полная коллекция полнометражного порно %1%, отсортированная по рейтингу видео! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.videos_by_sponsor_groups_description.video_viewed = Полная коллекция полнометражного порно %1%, отсортированная по популярности! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.videos_by_sponsor_groups_description.rating = Завершенная коллекция полнометражного порно %1%, отсортированная по рейтингу видео! Смотрите бесплатные секс-фильмы с крупнейших порносайтов премиум-класса!
+html.videos_by_sponsor_groups_keywords = %categories_as_string%
+html.videos_by_model_category_keywords = %alias%, %categories_as_string%
+search_suggestions.similar_sponsors_groups =
+btn.videos_by_sponsor_groups = Все Видео
+videos.list_title_by_sponsor_groups_all = %1% Network
+videos.list_title_by_sponsor_groups.post_date = Видео от %1%
+videos.list_title_by_sponsor_groups.rating = Топ видео от %1%
+videos.list_title_by_sponsor_groups.video_viewed = Популярные видео от %1%

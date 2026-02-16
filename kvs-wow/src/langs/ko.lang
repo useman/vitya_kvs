@@ -1,0 +1,813 @@
+# syntax rules:
+# #comment
+# key = value
+# key = array(value1, value2, ..., valueN)
+
+# ======================================================================================================================
+# common & global
+# ======================================================================================================================
+
+php.default_lang = ko_KO.UTF8
+header.default_lang = ko
+
+header.greeting_member = Hello, %1%
+
+header.action_signup = Sign up
+header.action_login = Log in
+header.action_logout = Log out
+header.action_profile = Profile
+header.action_playlists = Playlists (%1%)
+header.action_fav_videos = Favorite Videos (%1%)
+header.action_fav_albums = Favorite Albums (%1%)
+header.action_subscriptions = Subscriptions (%1%)
+header.action_messages = Messages (%1%)
+
+header.primary_menu_home = Home
+header.primary_menu_albums = Albums
+header.primary_menu_channels = Channels
+header.primary_menu_playlists = Playlists
+header.primary_menu_community = Community
+header.secondary_menu_tokens = [count]%1% tokens || 1: 1 token[/count]
+
+
+footer.primary_menu_home = Home
+footer.primary_menu_profile = Profile
+footer.primary_menu_fav_videos = Favorite Videos (%1%)
+footer.primary_menu_fav_albums = Favorite Albums (%1%)
+footer.primary_menu_signup = Sign up
+footer.primary_menu_login = Log in
+
+footer.copyright_year = 2005
+footer.copyright_text = All rights reserved.
+footer.site_text = Copyright ©
+
+common_list.link_more_items = More (%1%)
+common_list.no_data = There is no data in this list.
+common_list.paginated_postfix = , Page %1%
+common_list.load_more = Load more...
+
+common_forms.file_upload_btn_browse = Select...
+common_forms.file_upload_btn_change = Change...
+common_forms.field_select_day = day...
+common_forms.field_select_month = month...
+common_forms.field_select_month_values.1 = 1월
+common_forms.field_select_month_values.2 = 2월
+common_forms.field_select_month_values.3 = 3월
+common_forms.field_select_month_values.4 = 4월
+common_forms.field_select_month_values.5 = 5월
+common_forms.field_select_month_values.6 = 6월
+common_forms.field_select_month_values.7 = 칠월
+common_forms.field_select_month_values.8 = 팔월
+common_forms.field_select_month_values.9 = 구월
+common_forms.field_select_month_values.10 = 십월
+common_forms.field_select_month_values.11 = 십일월
+common_forms.field_select_month_values.12 = 12월
+common_forms.field_select_year = year...
+common_forms.field_select_default = select...
+common_forms.field_captcha = Security code
+common_forms.field_captcha_image = Captcha image
+common_forms.field_captcha_hint = Please confirm that you are a Human by entering security code from the image below.
+common_forms.field_filter_hint = Start typing to reduce the list
+
+date_format.right_now = right now
+date_format.unknown = unknown
+
+date_format.long.seconds = [count]%1% seconds || 1: 1 second[/count] ago
+date_format.long.minutes = [count]%1% minutes || 1: 1 minute[/count] ago
+date_format.long.hours = [count]%1% hours || 1: 1 hour[/count] ago
+date_format.long.days = [count]%1% days || 1: 1 day[/count] ago
+date_format.long.weeks = [count]%1% weeks || 1: 1 week[/count] ago
+date_format.long.months = [count]%1% months || 1: 1 month[/count] ago
+date_format.long.years = [count]%1% years || 1: 1 year[/count] ago
+
+date_format.short.seconds = [count]%1% seconds || 1: 1 second[/count]
+date_format.short.minutes = [count]%1% minutes || 1: 1 minute[/count]
+date_format.short.hours = [count]%1% hours || 1: 1 hour[/count]
+date_format.short.days = [count]%1% days || 1: 1 day[/count]
+date_format.short.weeks = [count]%1% weeks || 1: 1 week[/count]
+date_format.short.months = [count]%1% months || 1: 1 month[/count]
+date_format.short.years = [count]%1% years || 1: 1 year[/count]
+
+search_filtering.title = Search Options
+search_filtering.search_options_text = Search for
+
+search_suggestions.similar_videos = Videos
+search_suggestions.similar_albums = Albums
+
+error_404.title = 404 / Page not found
+
+# ======================================================================================================================
+# HTML page titles, descs and keywords, SE optimization
+# ======================================================================================================================
+
+html.default_title = Default site title
+html.default_description = Default site description.
+html.default_keywords = default site keywords
+
+# %1% - original page title, %2% - page number
+html.default_paginated_title = %1% #%2%
+html.default_paginated_description = %1% Page %2%.
+
+html.index_title = 무료 섹스 비디오 - WOW.XXX
+html.index_description =
+html.index_keywords =
+html.index_seo_text = Sample SEO text for showing on index page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.error_404_title = 죄송합니다. 페이지를 찾을 수 없습니다. - WOW.XXX
+html.error_404_description =
+html.error_404_keywords =
+html.error_404_seo_text =
+
+html.email_links_title = Email Confirmation
+html.email_links_description =
+html.email_links_keywords =
+
+html.payment_links_title = Payment Processing
+html.payment_links_description =
+html.payment_links_keywords =
+
+html.advanced_search_title = Advanced Search
+html.advanced_search_description =
+html.advanced_search_keywords =
+
+# %search_keyword%
+html.search_title = %1% - 무료 섹스 비디오 - WOW.XXX
+html.search_description =
+html.search_keywords =
+html.search_seo_text = Sample SEO text for showing on %search_keyword% search page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.latest_videos_title = 새로운 비디오 - 무료 섹스 비디오 - WOW.XXX
+html.latest_videos_description =
+html.latest_videos_keywords =
+html.latest_videos_seo_text =
+
+html.top_rated_videos_keywords =
+html.top_rated_videos_seo_text =
+
+html.most_popular_videos_keywords =
+html.most_popular_videos_seo_text =
+
+html.private_videos_title = Private Videos
+html.private_videos_description =
+html.private_videos_keywords =
+html.private_videos_seo_text =
+
+html.premium_videos_title = Premium Videos
+html.premium_videos_description =
+html.premium_videos_keywords =
+html.premium_videos_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.videos_by_tag_title = Videos Tagged with %tag%
+html.videos_by_tag_description =
+html.videos_by_tag_keywords = %synonyms%
+html.videos_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_category_keywords = %synonyms%
+html.videos_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_model_keywords = %alias%, %categories_as_string%
+html.videos_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %group_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_sponsor_keywords = %categories_as_string%
+html.videos_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %today_videos%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_channel_title = Videos from %title%
+html.videos_by_channel_description = %description%
+html.videos_by_channel_keywords = %categories_as_string%
+html.videos_by_channel_seo_text = Sample SEO text for showing on %title% channel page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %duration%, %rating%, %rating_amount%, %video_viewed%, %post_date%, %username%, %release_year%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%, %dvd_as_string%
+html.video_details_title = [%1%] - %2%. 무료 섹스 비디오 - WOW.XXX
+html.video_details_description = %1% 주연의 전체 포르노 영화. 해상도: 4K HD. 출시 날짜: %m% %d%, %y%.
+html.video_details_keywords = %categories_as_string%, %models_as_string%
+
+html.albums_title = Albums
+html.albums_description =
+html.albums_keywords =
+html.albums_seo_text =
+
+html.top_rated_albums_title = Top Rated Albums
+html.top_rated_albums_description =
+html.top_rated_albums_keywords =
+html.top_rated_albums_seo_text =
+
+html.most_popular_albums_title = Most Viewed Albums
+html.most_popular_albums_description =
+html.most_popular_albums_keywords =
+html.most_popular_albums_seo_text =
+
+html.private_albums_title = Private Albums
+html.private_albums_description =
+html.private_albums_keywords =
+html.private_albums_seo_text =
+
+html.premium_albums_title = Premium Albums
+html.premium_albums_description =
+html.premium_albums_keywords =
+html.premium_albums_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.albums_by_tag_title = Albums Tagged with %tag%
+html.albums_by_tag_description =
+html.albums_by_tag_keywords = %synonyms%
+html.albums_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_category_title = %title% Albums
+html.albums_by_category_description = %description%
+html.albums_by_category_keywords = %synonyms%
+html.albums_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_model_title = %title%'s Albums
+html.albums_by_model_description = %description%
+html.albums_by_model_keywords = %alias%, %categories_as_string%
+html.albums_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_sponsor_title = Albums from %title%
+html.albums_by_sponsor_description = %description%
+html.albums_by_sponsor_keywords = %categories_as_string%
+html.albums_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %photos_amount%, %rating%, %rating_amount%, %album_viewed%, %post_date%, %username%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%
+html.album_details_title = %title%
+html.album_details_description = %description%
+html.album_details_keywords = %categories_as_string%, %models_as_string%
+
+html.categories_videos_title = 포르노 카테고리 - 무료 섹스 비디오 - WOW.XXX
+html.categories_videos_description =
+html.categories_videos_keywords =
+html.categories_videos_seo_text =
+
+html.categories_albums_title = Categories for Albums
+html.categories_albums_description =
+html.categories_albums_keywords =
+html.categories_albums_seo_text =
+
+html.sponsors_videos_keywords =
+html.sponsors_videos_seo_text =
+
+html.sponsors_albums_title = Sites with Albums
+html.sponsors_albums_description =
+html.sponsors_albums_keywords =
+html.sponsors_albums_seo_text =
+
+html.models_videos_keywords =
+html.models_videos_seo_text =
+
+html.models_albums_title = Models for Albums
+html.models_albums_description =
+html.models_albums_keywords =
+html.models_albums_seo_text =
+
+html.tags_videos_title = Tags for Videos
+html.tags_videos_description =
+html.tags_videos_keywords =
+html.tags_videos_seo_text =
+
+html.tags_albums_title = Tags for Albums
+html.tags_albums_description =
+html.tags_albums_keywords =
+html.tags_albums_seo_text =
+
+html.channels_title = Video Channels
+html.channels_description =
+html.channels_keywords =
+html.channels_seo_text =
+
+html.playlists_title = Playlists
+html.playlists_description =
+html.playlists_keywords =
+html.playlists_seo_text =
+
+# %title%, %description%, %total_videos%, %rating%, %rating_amount%, %playlist_viewed%, %added_date%, %username%
+# %tags_as_string%, %categories_as_string%
+html.playlist_details_title = %title%
+html.playlist_details_description = %description%
+html.playlist_details_keywords = %categories_as_string%
+
+html.community_title = Community
+html.community_description =
+html.community_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_profile_title = %display_name%'s Page
+html.memberzone_member_profile_description =
+html.memberzone_member_profile_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_videos_title = %display_name%'s Videos
+html.memberzone_member_videos_description =
+html.memberzone_member_videos_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_albums_title = %display_name%'s Albums
+html.memberzone_member_albums_description =
+html.memberzone_member_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_friends_title = %display_name%'s Friends
+html.memberzone_member_friends_description =
+html.memberzone_member_friends_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_videos_title = %display_name%'s Favorite Videos
+html.memberzone_member_fav_videos_description =
+html.memberzone_member_fav_videos_keywords =
+
+# %username%, %display_name%, %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_member_fav_videos_playlist_title = %display_name%'s Playlist: %title%
+html.memberzone_member_fav_videos_playlist_description =
+html.memberzone_member_fav_videos_playlist_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_albums_title = %display_name%'s Favorite Albums
+html.memberzone_member_fav_albums_description =
+html.memberzone_member_fav_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_playlists_title = %display_name%'s Playlists
+html.memberzone_member_playlists_description =
+html.memberzone_member_playlists_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_channels_title = %display_name%'s Channels
+html.memberzone_member_channels_description =
+html.memberzone_member_channels_keywords =
+
+html.memberzone_my_profile_title = My Page
+html.memberzone_my_profile_description =
+html.memberzone_my_profile_keywords =
+
+html.memberzone_my_videos_title = My Videos
+html.memberzone_my_videos_description =
+html.memberzone_my_videos_keywords =
+
+html.memberzone_my_albums_title = My Albums
+html.memberzone_my_albums_description =
+html.memberzone_my_albums_keywords =
+
+html.memberzone_my_friends_title = My Friends
+html.memberzone_my_friends_description =
+html.memberzone_my_friends_keywords =
+
+html.memberzone_my_fav_videos_title = My Favorite Videos
+html.memberzone_my_fav_videos_description =
+html.memberzone_my_fav_videos_keywords =
+
+# %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_my_fav_videos_playlist_title = My Playlist: %title%
+html.memberzone_my_fav_videos_playlist_description =
+html.memberzone_my_fav_videos_playlist_keywords =
+
+html.memberzone_my_fav_albums_title = My Favorite Albums
+html.memberzone_my_fav_albums_description =
+html.memberzone_my_fav_albums_keywords =
+
+html.memberzone_my_playlists_title = My Playlists
+html.memberzone_my_playlists_description =
+html.memberzone_my_playlists_keywords =
+
+html.memberzone_my_channels_title = My Channels
+html.memberzone_my_channels_description =
+html.memberzone_my_channels_keywords =
+
+html.memberzone_my_channel_title = Channel Management
+html.memberzone_my_channel_description =
+html.memberzone_my_channel_keywords =
+
+html.memberzone_my_subscriptions_title = My Subscriptions
+html.memberzone_my_subscriptions_description =
+html.memberzone_my_subscriptions_keywords =
+
+html.memberzone_my_purchases_title = My Purchases
+html.memberzone_my_purchases_description =
+html.memberzone_my_purchases_keywords =
+
+html.memberzone_my_video_upload_title = 비디오를 업로드하세요 - WOW.XXX
+html.memberzone_my_video_upload_description =
+html.memberzone_my_video_upload_keywords =
+
+html.memberzone_my_album_upload_title = Photo Management
+html.memberzone_my_album_upload_description =
+html.memberzone_my_album_upload_keywords =
+
+html.memberzone_my_messages_title = My Messages
+html.memberzone_my_messages_description =
+html.memberzone_my_messages_keywords =
+
+# %display_name%
+html.memberzone_my_conversation_title = Conversation with %display_name%
+html.memberzone_my_conversation_description =
+html.memberzone_my_conversation_keywords =
+
+html.static_html_title.terms = 웹사이트 이용약관 - WOW.XXX
+html.static_html_description.terms =
+html.static_html_keywords.terms =
+
+html.static_html_title.dmca = DMCA. 무료 포르노 - WOW.XXX
+html.static_html_description.dmca =
+html.static_html_keywords.dmca =
+
+html.static_html_title.2257 = 선언문 18 USC 2257. 무료 포르노 비디오 - WOW.XXX
+html.static_html_description.2257 =
+html.static_html_keywords.2257 =
+
+# ======================================================================================================================
+# Pagination
+# ======================================================================================================================
+
+pagination.prev_page = Back
+pagination.next_page = Next
+pagination.jump_left = ...
+pagination.jump_right = ...
+
+# ======================================================================================================================
+# Videos
+# ======================================================================================================================
+
+videos.list_title_error_404 = Top Videos Today
+
+videos.list_title_by_sorting.rating = Top Rated Videos
+videos.list_title_by_sorting.rating_month = Top Rated Videos This Month
+videos.list_title_by_sorting.rating_week = Top Rated Videos This Week
+videos.list_title_by_sorting.rating_today = Top Rated Videos Today
+videos.list_title_by_sorting.video_viewed = Most Viewed Videos
+videos.list_title_by_sorting.video_viewed_month = Most Viewed Videos This Month
+videos.list_title_by_sorting.video_viewed_week = Most Viewed Videos This Week
+videos.list_title_by_sorting.video_viewed_today = Most Viewed Videos Today
+videos.list_title_by_sorting.duration = Longest Videos
+videos.list_title_by_sorting.most_commented = Most Commented Videos
+videos.list_title_by_sorting.most_favourited = Most Favorited Videos
+
+videos.list_title_by_tag.post_date = New Videos Tagged with %1%
+videos.list_title_by_tag.rating = Top Rated Videos Tagged with %1%
+videos.list_title_by_tag.video_viewed = Most Viewed Videos Tagged with %1%
+videos.list_title_by_tag.duration = Longest Videos Tagged with %1%
+videos.list_title_by_tag.most_commented = Most Commented Videos Tagged with %1%
+videos.list_title_by_tag.most_favourited = Most Favorited Videos Tagged with %1%
+
+videos.list_title_by_category.duration = %1% Longest Videos
+videos.list_title_by_category.most_commented = %1% Most Commented Videos
+videos.list_title_by_category.most_favourited = %1% Most Favorited Videos
+
+videos.list_title_by_categories.post_date = New Videos in %1%
+videos.list_title_by_categories.rating = Top Rated Videos in %1%
+videos.list_title_by_categories.video_viewed = Most Viewed Videos in %1%
+videos.list_title_by_categories.duration = Longest Videos in %1%
+videos.list_title_by_categories.most_commented = Most Commented Videos in %1%
+videos.list_title_by_categories.most_favourited = Most Favorited Videos in %1%
+
+videos.list_title_by_model.duration = %1%'s Longest Videos
+videos.list_title_by_model.most_commented = %1%'s Most Commented Videos
+videos.list_title_by_model.most_favourited = %1%'s Most Favorited Videos
+
+videos.list_title_by_sponsor.duration = Longest Videos from %1%
+videos.list_title_by_sponsor.most_commented = Most Commented Videos from %1%
+videos.list_title_by_sponsor.most_favourited = Most Favorited Videos from %1%
+
+videos.list_title_by_channel.post_date = New Videos from %1%
+videos.list_title_by_channel.rating = Top Rated Videos from %1%
+videos.list_title_by_channel.video_viewed = Most Viewed Videos from %1%
+videos.list_title_by_channel.duration = Longest Videos from %1%
+videos.list_title_by_channel.most_commented = Most Commented Videos from %1%
+videos.list_title_by_channel.most_favourited = Most Favorited Videos from %1%
+
+videos.list_title_private.post_date = New Private Videos
+videos.list_title_private.rating = Top Rated Private Videos
+videos.list_title_private.video_viewed = Most Viewed Private Videos
+videos.list_title_private.duration = Longest Private Videos
+videos.list_title_private.most_commented = Most Commented Private Videos
+videos.list_title_private.most_favourited = Most Favorited Private Videos
+
+videos.list_title_premium.post_date = New Premium Videos
+videos.list_title_premium.rating = Top Rated Premium Videos
+videos.list_title_premium.video_viewed = Most Viewed Premium Videos
+videos.list_title_premium.duration = Longest Premium Videos
+videos.list_title_premium.most_commented = Most Commented Premium Videos
+videos.list_title_premium.most_favourited = Most Favorited Premium Videos
+
+videos.list_title_by_search.duration = Longest Videos for: %1%
+videos.list_title_by_search.most_commented = Most Commented Videos for: %1%
+videos.list_title_by_search.most_favourited = Most Favorited Videos for: %1%
+
+videos.list_sorting.duration = Longest
+videos.list_sorting.most_commented = Most Commented
+videos.list_sorting.most_favourited = Most Favorited
+
+
+videos.list_sorting_private. = All Videos
+videos.list_sorting_private.all = All Videos
+videos.list_sorting_private.0 = Public
+videos.list_sorting_private.1 = Private
+videos.list_sorting_private.2 = Premium
+
+videos.list_label_disabled = Inactive
+videos.list_label_error = Error
+videos.list_label_processing = Processing...
+videos.list_label_private = Private
+videos.list_label_premium = Premium
+videos.list_label_see_more_favourites = There is no data in this list. Switch favorites category to see favorite videos in other category.
+
+videos.list_action_add_to_favourites.0 = Add to Favorites
+videos.list_action_add_to_favourites.1 = Watch Later
+videos.list_action_delete = Delete
+videos.list_action_edit = Edit
+videos.list_action_delete_confirm_favourites = Please confirm deleting video '%1%' from your favorites.
+videos.list_action_delete_confirm_channel = Please confirm deleting video '%1%' from your channel.
+videos.list_action_delete_confirm_uploaded = Please confirm deleting video '%1%' from our site.
+videos.list_action_select_all = Select All
+videos.list_action_delete_selected = Delete Selected
+videos.list_action_delete_selected_confirm_favourites = Please confirm deleting [count]%1% videos || 1: 1 video[/count] from your favorites.
+videos.list_action_delete_selected_confirm_channel = Please confirm deleting [count]%1% videos || 1: 1 video[/count] from your channel.
+videos.list_action_delete_selected_confirm_uploaded = Please confirm deleting [count]%1% videos || 1: 1 video[/count] from our site.
+videos.list_action_move_to_playlist = Move to Playlist...
+videos.list_action_edit_playlist = Edit Playlist...
+videos.list_action_delete_playlist = Delete Playlist
+videos.list_action_delete_playlist_confirm = Please confirm deleting playlist '%1%'.
+videos.list_action_upload_channel = Upload Video...
+videos.list_action_edit_channel = Edit Channel...
+videos.list_action_delete_channel = Delete Channel
+videos.list_action_delete_channel_confirm = Please confirm deleting channel '%1%'.
+
+videos.list_switch_videos = Videos
+videos.list_switch_albums = Albums
+videos.list_switch_favourites.0 = Favorites
+videos.list_switch_favourites.1 = Watch Later
+
+videos.video_player_limit_over_member = You have exceeded your video watching limit.
+videos.video_player_limit_over_guest = You have exceeded your video watching limit. Become a member to see more videos. <br/><br/> Please <a href="%LOGIN%" data-fancybox="ajax">log in</a> or <a href="%SIGNUP%" data-fancybox="ajax">sign up</a> for free.
+videos.video_player_not_allowed = You are not allowed to watch this video.
+videos.video_player_guest.private = This video is a private video uploaded by %MEMBER%. Only active members can watch private videos. <br/><br/> Please <a href="%LOGIN%" data-fancybox="ajax">log in</a> or <a href="%SIGNUP%" data-fancybox="ajax">sign up</a> for free.
+videos.video_player_guest.premium = This video is a premium video uploaded by %MEMBER%. Only active members can watch premium videos. <br/><br/> Please <a href="%LOGIN%" data-fancybox="ajax">log in</a> or <a href="%SIGNUP%" data-fancybox="ajax">sign up</a> for free.
+videos.video_player_tokens_not_enough.private = This video is a private video uploaded by %MEMBER%. To have access to this video you must spend <em>%TOKENS_COST%</em> tokens. <br/><br/> Your current tokens balance is <em>%TOKENS_AVAILABLE%</em> tokens. <br/> You need <em>%TOKENS_LEFT%</em> more tokens.
+videos.video_player_tokens_not_enough.premium = This video is a premium video uploaded by %MEMBER%. To have access to this video you must spend <em>%TOKENS_COST%</em> tokens. <br/><br/> Your current tokens balance is <em>%TOKENS_AVAILABLE%</em> tokens. <br/> You need <em>%TOKENS_LEFT%</em> more tokens.
+videos.video_player_tokens_purchase.private = This video is a private video uploaded by %MEMBER%. To have access to this video you must spend <em>%TOKENS_COST%</em> tokens. <br/><br/> Your current tokens balance is <em>%TOKENS_AVAILABLE%</em> tokens. <br/> Please confirm spending <em>%TOKENS_COST%</em> tokens on this video.
+videos.video_player_tokens_purchase.premium = This video is a premium video uploaded by %MEMBER%. To have access to this video you must spend <em>%TOKENS_COST%</em> tokens. <br/><br/> Your current tokens balance is <em>%TOKENS_AVAILABLE%</em> tokens. <br/> Please confirm spending <em>%TOKENS_COST%</em> tokens on this video.
+videos.video_player_premium_required.private = This video is a private video uploaded by %MEMBER%. Only <a href="%UPGRADE%" data-fancybox="ajax">premium</a> members can watch private videos.
+videos.video_player_premium_required.premium = This video is a premium video uploaded by %MEMBER%. Only <a href="%UPGRADE%" data-fancybox="ajax">premium</a> members can watch premium videos.
+videos.video_player_friend_required = This video is a private video uploaded by %MEMBER%. Only <a href="%PROFILE%">%MEMBER%'s</a> friends can watch private videos.
+videos.video_player_tokens_btn_spend = Spend %TOKENS_COST% tokens on this video
+videos.video_player_tokens_btn_buy = Buy more tokens to watch this video
+videos.video_player_premium_btn_buy = Upgrade to premium
+videos.video_player_flash_required = This page requires Adobe Flash Player
+
+videos.video_details_rate_like = I like this video
+videos.video_details_rate_dislike = I don't like this video
+videos.video_details_rate_not_allowed = You can't rate this video
+videos.video_details_rating_votes = ([count]%1% votes || 1: 1 vote[/count])
+videos.video_details_rating_message_success = Thank you!
+videos.video_details_rating_message_error = IP already voted
+videos.video_details_tab_video_info = Video Details
+videos.video_details_tab_report_error = Report Video
+videos.video_details_tab_screenshots = Screenshots
+videos.video_details_tab_share = Share
+videos.video_details_tab_comments = Comments (%1%)
+videos.video_details_action_add_to_favourites.0 = Add to Favorites
+videos.video_details_action_add_to_favourites.1 = Watch Later
+videos.video_details_action_add_to_playlist = Add to '%1%'
+videos.video_details_action_add_to_new_playlist = Add to New Playlist...
+videos.video_details_action_delete_from_favourites = [x]
+videos.list_title_watched_right_now = 무료 섹스 비디오
+videos.list_title_by_category.post_date = %1% 무료 섹스 비디오 - 새 동영상
+videos.list_title_by_category.video_viewed = %1% 무료 섹스 비디오 - 인기 동영상
+videos.list_title_by_category.rating = %1% 무료 섹스 비디오 - 최고 평점 동영상
+html.seo_text = WOW.XXX는 인터넷상의 최고 프리미엄 포르노 사이트에서 무료 포르노 영화를 시청할 수 있는 최고의 장소입니다. Brazzers, Blacked, Team Skeet, MYLF, Bangbros, Adult Time 등의 사이트에서 무료 포르노 스트리밍을 즐겨보세요! 모든 비디오는 가능한 최고 해상도로 제공됩니다. 더 많은 업데이트, 더 적은 광고. 당신은 딱 맞는 포르노 사이트를 찾았습니다!
+videos.list_sorting_period.rating = 역대
+videos.list_sorting_period.rating_month = 이번 달
+videos.list_sorting_period.rating_week = 이번 주
+videos.list_sorting_period.rating_today = 오늘
+videos.list_sorting_period.video_viewed = 역대
+videos.list_sorting_period.video_viewed_month = 이번 달
+videos.list_sorting_period.video_viewed_week = 이번 주
+videos.list_sorting_period.video_viewed_today = 오늘
+search_filtering.search_options_categories = 카테고리
+models.list_sorting.avg_videos_popularity = 인기 있는 비디오
+models.list_sorting.avg_videos_rating = 최고의 비디오
+html.latest_videos_title_3 = 지난 3 일 동안의 새로운 동영상 - 무료 섹스 비디오 - WOW.XXX
+html.latest_videos_title_7 = 이번 주 새로운 기능 - 무료 섹스 비디오 - WOW.XXX
+html.latest_videos_title_30 = 이번 달의 새로운 기능 - 무료 섹스 비디오 - WOW.XXX
+html.latest_videos_title_90 = 지난 3개월의 새로운 소식 - 무료 섹스 비디오 - WOW.XXX
+html.latest_videos_title_180 = 지난 6개월의 새로운 기능 - 무료 섹스 비디오 - WOW.XXX
+html.top_rated_videos_title.rating = 최고 등급 - 무료 섹스 비디오 - WOW.XXX
+html.top_rated_videos_title.rating_month = 이달의 비디오 - 무료 섹스 비디오 - WOW.XXX
+html.top_rated_videos_title.rating_week = 금주의 비디오 - 무료 섹스 비디오 - WOW.XXX
+html.top_rated_videos_title.rating_today = 오늘의 비디오 - 무료 섹스 비디오 - WOW.XXX
+html.most_popular_videos_title.video_viewed = 트렌드. 무료 섹스 비디오 - WOW.XXX
+html.most_popular_videos_title.video_viewed_month = 이번 달 트렌드. 무료 섹스 비디오 - WOW.XXX
+html.most_popular_videos_title.video_viewed_week = 이번 주 트렌드. 무료 섹스 비디오 - WOW.XXX
+html.most_popular_videos_title.video_viewed_today = 오늘의 트렌드 - 무료 섹스 비디오 - WOW.XXX
+html.search_title_sort.post_date = %1% - 무료 섹스 비디오 - 신규 - WOW.XXX
+html.search_title_sort.video_viewed = 인기 급상승 - %1% - 무료 섹스 비디오 - WOW.XXX
+html.search_title_sort.rating = 최고 등급 - %1% - 무료 섹스 비디오 - WOW.XXX
+html.videos_by_category_title.ctr = %1% - 무료 섹스 비디오 - WOW.XXX
+html.models_videos_title.avg_videos_popularity = 인기 여배우 -  무료 섹스 비디오 - WOW.XXX
+html.models_videos_country_title.avg_videos_popularity = 인기 여배우 %1% - 무료 섹스 비디오 - WOW.XXX
+html.models_videos_title.avg_videos_rating = 최고 평점 여배우 - 무료 섹스 비디오 - WOW.XXX
+html.models_videos_country_title.avg_videos_rating = 최고 평점 여배우 %1% - 무료 섹스 비디오 - WOW.XXX
+html.models_videos_title.title = A-Z 여배우 - 무료 섹스 비디오 - WOW.XXX
+html.models_videos_country_title.title = A-Z 포르노스타  %1% - 무료 섹스 비디오 - WOW.XXX
+html.models_videos_title.total_videos = 인기 여배우 - 무료 섹스 비디오 - WOW.XXX
+html.models_videos_country_title.total_videos = 인기 여배우 %1% - 무료 섹스 비디오 - WOW.XXX
+html.videos_by_model_title.post_date = %1% - 무료 섹스 비디오 - WOW.XXX
+html.videos_by_model_title.rating = %1% - 무료 섹스 비디오 - WOW.XXX
+html.videos_by_model_title.video_viewed = %1% - 무료 섹스 비디오 - WOW.XXX
+html.sponsors_videos_title2 = 인기 포르노 포르노 사이트 - 무료 섹스 비디오 - WOW.XXX
+html.sponsors_videos_title3.az = A-Z 포르노 포르노 사이트 - 무료 섹스 비디오 - WOW.XXX
+html.sponsors_videos_title3.za = Z-A 포르노 포르노 사이트 - 무료 섹스 비디오 - WOW.XXX
+html.sponsors_videos_title.last_content_date = 최고의 포르노 포르노 사이트 최근 업데이트된 비디오 - 무료 섹스 비디오 - WOW.XXX
+html.sponsors_videos_title.total_videos = 가장 큰 포르노 포르노 사이트 - 무료 섹스 비디오 - WOW.XXX
+html.videos_by_sponsor_title.post_date = %1% - 무료 섹스 비디오 - WOW.XXX
+html.videos_by_sponsor_title.video_viewed = 트렌딩 - %1% - 무료 섹스 비디오 - WOW.XXX
+html.videos_by_sponsor_title.rating = 최고 - %1% - 무료 섹스 비디오 - WOW.XXX
+html.static_html_title.privacy = 개인 정보 정책 - WOW.XXX
+html.static_html_title.support = 연락처 지원 - WOW.XXX
+html.videos_by_model_category_title.post_date = 무료 %1% %2% 포르노 동영상 - WOW.XXX
+html.videos_by_sponsor_groups_title.post_date = %1% - 무료 섹스 비디오 - WOW.XXX
+html.index_description = WOW.XXX - 최대 규모의 프리미엄 포르노 사이트인 MYLF, Brazzers, BLACKED, TeamSkeet 등에서 전체 길이의 무료 포르노 영화 컬렉션을 매일 업데이트합니다!
+html.latest_videos_description = 가장 큰 프리미엄 포르노 사이트인 MYLF, Brazzers, Blacked, Team Skeet 등에서 전체 길이의 무료 포르노 영화의 일일 업데이트를 시청하세요!
+html.latest_videos_description_3 = MYLF, Private, TUSHY, KINK, RK 등 최대 프리미엄 포르노 사이트에서 전체 길이의 무료 포르노 영화의 일일 업데이트를 시청하세요!
+html.latest_videos_description_7 = 이번 주 최신 업데이트! 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 포르노 영화를 시청하세요!
+html.latest_videos_description_30 = 이번 달의 최신 업데이트! 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 포르노 영화를 시청하세요!
+html.latest_videos_description_90 = 지난 3개월의 최신 업데이트! 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 포르노 영화를 시청하세요!
+html.latest_videos_description_180 = 지난 6개월의 최신 업데이트! 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 포르노 영화를 시청하세요!
+html.top_rated_videos_description.rating = 최고 평점 포르노 영화! 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 섹스 비디오를 시청하세요!
+html.top_rated_videos_description.rating_month = 이달의 최고 평점 포르노 영화! 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 섹스 비디오를 시청하세요!
+html.top_rated_videos_description.rating_week = 금주의 최고 평점 포르노 영화! 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 섹스 비디오를 시청하세요!
+html.top_rated_videos_description.rating_today = 오늘의 최고 평점 포르노 영화! 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 섹스 비디오를 시청하세요!
+html.most_popular_videos_description.video_viewed = 가장 인기 있는 포르노 영화 - 최대 규모의 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 섹스 비디오를 시청하세요!
+html.most_popular_videos_description.video_viewed_today = 오늘날 가장 인기 있는 포르노 영화 - 최대 규모의 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 섹스 비디오를 시청하세요!
+html.most_popular_videos_description.video_viewed_week = 이번 주 가장 인기 있는 포르노 영화 - 최대 규모의 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 섹스 비디오를 시청하세요!
+html.most_popular_videos_description.video_viewed_month = 이달의 가장 인기 있는 포르노 영화 - 최대 규모의 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 섹스 비디오를 감상하세요!
+html.search_description = 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 %1% 포르노 영화를 시청하세요!
+html.categories_videos_description = 인기 포르노 카테고리 목록! 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등의 전체 길이로 섹스 영화를 시청하세요!
+html.videos_by_category_description.ctr = 가장 큰 프리미엄 포르노 사이트인 Brazzers, MYLF, Private, TUSHY, KINK, RK 등에서 전체 길이의 무료 %1% 포르노 영화를 시청하세요!
+html.models_videos_description.avg_videos_popularity = 인기순으로 정렬된 가장 인기 있는 여배우 목록. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.models_videos_country_description.avg_videos_popularity = 인기순으로 정렬된 %1%의 가장 섹시한 포르노스타 목록입니다. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.models_videos_description.avg_videos_rating = 비디오 등급별로 정렬된 가장 인기 있는 여배우 목록. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.models_videos_country_description.avg_videos_rating = %1%의 가장 인기 있는 포르노스타 목록이 비디오 등급별로 정렬되어 있습니다. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.models_videos_description.title = A-Z로 정렬된 가장 인기 있는 여배우 목록. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.models_videos_country_description.title = A-Z로 정렬된 %1%의 가장 인기 있는 포르노스타 목록입니다. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.models_videos_description.total_videos = 동영상 수를 기준으로 정렬된 가장 인기 있는 여배우 목록. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.models_videos_country_description.total_videos = 동영상 수를 기준으로 정렬된 %1%의 가장 섹시한 포르노스타 목록입니다. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.videos_by_model_description.post_date = 날짜별로 정렬된 %1% 포르노 영화의 베스트 컬렉션. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.videos_by_model_description.rating =
+html.videos_by_model_description.video_viewed = 인기순으로 정렬된 %1% 포르노 영화의 베스트 컬렉션. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.sponsors_videos_description2 = 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.sponsors_videos_description3.az = 가장 큰 프리미엄 포르노 사이트의 A-Z 목록. 전체 길이의 섹스 영화를 시청하세요!
+html.sponsors_videos_description3.za = 가장 큰 프리미엄 포르노 사이트의 Z-A 목록. 전체 길이의 섹스 영화를 시청하세요!
+html.sponsors_videos_description.last_content_date = 날짜별로 정렬된 최대 프리미엄 포르노 사이트의 전체 길이 섹스 영화. 전체 길이의 섹스 영화를 시청하세요!
+html.sponsors_videos_description.total_videos = 비디오 번호별로 정렬된 최대 프리미엄 포르노 사이트의 전체 길이 섹스 영화. 전체 길이의 섹스 영화를 시청하세요!
+html.videos_by_sponsor_description.post_date = 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.videos_by_sponsor_description.video_viewed = 인기순으로 정렬된 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.videos_by_sponsor_description.rating = 비디오 등급별로 정렬된 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.error_404_description = WOW.XXX - 최대 규모의 프리미엄 포르노 사이트인 MYLF, Brazzers, BLACKED, TeamSkeet 등에서 전체 길이의 무료 포르노 영화 컬렉션을 매일 업데이트합니다!
+html.static_html_description.terms = WOW.XXX - 최대 규모의 프리미엄 포르노 사이트인 MYLF, Brazzers, BLACKED, TeamSkeet 등에서 전체 길이의 무료 포르노 영화 컬렉션을 매일 업데이트합니다!
+html.static_html_description.privacy = WOW.XXX - 최대 규모의 프리미엄 포르노 사이트인 MYLF, Brazzers, BLACKED, TeamSkeet 등에서 전체 길이의 무료 포르노 영화 컬렉션을 매일 업데이트합니다!
+html.static_html_description.dmca = WOW.XXX - 최대 규모의 프리미엄 포르노 사이트인 MYLF, Brazzers, BLACKED, TeamSkeet 등에서 전체 길이의 무료 포르노 영화 컬렉션을 매일 업데이트합니다!
+html.static_html_description.2257 = WOW.XXX - 최대 규모의 프리미엄 포르노 사이트인 MYLF, Brazzers, BLACKED, TeamSkeet 등에서 전체 길이의 무료 포르노 영화 컬렉션을 매일 업데이트합니다!
+html.static_html_description.support = WOW.XXX - 최대 규모의 프리미엄 포르노 사이트인 MYLF, Brazzers, BLACKED, TeamSkeet 등에서 전체 길이의 무료 포르노 영화 컬렉션을 매일 업데이트합니다!
+html.memberzone_my_video_upload_description = WOW.XXX - 최대 규모의 프리미엄 포르노 사이트인 MYLF, Brazzers, BLACKED, TeamSkeet 등에서 전체 길이의 무료 포르노 영화 컬렉션을 매일 업데이트합니다!
+html.videos_by_model_category_description.post_date = 날짜별로 정렬된 완전한 길이의 %1% %2% 포르노 컬렉션! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.videos_by_sponsor_groups_description.post_date = 날짜별로 정렬된 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.video_details_description2 = %1%과 %2%이 출연하는 전체 포르노 영화. 해상도: 4K HD. 출시 날짜: %m% %d%, %y%.
+html.video_details_description3 = %1%과 %2%이 출연하는 전체 포르노 영화. 해상도: 4K HD. 출시 날짜: %m% %d%, %y%.
+html.search_description_sort.post_date = 날짜별로 정렬된 무료 %1% 포르노 영화를 시청하세요. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.search_description_sort.video_viewed = 인기순으로 정렬된 무료 %1% 포르노 영화를 시청하세요. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.search_description_sort.rating = 등급별로 정렬된 무료 %1% 포르노 영화를 시청하세요. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+html.videos_by_category_title.post_date = %1% - 무료 섹스 비디오 - 신규 - WOW.XXX
+html.videos_by_category_title.rating = %1% - 무료 섹스 비디오 - 최고 등급 - WOW.XXX
+html.videos_by_category_title.video_viewed = %1% - 무료 섹스 비디오 - 가장 인기 많은 - WOW.XXX
+html.sponsors_videos_title.avg_videos_rating = %1% - 무료 섹스 비디오 - 최고 등급 - WOW.XXX
+html.videos_by_sponsor_groups_title.video_viewed = %1% - 무료 섹스 비디오 - 가장 인기 많은 - WOW.XXX
+html.videos_by_sponsor_groups_title.rating = %1% - 무료 섹스 비디오 - 최고 등급 - WOW.XXX
+html.videos_by_category_description.post_date = 날짜별로 정렬된 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.videos_by_category_description.rating = 비디오 등급별로 정렬된 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.videos_by_category_description.video_viewed = 인기순으로 정렬된 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.sponsors_videos_description.avg_videos_rating = 비디오 등급별로 정렬된 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.videos_by_sponsor_groups_description.video_viewed = 인기순으로 정렬된 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+html.videos_by_sponsor_groups_description.rating = 비디오 등급별로 정렬된 전체 길이의 %1% 포르노 컬렉션이 완성되었습니다! 최대 규모의 프리미엄 포르노 사이트에서 무료 섹스 영화를 시청하세요!
+videos.list_title_by_sorting.post_date = 새로운 포르노 비디오
+sponsors.list_title_index = 유행하는 포르노 사이트
+categories.list_title_index = 인기 카테고리
+models.list_title_index = 유행하는 여배우
+footer.primary_menu_terms = 이용 약관
+footer.primary_menu_privacy = 개인정보 보호정책
+footer.primary_menu_dmca = DCMA
+footer.primary_menu_2257 = 18 USG 2257
+footer.primary_menu_support = 연락하기
+pagination.last_page = 마지막 페이지
+pagination.first_page = 첫 페이지
+btn.see_all = 더보기
+models.list_label_no_image = 사진 없음
+search.related_search_title_default = 인기 검색 요청
+videos.video_details_label_sponsor = 채널
+videos.video_details_label_categories = 카테고리
+videos.video_details_label_models = 포르노스타
+videos.video_details_label_added_by = 동영상 제출자
+videos.video_details_label_views = 회 조회수
+videos.video_details_label_download = 다운로드
+common_list.load_more_related = 관련 동영상 더 보기
+common_list.load_more_related_m = 관련 동영상 더 보기
+categories.list_title_by_sorting.title = 알파벳순으로 정렬된 카테고리
+models.list_title_by_sorting.avg_videos_popularity = 가장 많이 본 여배우
+models.list_title_by_sorting.model_viewed = 가장 많이 본 여배우
+list_sorting_btn_filters = 필터
+list_sorting_text_sort = 정렬 기준
+models.list_sorting.title = 알파벳 순으로
+models.list_sorting.model_viewed = 인기 있는 비디오
+models.list_sorting.rating = 최고의 비디오
+models.list_sorting.total_videos = 총 동영상 수
+models.list_title_by_section_sorting.total_videos = 비디오가 가장 많은 여배우
+models.list_title_by_sorting.total_videos = 비디오가 가장 많은 여배우
+models.list_title_by_sorting.title = 여배우는 알파벳순으로 정렬
+models.list_title_by_section_sorting.title = 여배우는 알파벳순으로 정렬
+cookies.banner.text = 우리는 쿠키를 사용합니다. 자세한 내용은 쿠키 정책을 읽어보세요.
+cookies.banner.btn = 더 알아보기
+list_404_tex = 찾을 수 없습니다!
+list_404_btn = 홈페이지
+videos.list_title_by_search.relevance = %1%
+videos.list_title_by_search.post_date = %1% 무료 섹스 비디오 - 새 동영상
+videos.list_title_by_search.rating = %1% 무료 섹스 비디오 - 최고 평점 동영상
+videos.list_title_by_search.video_viewed = %1% 무료 섹스 비디오 - 인기 동영상
+videos.list_sorting.relevance = 가장 관련성이 높은
+videos.list_sorting.post_date = 최신
+videos.list_sorting.rating = 최상의
+videos.list_sorting.video_viewed = 가장 인기 많은
+sponsors.list_title_by_sorting.rating = 최고 평점 사이트
+sponsors.list_title_by_sorting.title = 알파벳순 Z-A
+sponsors.list_title_by_sorting.title2 = 알파벳순 A-Z
+sponsors.list_title_by_sorting.last_content_date = 최근 업데이트
+sponsors.list_title_by_sorting.total_videos = 동영상이 가장 많은 사이트
+sponsors.list_sorting.avg_videos_rating = 최상의
+sponsors.list_sorting.last_content_date = 업데이트 날짜
+sponsors.list_sorting.title = 알파벳순 Z-A
+sponsors.list_sorting.title2 = 알파벳순 A-Z
+sponsors.list_sorting.total_videos = 많은 동영상
+videos.list_title_by_sponsor.post_date = %1%의 새로운 동영상
+videos.list_title_by_sponsor.rating = %1%의 최고 평점 동영상
+videos.list_title_by_sponsor.video_viewed = %1%에서 가장 많이 본 동영상
+videos.list_title_by_model.post_date = %1%의 새로운 비디오
+videos.list_title_by_model.rating = %1%의 최고 평점 동영상
+videos.list_title_by_model.video_viewed = %1%의 가장 많이 본 동영상
+sponsors.list_cs.all_videos = %1%개 비디오 모두 보기
+html.seo_title = 무료 포르노 영화. 프리미엄 포르노를 무료로 시청하세요!
+videos.list_sorting_post_date_all = 모든 시간의
+videos.list_sorting_post_date.3 = 지난 3일
+videos.list_sorting_post_date.7 = 이번 주
+videos.list_sorting_post_date.30 = 이번 달
+videos.list_sorting_post_date.90 = 지난 3개월
+videos.list_sorting_post_date.180 = 지난 6개월
+models.gender_female = 여성
+models.gender_male = 남성
+memberzone.search_members_label_gender = 성별
+models.info_line1 = 국가
+models.alphabet_all = 모든 나라들
+advertisement.text_after_player = 광고
+advertisement.text_right_player = 광고
+header.primary_menu_upload = 비디오 업로드
+header.primary_menu_videos = 비디오
+header.primary_menu_latest = 최신
+header.primary_menu_top_rated = 최고 등급
+header.primary_menu_most_popular = 가장 많이 본
+header.primary_menu_categories = 카테고리
+header.primary_menu_models = 여배우
+header.primary_menu_sponsors = 포르노 사이트
+btn.view_all = 모두보기
+search_box.search_hint = 찾다
+albums.album_details_label_images = 이미지
+albums.album_details_label_description = 설명
+albums.album_details_label_categories = 카테고리
+albums.album_details_label_added_date = 제출된
+videos.list_label_full = 전체 비디오
+models.list_title_top_models_sidebar = 최고의 여배우
+categories.list_title_top_categories_sidebar = 상위 카테고리
+sponsors.list_title_top_sponsors_sidebar = 상위 사이트
+html.videos_by_sponsor_groups_keywords = %categories_as_string%
+html.videos_by_model_category_keywords = %alias%, %categories_as_string%
+html.videos_by_model_description.rating = 비디오 등급별로 정렬된 %1% 포르노 영화의 베스트 컬렉션. 가장 큰 프리미엄 포르노 사이트의 전체 길이 섹스 영화: Brazzers, MYLF, Private, TUSHY, KINK, RK 외 다수!
+search_suggestions.similar_sponsors_groups =
+btn.videos_by_sponsor_groups = 모든 비디오
+videos.list_title_by_sponsor_groups_all = %1% Network
+videos.list_title_by_sponsor_groups.post_date = %1%의 동영상
+videos.list_title_by_sponsor_groups.rating = %1%의 인기 동영상
+videos.list_title_by_sponsor_groups.video_viewed = %1%의 인기 동영상
+search_suggestions.similar_sponsors_groups =
+videos.list_title_by_sponsor_groups_all = %1% Network

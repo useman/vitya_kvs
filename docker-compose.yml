@@ -1,0 +1,25 @@
+services:
+  mysql:
+    container_name: mysql
+    image: percona/percona-server:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: oquoa8ooheth7ooY
+    user: mysql
+    volumes:
+      - '/dev/shm:/dev/shm'
+      - './mysql:/var/lib/mysql'
+    ports:
+      - 127.0.0.1:33063:3306
+    command:
+      - '--default-authentication-plugin=mysql_native_password'
+
+  apache2:
+    image: apache2
+    container_name: apache2
+    build:
+      context: ./apache2/
+      dockerfile: Dockerfile
+    ports:
+      - 127.0.0.1:80:80
+    volumes:
+      - ./kvs-wow:/var/www2/kvs-sites/kvs-wow/

@@ -1,0 +1,1 @@
+{{foreach item="item" name="items" from=$data}}{"value": {{$item.title|json_encode}}, "data": {"type": {{$lang.search_suggestions.similar_videos|json_encode}}, "url": {{$item.view_page_url|json_encode}}}}{{if !$smarty.foreach.items.last}},{{/if}}{{/foreach}}

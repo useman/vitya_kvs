@@ -1,0 +1,425 @@
+php_flag display_errors Off
+php_value upload_max_filesize 100M
+php_value post_max_size 100M
+
+ErrorDocument 404 /404.php
+
+RewriteEngine on
+RewriteBase /
+
+RewriteRule ^bi/bi/(.*)$ /bi/$1 [R=301,L]
+RewriteRule ^ms/ms/(.*)$ /ms/$1 [R=301,L]
+RewriteRule ^cs/cs/(.*)$ /cs/$1 [R=301,L]
+RewriteRule ^nl/nl/(.*)$ /nl/$1 [R=301,L]
+RewriteRule ^ro/ro/(.*)$ /ro/$1 [R=301,L]
+RewriteRule ^sv/sv/(.*)$ /sv/$1 [R=301,L]
+RewriteRule ^vi/vi/(.*)$ /vi/$1 [R=301,L]
+RewriteRule ^hi/hi/(.*)$ /hi/$1 [R=301,L]
+RewriteRule ^th/th/(.*)$ /th/$1 [R=301,L]
+RewriteRule ^br/br/(.*)$ /br/$1 [R=301,L]
+RewriteRule ^ko/ko/(.*)$ /ko/$1 [R=301,L]
+RewriteRule ^uk/uk/(.*)$ /uk/$1 [R=301,L]
+RewriteRule ^ja/ja/(.*)$ /ja/$1 [R=301,L]
+RewriteRule ^zh/zh/(.*)$ /zh/$1 [R=301,L]
+RewriteRule ^pt/pt/(.*)$ /pt/$1 [R=301,L]
+RewriteRule ^es/es/(.*)$ /es/$1 [R=301,L]
+RewriteRule ^it/it/(.*)$ /it/$1 [R=301,L]
+RewriteRule ^fr/fr/(.*)$ /fr/$1 [R=301,L]
+RewriteRule ^de/de/(.*)$ /de/$1 [R=301,L]
+RewriteRule ^ru/ru/(.*)$ /ru/$1 [R=301,L]
+
+# seo redirect rules ---------------------------------------------------------------------------------------------------
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^bi/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^ms/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^cs/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^nl/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^ro/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^sv/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^vi/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^hi/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^th/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^br/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^ko/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^uk/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^ja/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^zh/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^pt/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^es/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^it/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^fr/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^de/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+RewriteCond %{ENV:REDIRECT_REWRITTEN} !=1
+RewriteRule ^ru/(.*) /$1 [L,QSA,E=REWRITTEN:1]
+
+# redirect all index.php to the folder root
+
+RewriteCond %{THE_REQUEST} ^.*/index\.php
+RewriteRule ^(.*)index.php$ /$1 [R=301,L]
+
+# redirect all script.php/blabla to website root
+
+RewriteRule ^.+\.php/ / [R=301,L]
+
+# automatically add slash at the end
+
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteCond %{REQUEST_URI} !\..+$
+# RewriteCond %{REQUEST_URI} !/$
+# RewriteCond %{REQUEST_URI} !^/embed/
+# RewriteCond %{REQUEST_URI} !^/(bi|ms|cs|nl|ro|sv|vi|hi|th|br|ko|uk|ja|zh|pt|es|it|fr|de|ru)/
+# RewriteRule (.*) /$1/ [R=301,L]
+
+# global ---------------------------------------------------------------------------------------------------------------
+
+RewriteRule ^upload/$           upload_video.php [L,QSA]
+RewriteRule ^support/$          support.php [L,QSA]
+RewriteRule ^privacy/$          privacy.php [L,QSA]
+RewriteRule ^terms/$            terms.php [L,QSA]
+RewriteRule ^dmca/$             dmca.php [L,QSA]
+RewriteRule ^2257/$             2257.php [L,QSA]
+
+
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/latest-updates/([0-9]+)/$ /search.php?q=$1&sort_by=post_date&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/latest-updates/$ /search.php?q=$1&sort_by=post_date [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/top-rated/([0-9]+)/$ /search.php?q=$1&sort_by=rating&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/top-rated/$ /search.php?q=$1&sort_by=rating [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/most-popular/([0-9]+)/$ /search.php?q=$1&sort_by=video_viewed&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/most-popular/$ /search.php?q=$1&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/relevance/([0-9]+)/$ /search.php?q=$1&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/relevance/$ /search.php?q=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/([0-9]+)/$   search.php?q=$1&from=$2&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/([^/]+)/$   search.php?q=$1&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?search/$           search.php [L,QSA]
+
+RewriteRule ^link/([^/]+)/$     redirect_cs.php?dir=$1 [L,QSA]
+
+RewriteRule ^random_video(/)?$  redirect_random_video.php [L,QSA]
+RewriteRule ^random_album(/)?$  redirect_random_album.php [L,QSA]
+
+# posts example --------------------------------------------------------------------------------------------------------
+
+RewriteRule ^news/$                     posts_list.php?post_type=news [L,QSA]
+RewriteRule ^news/([0-9]+)/$            posts_list.php?post_type=news&from=$1 [L,QSA]
+RewriteRule ^news/([0-9]+)/([^/]+)/$    view_post.php?id=$1&dir=$2 [L,QSA]
+RewriteRule ^news/([^/]+)/$             view_post.php?dir=$1 [L,QSA]
+
+# videos ---------------------------------------------------------------------------------------------------------------
+
+RewriteRule ^(?:[^/]+/)?latest-updates/([0-9]+)/$      videos_list_latest.php?from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/$               videos_list_latest.php [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?latest-updates/3-days/([0-9]+)/$      videos_list_latest.php?from=$1&post_date_from=3 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/3-days/$               videos_list_latest.php?post_date_from=3 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/this-week/([0-9]+)/$      videos_list_latest.php?from=$1&post_date_from=7 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/this-week/$               videos_list_latest.php?post_date_from=7 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/this-month/([0-9]+)/$      videos_list_latest.php?from=$1&post_date_from=30 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/this-month/$               videos_list_latest.php?post_date_from=30 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/3-months/([0-9]+)/$      videos_list_latest.php?from=$1&post_date_from=90 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/3-months/$               videos_list_latest.php?post_date_from=90 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/6-months/([0-9]+)/$      videos_list_latest.php?from=$1&post_date_from=180 [L,QSA]
+RewriteRule ^(?:[^/]+/)?latest-updates/6-months/$               videos_list_latest.php?post_date_from=180 [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?most-popular/month/([0-9]+)/$ /videos_list.php?sort_by=video_viewed_month&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?most-popular/month/$ /videos_list.php?sort_by=video_viewed_month [L,QSA]
+RewriteRule ^(?:[^/]+/)?most-popular/week/([0-9]+)/$ /videos_list.php?sort_by=video_viewed_week&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?most-popular/week/$ /videos_list.php?sort_by=video_viewed_week [L,QSA]
+RewriteRule ^(?:[^/]+/)?most-popular/today/([0-9]+)/$ /videos_list.php?sort_by=video_viewed_today&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?most-popular/today/$ /videos_list.php?sort_by=video_viewed_today [L,QSA]
+RewriteRule ^(?:[^/]+/)?most-popular/all/([0-9]+)/$ /videos_list.php?sort_by=video_viewed&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?most-popular/all/$ /videos_list.php?sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?most-popular/([0-9]+)/$        videos_list.php?sort_by=video_viewed_week&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?most-popular/$                 videos_list.php?sort_by=video_viewed_week [L,QSA]
+
+RewriteRule ^categories/([0-9]+)/$          categories_videos.php?from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/$                   categories_videos.php [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/latest-updates/([0-9]+)/$ /videos_list.php?category=$1&sort_by=post_date&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/latest-updates/$ /videos_list.php?category=$1&sort_by=post_date [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/most-relevant/([0-9]+)/$ /videos_list.php?category=$1&sort_by=ctr&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/most-relevant/$ /videos_list.php?category=$1&sort_by=ctr [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/top-rated/([0-9]+)/$ /videos_list.php?category=$1&sort_by=rating&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/top-rated/$ /videos_list.php?category=$1&sort_by=rating [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/most-popular/today/$ /videos_list.php?category=$1&sort_by=video_viewed_today [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/most-popular/([0-9]+)/$ /videos_list.php?category=$1&sort_by=video_viewed&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/most-popular/$ /videos_list.php?category=$1&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/([0-9]+)/$  videos_list.php?category=$1&from=$2&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?categories/([^/]+)/$           videos_list.php?category=$1&sort_by=video_viewed [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?sites/title-az/([0-9]+)/$              sponsors_videos.php?type_sort=az&from=$1&sort_by=title [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/title-az/$                       sponsors_videos.php?type_sort=az&sort_by=title [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/title-za/([0-9]+)/$              sponsors_videos.php?type_sort=za&from=$1&sort_by=title [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/title-za/$                       sponsors_videos.php?type_sort=za&sort_by=title [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/most-popular/([0-9]+)/$              sponsors_videos.php?from=$1&sort_by=avg_videos_popularity [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/most-popular/$                       sponsors_videos.php?sort_by=avg_videos_popularity [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/last-update/([0-9]+)/$              sponsors_videos.php?from=$1&sort_by=last_content_date [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/last-update/$                       sponsors_videos.php?sort_by=last_content_date [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/top-rated/([0-9]+)/$              sponsors_videos.php?from=$1&sort_by=avg_videos_rating [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/top-rated/$                       sponsors_videos.php?sort_by=avg_videos_rating [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/total-videos/([0-9]+)/$              sponsors_videos.php?from=$1&sort_by=total_videos [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/total-videos/$                       sponsors_videos.php?sort_by=total_videos [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/([0-9]+)/$               sponsors_videos.php?from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/$                        sponsors_videos.php [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?sites/([^/]+)/latest-updates/([0-9]+)/$ /videos_list.php?cs=$1&sort_by=post_date&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/([^/]+)/latest-updates/$ /videos_list.php?cs=$1&sort_by=post_date [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/([^/]+)/top-rated/([0-9]+)/$ /videos_list.php?cs=$1&sort_by=rating&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/([^/]+)/top-rated/$ /videos_list.php?cs=$1&sort_by=rating [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/([^/]+)/most-popular/([0-9]+)/$ /videos_list.php?cs=$1&sort_by=video_viewed&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/([^/]+)/most-popular/$ /videos_list.php?cs=$1&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/([^/]+)/([0-9]+)/$       videos_list.php?cs=$1&from=$2&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?sites/([^/]+)/$                videos_list.php?cs=$1&sort_by=video_viewed [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?networks/([^/]+)/latest-updates/([0-9]+)/$ /videos_list.php?cs_group=$1&sort_by=post_date&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?networks/([^/]+)/latest-updates/$ /videos_list.php?cs_group=$1&sort_by=post_date [L,QSA]
+RewriteRule ^(?:[^/]+/)?networks/([^/]+)/top-rated/([0-9]+)/$ /videos_list.php?cs_group=$1&sort_by=rating&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?networks/([^/]+)/top-rated/$ /videos_list.php?cs_group=$1&sort_by=rating [L,QSA]
+RewriteRule ^(?:[^/]+/)?networks/([^/]+)/most-popular/([0-9]+)/$ /videos_list.php?cs_group=$1&sort_by=video_viewed&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?networks/([^/]+)/most-popular/$ /videos_list.php?cs_group=$1&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?networks/([^/]+)/([0-9]+)/$       videos_list.php?cs_group=$1&from=$2&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?networks/([^/]+)/$                videos_list.php?cs_group=$1&sort_by=video_viewed [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?models/title/([0-9]+)/$              models_videos.php?from=$1&sort_by=title [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/title/$                       models_videos.php?sort_by=title [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/most-popular/([0-9]+)/$              models_videos.php?from=$1&sort_by=avg_videos_popularity [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/most-popular/$                       models_videos.php?sort_by=avg_videos_popularity [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/top-rated/([0-9]+)/$              models_videos.php?from=$1&sort_by=avg_videos_rating [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/top-rated/$                       models_videos.php?sort_by=avg_videos_rating [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/total-videos/([0-9]+)/$              models_videos.php?from=$1&sort_by=total_videos [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/total-videos/$                       models_videos.php?sort_by=total_videos [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([0-9]+)/$              models_videos.php?from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/$                       models_videos.php [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/latest-updates/([0-9]+)/$ /videos_list.php?model=$1&sort_by=post_date&from=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/latest-updates/$ /videos_list.php?model=$1&sort_by=post_date [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/top-rated/([0-9]+)/$ /videos_list.php?model=$1&sort_by=rating&from=$2&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/top-rated/$ /videos_list.php?model=$1&sort_by=rating&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/most-popular/([0-9]+)/$ /videos_list.php?model=$1&sort_by=video_viewed&from=$2&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/most-popular/$ /videos_list.php?model=$1&sort_by=video_viewed&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/([0-9]+)/$      videos_list.php?model=$1&from=$2&ipp=100&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/$               videos_list.php?model=$1&ipp=100&sort_by=video_viewed [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/([^/]+)/latest-updates/([0-9]+)/$ /videos_list.php?model=$1&category=$2&sort_by=post_date&from=$3&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/([^/]+)/latest-updates/$ /videos_list.php?model=$1&category=$2&sort_by=post_date&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/([^/]+)/top-rated/([0-9]+)/$ /videos_list.php?model=$1&category=$2&sort_by=rating&from=$3&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/([^/]+)/top-rated/$ /videos_list.php?model=$1&category=$2&sort_by=rating&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/([^/]+)/most-popular/([0-9]+)/$ /videos_list.php?model=$1&category=$2&sort_by=video_viewed&from=$3&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/([^/]+)/most-popular/$ /videos_list.php?model=$1&category=$2&sort_by=video_viewed&ipp=100 [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/([^/]+)/([0-9]+)/$      videos_list.php?model=$1&category=$2&from=$3&ipp=100&sort_by=video_viewed [L,QSA]
+RewriteRule ^(?:[^/]+/)?models/([^/]+)/([^/]+)/$               videos_list.php?model=$1&category=$2&ipp=100&sort_by=video_viewed [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?top-rated/month/([0-9]+)/$ /videos_list.php?sort_by=rating_month&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?top-rated/month/$ /videos_list.php?sort_by=rating_month [L,QSA]
+RewriteRule ^(?:[^/]+/)?top-rated/week/([0-9]+)/$ /videos_list.php?sort_by=rating_week&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?top-rated/week/$ /videos_list.php?sort_by=rating_week [L,QSA]
+RewriteRule ^(?:[^/]+/)?top-rated/today/([0-9]+)/$ /videos_list.php?sort_by=rating_today&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?top-rated/today/$ /videos_list.php?sort_by=rating_today [L,QSA]
+RewriteRule ^(?:[^/]+/)?top-rated/all/([0-9]+)/$ /videos_list.php?sort_by=rating&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?top-rated/all/$ /videos_list.php?sort_by=rating [L,QSA]
+RewriteRule ^(?:[^/]+/)?top-rated/([0-9]+)/$           videos_list.php?sort_by=rating_week&from=$1 [L,QSA]
+RewriteRule ^(?:[^/]+/)?top-rated/$                    videos_list.php?sort_by=rating_week [L,QSA]
+
+RewriteRule ^tags/$                         tags_videos.php [L,QSA]
+RewriteRule ^tags/([^/]+)/([0-9]+)/$        videos_list.php?tag=$1&from=$2 [L,QSA]
+RewriteRule ^tags/([^/]+)/$                 videos_list.php?tag=$1 [L,QSA]
+
+RewriteRule ^channels/([0-9]+)/$            channels.php?from=$1 [L,QSA]
+RewriteRule ^channels/$                     channels.php [L,QSA]
+RewriteRule ^channels/([^/]+)/([0-9]+)/$    videos_list.php?dvd=$1&from=$2 [L,QSA]
+RewriteRule ^channels/([^/]+)/$             videos_list.php?dvd=$1 [L,QSA]
+
+RewriteRule ^private/([0-9]+)/$             videos_list.php?is_private=1&from=$1 [L,QSA]
+RewriteRule ^private/$                      videos_list.php?is_private=1 [L,QSA]
+
+RewriteRule ^premium/([0-9]+)/$             videos_list.php?is_private=2&from=$1 [L,QSA]
+RewriteRule ^premium/$                      videos_list.php?is_private=2 [L,QSA]
+
+RewriteRule ^rss/$                          rss_videos.php [L,QSA]
+RewriteRule ^rss/tags/([^/]+)/$             rss_videos.php?tag=$1 [L,QSA]
+RewriteRule ^rss/categories/([^/]+)/$       rss_videos.php?category=$1 [L,QSA]
+RewriteRule ^rss/models/([^/]+)/$           rss_videos.php?model=$1 [L,QSA]
+RewriteRule ^rss/sites/([^/]+)/$            rss_videos.php?cs=$1 [L,QSA]
+RewriteRule ^rss/channels/([^/]+)/$         rss_videos.php?dvd=$1 [L,QSA]
+RewriteRule ^rss/private/$                  rss_videos.php?is_private=1 [L,QSA]
+RewriteRule ^rss/premium/$                  rss_videos.php?is_private=2 [L,QSA]
+
+RewriteRule ^(?:[^/]+/)?videos/([0-9]+)/([^/]+)/$      view_video.php?id=$1&dir=$2 [L,QSA]
+RewriteRule ^(?:[^/]+/)?videos/([^/]+)/$               view_video.php?dir=$1 [L,QSA]
+
+# albums ---------------------------------------------------------------------------------------------------------------
+
+RewriteRule ^albums/([0-9]+)/$                      albums_list.php?from=$1 [L,QSA]
+RewriteRule ^albums/$                               albums_list.php [L,QSA]
+
+RewriteRule ^albums/top-rated/([0-9]+)/$            albums_list.php?sort_by=rating&from=$1 [L,QSA]
+RewriteRule ^albums/top-rated/$                     albums_list.php?sort_by=rating [L,QSA]
+
+RewriteRule ^albums/most-popular/([0-9]+)/$         albums_list.php?sort_by=album_viewed&from=$1 [L,QSA]
+RewriteRule ^albums/most-popular/$                  albums_list.php?sort_by=album_viewed [L,QSA]
+
+RewriteRule ^albums/categories/([0-9]+)/$           categories_albums.php?from=$1 [L,QSA]
+RewriteRule ^albums/categories/$                    categories_albums.php [L,QSA]
+RewriteRule ^albums/categories/([^/]+)/([0-9]+)/$   albums_list.php?category=$1&from=$2 [L,QSA]
+RewriteRule ^albums/categories/([^/]+)/$            albums_list.php?category=$1 [L,QSA]
+
+RewriteRule ^albums/sites/([0-9]+)/$                sponsors_albums.php?from=$1 [L,QSA]
+RewriteRule ^albums/sites/$                         sponsors_albums.php [L,QSA]
+RewriteRule ^albums/sites/([^/]+)/([0-9]+)/$        albums_list.php?cs=$1&from=$2 [L,QSA]
+RewriteRule ^albums/sites/([^/]+)/$                 albums_list.php?cs=$1 [L,QSA]
+
+RewriteRule ^albums/models/([0-9]+)/$               models_albums.php?from=$1 [L,QSA]
+RewriteRule ^albums/models/$                        models_albums.php [L,QSA]
+RewriteRule ^albums/models/([^/]+)/([0-9]+)/$       albums_list.php?model=$1&from=$2 [L,QSA]
+RewriteRule ^albums/models/([^/]+)/$                albums_list.php?model=$1 [L,QSA]
+
+RewriteRule ^albums/tags/$                          tags_albums.php [L,QSA]
+RewriteRule ^albums/tags/([^/]+)/([0-9]+)/$         albums_list.php?tag=$1&from=$2 [L,QSA]
+RewriteRule ^albums/tags/([^/]+)/$                  albums_list.php?tag=$1 [L,QSA]
+
+RewriteRule ^albums/private/([0-9]+)/$              albums_list.php?is_private=1&from=$1 [L,QSA]
+RewriteRule ^albums/private/$                       albums_list.php?is_private=1 [L,QSA]
+
+RewriteRule ^albums/premium/([0-9]+)/$              albums_list.php?is_private=2&from=$1 [L,QSA]
+RewriteRule ^albums/premium/$                       albums_list.php?is_private=2 [L,QSA]
+
+RewriteRule ^albums/rss/$                           rss_albums.php [L,QSA]
+RewriteRule ^albums/rss/tags/([^/]+)/$              rss_albums.php?tag=$1 [L,QSA]
+RewriteRule ^albums/rss/categories/([^/]+)/$        rss_albums.php?category=$1 [L,QSA]
+RewriteRule ^albums/rss/models/([^/]+)/$            rss_albums.php?model=$1 [L,QSA]
+RewriteRule ^albums/rss/sites/([^/]+)/$             rss_albums.php?cs=$1 [L,QSA]
+RewriteRule ^albums/rss/private/$                   rss_albums.php?is_private=1 [L,QSA]
+RewriteRule ^albums/rss/premium/$                   rss_albums.php?is_private=2 [L,QSA]
+
+RewriteRule ^albums/([0-9]+)/([^/]+)/$              view_album.php?id=$1&dir=$2 [L,QSA]
+RewriteRule ^albums/([^/]+)/$                       view_album.php?dir=$1 [L,QSA]
+
+# playlists ------------------------------------------------------------------------------------------------------------
+
+RewriteRule ^playlists/([0-9]+)/([^/]+)/$   view_playlist.php?id=$1&dir=$2 [L,QSA]
+RewriteRule ^playlists/([0-9]+)/$           playlists_list.php?from=$1 [L,QSA]
+RewriteRule ^playlists/$                    playlists_list.php [L,QSA]
+
+# community ------------------------------------------------------------------------------------------------------------
+
+RewriteRule ^members/$                              community.php [L,QSA]
+
+RewriteRule ^members/([0-9]+)/$                     member_profile_view.php?user_id=$1 [L,QSA]
+RewriteRule ^members/([0-9]+)/videos/$              member_profile_view.php?user_id=$1&type=videos&ipp=12 [L,QSA]
+RewriteRule ^members/([0-9]+)/albums/$              member_profile_view.php?user_id=$1&type=albums&ipp=12 [L,QSA]
+RewriteRule ^members/([0-9]+)/friends/$             member_profile_view.php?user_id=$1&type=friends&ipp=20 [L,QSA]
+RewriteRule ^members/([0-9]+)/favorites/videos/$    member_profile_view.php?user_id=$1&type=fav_videos&ipp=12 [L,QSA]
+RewriteRule ^members/([0-9]+)/favorites/albums/$    member_profile_view.php?user_id=$1&type=fav_albums&ipp=12 [L,QSA]
+RewriteRule ^members/([0-9]+)/playlists/$           member_profile_view.php?user_id=$1&type=playlists&ipp=12 [L,QSA]
+RewriteRule ^members/([0-9]+)/playlists/([0-9]+)/$  member_profile_view.php?user_id=$1&type=fav_videos&ipp=12&playlist_id=$2 [L,QSA]
+RewriteRule ^members/([0-9]+)/channels/$            member_profile_view.php?user_id=$1&type=channels&ipp=12 [L,QSA]
+
+RewriteRule ^my/$                                   member_profile_my.php [L,QSA]
+RewriteRule ^my/videos/$                            member_profile_my.php?type=videos&ipp=12 [L,QSA]
+RewriteRule ^my/albums/$                            member_profile_my.php?type=albums&ipp=12 [L,QSA]
+RewriteRule ^my/friends/$                           member_profile_my.php?type=friends&ipp=20 [L,QSA]
+RewriteRule ^my/favorites/videos/$                  member_profile_my.php?type=fav_videos&fav_type=0&ipp=12 [L,QSA]
+RewriteRule ^my/favorites/videos-watch-later/$      member_profile_my.php?type=fav_videos&fav_type=1&ipp=12 [L,QSA]
+RewriteRule ^my/favorites/albums/$                  member_profile_my.php?type=fav_albums&fav_type=0&ipp=12 [L,QSA]
+RewriteRule ^my/favorites/albums-see-later/$        member_profile_my.php?type=fav_albums&fav_type=1&ipp=12 [L,QSA]
+RewriteRule ^my/playlists/$                         member_profile_my.php?type=playlists&ipp=12 [L,QSA]
+RewriteRule ^my/playlists/([0-9]+)/$                member_profile_my.php?type=fav_videos&ipp=12&playlist_id=$1 [L,QSA]
+RewriteRule ^my/channels/$                          member_profile_my.php?type=channels&ipp=12 [L,QSA]
+RewriteRule ^my/channels/([0-9]+)/$                 member_profile_my.php?type=channel&ipp=12&dvd_id=$1 [L,QSA]
+RewriteRule ^my/subscriptions/$                     member_profile_my.php?type=subscriptions [L,QSA]
+RewriteRule ^my/purchases/$                         member_profile_my.php?type=purchases [L,QSA]
+RewriteRule ^my/messages/$                          member_profile_my.php?type=messages [L,QSA]
+RewriteRule ^my/messages/([0-9]+)/$                 member_profile_my.php?type=conversation&conversation_user_id=$1 [L,QSA]
+
+RewriteRule ^logout/$                               logout.php [L,QSA]
+RewriteRule ^email/$                                email_links.php [L,QSA]
+RewriteRule ^payments/$                             payment_links.php [L,QSA]
+
+RewriteRule ^login/$                                index.php?mode=async&function=get_block&block_id=logon_logon_form&global=true [L,QSA]
+RewriteRule ^login-required/$                       index.php?mode=async&function=get_block&block_id=logon_logon_form&global=true&error=only_for_members [L,QSA]
+RewriteRule ^signup/$                               index.php?mode=async&function=get_block&block_id=signup_signup_form_simple&global=true [L,QSA]
+RewriteRule ^upgrade/$                              index.php?mode=async&function=get_block&block_id=upgrade_upgrade_access&global=true [L,QSA]
+RewriteRule ^reset-password/$                       index.php?mode=async&function=get_block&block_id=signup_reset_password_form&global=true [L,QSA]
+RewriteRule ^resend-confirmation/$                  index.php?mode=async&function=get_block&block_id=signup_resend_confirmation_form&global=true [L,QSA]
+
+RewriteRule ^create-playlist/$                      index.php?mode=async&function=get_block&block_id=playlist_edit_edit_playlist_form&global=true [L,QSA]
+RewriteRule ^select-playlist/$                      index.php?mode=async&function=get_block&block_id=list_playlists_playlists_selector&global=true [L,QSA]
+RewriteRule ^edit-playlist/([0-9]+)/$               index.php?mode=async&function=get_block&block_id=playlist_edit_edit_playlist_form&global=true&playlist_id=$1 [L,QSA]
+
+RewriteRule ^create-channel/$                       index.php?mode=async&function=get_block&block_id=dvd_edit_edit_channel_form&global=true [L,QSA]
+RewriteRule ^edit-channel/([0-9]+)/$                index.php?mode=async&function=get_block&block_id=dvd_edit_edit_channel_form&global=true&dvd_id=$1 [L,QSA]
+
+RewriteRule ^edit-profile/$                         index.php?mode=async&function=get_block&block_id=member_profile_edit_edit_profile_forms_advanced&global=true&action=change_profile [L,QSA]
+RewriteRule ^change-password/$                      index.php?mode=async&function=get_block&block_id=member_profile_edit_edit_profile_forms_advanced&global=true&action=change_pass [L,QSA]
+RewriteRule ^change-email/$                         index.php?mode=async&function=get_block&block_id=member_profile_edit_edit_profile_forms_advanced&global=true&action=change_email [L,QSA]
+RewriteRule ^delete-profile/$                       index.php?mode=async&function=get_block&block_id=member_profile_delete_delete_profile_form&global=true [L,QSA]
+
+RewriteRule ^feedback/$                             index.php?mode=async&function=get_block&block_id=feedback_feedback_form&global=true [L,QSA]
+RewriteRule ^captcha/([^/]*)/$                      index.php?mode=async&function=show_security_code&captcha_id=$1 [L,QSA]
+
+RewriteRule ^upload-video/$                         member_profile_my.php?type=upload_video [L,QSA]
+RewriteRule ^upload-channel/([0-9]+)/$              member_profile_my.php?type=upload_video&dvd_id=$1 [L,QSA]
+RewriteRule ^upload-video-preview/([^/]*)/$         member_profile_my.php?mode=async&action=video_preview&file=$1 [L,QSA]
+RewriteRule ^edit-video/([0-9]+)/$                  member_profile_my.php?type=upload_video&video_id=$1 [L,QSA]
+
+RewriteRule ^upload-photos/$                        member_profile_my.php?type=upload_album [L,QSA]
+RewriteRule ^upload-photos-preview/([^/]*)/$        member_profile_my.php?mode=async&action=album_preview&files=$1 [L,QSA]
+RewriteRule ^edit-photos/([0-9]+)/$                 member_profile_my.php?type=upload_album&album_id=$1 [L,QSA]
+
+RewriteRule ^categories-selector/$                  index.php?mode=async&function=get_block&block_id=list_categories_categories_selector&global=true [L,QSA]
+RewriteRule ^models-selector/$                      index.php?mode=async&function=get_block&block_id=list_models_models_selector&global=true [L,QSA]
+
+RewriteRule ^suggest/$                              search_suggestions.php [L,QSA]
+
+# SYSTEM / DO NOT CHANGE -----------------------------------------------------------------------------------------------
+# RewriteRule ^sitemap/$ index.php [L,QSA]
+# RewriteRule ^sitemap\.xml$ index.php [L,QSA]
+RewriteRule ^sitemap/$ sitemap.php [L,QSA]
+RewriteRule ^sitemap\.xml$ sitemap.php [L,QSA]
+RewriteRule ^embed/([0-9]+)/?$ player/iframe_embed.php?video_id=$1 [L,QSA]
+RewriteRule ^related_videos_html/([0-9]+)/?$ related_videos_html.php?video_id=$1 [L,QSA]
+RewriteRule ^get_file/([0-9]+)/([^/]*)/(.*)$ get_file.php?sg_id=$1&hash=$2&file=$3 [L,QSA]
+RewriteRule ^get_image/([0-9]+)/([^/]*)/(.*)/$ get_image.php?sg_id=$1&hash=$2&file=$3 [L,QSA]
+# END SYSTEM -----------------------------------------------------------------------------------------------------------
+
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

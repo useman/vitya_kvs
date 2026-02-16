@@ -1,0 +1,7 @@
+<plugin>
+	<plugin_name>KVS Update Assistant</plugin_name>
+	<author>Kernel Team</author>
+	<version>1.10</version>
+	<kvs_version>5.3.0</kvs_version>
+	<plugin_types>manual</plugin_types>
+</plugin>

@@ -1,0 +1,10 @@
+a:5:{s:5:"title";s:21:"Video View bottom adv";s:11:"external_id";s:29:"spot_view_page_bottom_default";s:6:"geo_ip";i:0;s:3:"ads";a:2:{i:23;a:16:{s:16:"advertisement_id";i:23;s:5:"title";s:28:"View page advertising mobile";s:9:"is_active";i:0;s:14:"show_from_date";s:10:"0000-00-00";s:12:"show_to_date";s:10:"0000-00-00";s:14:"show_from_time";i:0;s:12:"show_to_time";i:0;s:7:"devices";a:2:{i:0;s:5:"phone";i:1;s:6:"tablet";}s:8:"browsers";a:0:{}s:5:"users";a:0:{}s:9:"countries";s:0:"";s:12:"category_ids";a:0:{}s:20:"exclude_category_ids";a:0:{}s:4:"code";s:453:"<div class="center-spot">
+	<!-- Ads Managed by AdSpyglass.com -->
+	<script async src="//cdn.tapioni.com/asg-iframe.js"></script>
+	<iframe class="na" frameborder="0" scrolling="no" width="300" height="100" sandbox="allow-scripts allow-popups allow-forms allow-same-origin" loading="lazy" src="//a.labadena.com/api/spots/453310?p=1&s1=%subid1%&kw="></iframe>
+</div>
+<div class="sponsor-advertisement" style="text-align: center;" id="underplayer">
+	
+</div>";s:3:"url";s:0:"";s:4:"v5.2";i:1;}i:458714;a:16:{s:16:"advertisement_id";i:458714;s:5:"title";s:29:"View page advertising desktop";s:9:"is_active";i:0;s:14:"show_from_date";s:10:"0000-00-00";s:12:"show_to_date";s:10:"0000-00-00";s:14:"show_from_time";i:0;s:12:"show_to_time";i:0;s:7:"devices";a:1:{i:0;s:2:"pc";}s:8:"browsers";a:0:{}s:5:"users";a:0:{}s:9:"countries";s:0:"";s:12:"category_ids";a:0:{}s:20:"exclude_category_ids";a:0:{}s:4:"code";s:326:"<!-- Ads Managed by AdSpyglass.com -->
+<script async src="//cdn.tapioni.com/asg-iframe.js"></script>
+<iframe class="na" frameborder="0" scrolling="no" width="728" height="90" sandbox="allow-scripts allow-popups allow-forms allow-same-origin" loading="lazy" src="//a.labadena.com/api/spots/453309?p=1&s1=%subid1%&kw="></iframe>";s:3:"url";s:0:"";s:4:"v5.2";i:1;}}s:8:"template";s:5:"%ADV%";}

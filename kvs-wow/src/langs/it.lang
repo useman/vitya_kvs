@@ -1,0 +1,901 @@
+# syntax rules:
+# #comment
+# key = value
+# key = array(value1, value2, ..., valueN)
+
+# ======================================================================================================================
+# common & global
+# ======================================================================================================================
+
+php.default_lang = it_IT.UTF8
+header.default_lang = it
+
+header.greeting_member = Ciao, %1%
+
+header.action_signup = Iscrizione
+header.action_login = Accedere
+header.action_logout = Uscire
+header.action_profile = Profilo
+header.action_playlists = Playlist (%1%)
+header.action_fav_videos = Video preferiti (%1%)
+header.action_fav_albums = Album preferiti (%1%)
+header.action_subscriptions = Iscrizioni (%1%)
+header.action_messages = Messaggi (%1%)
+
+header.primary_menu_home = Home
+header.primary_menu_albums = Album
+header.primary_menu_channels = Reti
+header.primary_menu_playlists = Playlist
+header.primary_menu_community = Comunità
+header.secondary_menu_tokens = [count]%1% gettoni || 1: 1 gettone[/count]
+
+
+footer.primary_menu_home = Home
+footer.primary_menu_profile = Profilo
+footer.primary_menu_fav_videos = Video preferiti (%1%)
+footer.primary_menu_fav_albums = Album preferiti (%1%)
+footer.primary_menu_signup = Iscrizione
+footer.primary_menu_login = Accedere
+
+footer.copyright_year = 2005
+footer.copyright_text = Tutti i diritti riservati.
+footer.site_text = Copyright ©
+
+common_list.link_more_items = Altro (%1%)
+common_list.no_data = Questa lista è vuota.
+common_list.paginated_postfix = , pag. %1%
+common_list.load_more = Mostra altro...
+
+common_forms.file_upload_btn_browse = Scegliere...
+common_forms.file_upload_btn_change = Cambiare...
+common_forms.field_select_day = giorno...
+common_forms.field_select_month = mese...
+common_forms.field_select_month_values.1 = Gennaio
+common_forms.field_select_month_values.2 = Febbraio
+common_forms.field_select_month_values.3 = Marzo
+common_forms.field_select_month_values.4 = aprile
+common_forms.field_select_month_values.5 = Maggio
+common_forms.field_select_month_values.6 = Giugno
+common_forms.field_select_month_values.7 = Luglio
+common_forms.field_select_month_values.8 = agosto
+common_forms.field_select_month_values.9 = settembre
+common_forms.field_select_month_values.10 = ottobre
+common_forms.field_select_month_values.11 = novembre
+common_forms.field_select_month_values.12 = Dicembre
+common_forms.field_select_year = anno...
+common_forms.field_select_default = scegliere...
+common_forms.field_captcha = Codice di protezione
+common_forms.field_captcha_image = Immagine di protezione
+common_forms.field_captcha_hint = Per favore, confermi che Lei non è un programma automatico.
+common_forms.field_filter_hint = Scrivi il titolo per diminuire la lista
+
+date_format.right_now = adesso
+date_format.unknown = ignoto
+
+date_format.long.seconds = [count]%1% secondi || 1: 1 secondo[/count] fa
+date_format.long.minutes = [count]%1% minuti || 1: 1 minuto[/count] fa
+date_format.long.hours = [count]%1% ore || 1: 1 ora[/count] fa
+date_format.long.days = [count]%1% giorni || 1: 1 giorno[/count] fa
+date_format.long.weeks = [count]%1% settimane || 1: 1 settimana[/count] fa
+date_format.long.months = [count]%1% mesi || 1: 1 mese[/count] fa
+date_format.long.years = [count]%1% anni || 1: 1 anno[/count] fa
+
+date_format.short.seconds = [count]%1% secondi || 1: 1 secondo[/count]
+date_format.short.minutes = [count]%1% minuti || 1: 1 minuto[/count]
+date_format.short.hours = [count]%1% ore || 1: 1 ora[/count]
+date_format.short.days = [count]%1% giorni || 1: 1 giorno[/count]
+date_format.short.weeks = [count]%1% settimane || 1: 1 settimana[/count]
+date_format.short.months = [count]%1% mesi || 1: 1 mese[/count]
+date_format.short.years = [count]%1% anni || 1: 1 anno[/count]
+
+search_filtering.title = Impostazioni di ricerca
+search_filtering.search_options_text = Ricerca del testo
+
+search_suggestions.similar_videos = Video
+search_suggestions.similar_albums = Album
+
+error_404.title = 404 / Pagina non trovata
+
+# ======================================================================================================================
+# HTML page titles, descs and keywords, SE optimization
+# ======================================================================================================================
+
+html.default_title = Titolo del sito predefinito
+html.default_description = Descrizione del sito predefinito.
+html.default_keywords = parole chiavi predefiniti
+
+# %1% - original page title, %2% - page number
+html.default_paginated_title = %1% #%2%
+html.default_paginated_description = %1% pagina %2%.
+
+html.index_title = Video Porno Gratuiti in Tutta la loro Lunghezza - WOW.XXX
+html.index_description =
+html.index_keywords =
+html.index_seo_text = Sample SEO text for showing on index page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.error_404_title = Spiacenti, Pagina non Trovata - WOW.XXX
+html.error_404_description =
+html.error_404_keywords =
+html.error_404_seo_text =
+
+html.email_links_title = Conferma su email
+html.email_links_description =
+html.email_links_keywords =
+
+html.payment_links_title = Trattamento dei pagamenti
+html.payment_links_description =
+html.payment_links_keywords =
+
+html.advanced_search_title = Ricerca avanzata
+html.advanced_search_description =
+html.advanced_search_keywords =
+
+# %search_keyword%
+html.search_title = Video Porno %1% Gratuiti - WOW.XXX
+html.search_description =
+html.search_keywords =
+html.search_seo_text = Sample SEO text for showing on %search_keyword% search page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.latest_videos_title = Nuovi Video Porno Gratuiti in Tutta la loro Lunghezza - WOW.XXX
+html.latest_videos_description =
+html.latest_videos_keywords =
+html.latest_videos_seo_text =
+
+html.top_rated_videos_keywords =
+html.top_rated_videos_seo_text =
+
+html.most_popular_videos_keywords =
+html.most_popular_videos_seo_text =
+
+html.private_videos_title = Video personali
+html.private_videos_description =
+html.private_videos_keywords =
+html.private_videos_seo_text =
+
+html.premium_videos_title = Video premium
+html.premium_videos_description =
+html.premium_videos_keywords =
+html.premium_videos_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.videos_by_tag_title = Video con il tag %tag%
+html.videos_by_tag_description =
+html.videos_by_tag_keywords = %synonyms%
+html.videos_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_category_keywords = %synonyms%
+html.videos_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_model_keywords = %alias%, %categories_as_string%
+html.videos_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %group_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_sponsor_keywords = %categories_as_string%
+html.videos_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %today_videos%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_channel_title = Video dalla rete %title%
+html.videos_by_channel_description = %description%
+html.videos_by_channel_keywords = %categories_as_string%
+html.videos_by_channel_seo_text = Sample SEO text for showing on %title% channel page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %duration%, %rating%, %rating_amount%, %video_viewed%, %post_date%, %username%, %release_year%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%, %dvd_as_string%
+html.video_details_title = [%1%] - %2%. Video Porno Gratuiti - WOW.XXX
+html.video_details_description = Film porno completo, con %1%. Risoluzione: 4K HD. Data di rilascio: %m% %d%, %y%.
+html.video_details_keywords = %categories_as_string%, %models_as_string%
+
+html.albums_title = Album
+html.albums_description =
+html.albums_keywords =
+html.albums_seo_text =
+
+html.top_rated_albums_title = Album top
+html.top_rated_albums_description =
+html.top_rated_albums_keywords =
+html.top_rated_albums_seo_text =
+
+html.most_popular_albums_title = Album popolari
+html.most_popular_albums_description =
+html.most_popular_albums_keywords =
+html.most_popular_albums_seo_text =
+
+html.private_albums_title = Album personali
+html.private_albums_description =
+html.private_albums_keywords =
+html.private_albums_seo_text =
+
+html.premium_albums_title = Album premium
+html.premium_albums_description =
+html.premium_albums_keywords =
+html.premium_albums_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.albums_by_tag_title = Album con il tag %tag%
+html.albums_by_tag_description =
+html.albums_by_tag_keywords = %synonyms%
+html.albums_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_category_title = Album dalla categoria %title%
+html.albums_by_category_description = %description%
+html.albums_by_category_keywords = %synonyms%
+html.albums_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_model_title = Album con la modella %title%
+html.albums_by_model_description = %description%
+html.albums_by_model_keywords = %alias%, %categories_as_string%
+html.albums_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_sponsor_title = Album da %title%
+html.albums_by_sponsor_description = %description%
+html.albums_by_sponsor_keywords = %categories_as_string%
+html.albums_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %photos_amount%, %rating%, %rating_amount%, %album_viewed%, %post_date%, %username%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%
+html.album_details_title = %title%
+html.album_details_description = %description%
+html.album_details_keywords = %categories_as_string%, %models_as_string%
+
+html.categories_videos_title = Categorie Porno. Video Porno Gratuiti - WOW.XXX
+html.categories_videos_description =
+html.categories_videos_keywords =
+html.categories_videos_seo_text =
+
+html.categories_albums_title = Categorie di album
+html.categories_albums_description =
+html.categories_albums_keywords =
+html.categories_albums_seo_text =
+
+html.sponsors_videos_keywords =
+html.sponsors_videos_seo_text =
+
+html.sponsors_albums_title = Siti con album
+html.sponsors_albums_description =
+html.sponsors_albums_keywords =
+html.sponsors_albums_seo_text =
+
+html.models_videos_keywords =
+html.models_videos_seo_text =
+
+html.models_albums_title = Modelle di album
+html.models_albums_description =
+html.models_albums_keywords =
+html.models_albums_seo_text =
+
+html.tags_videos_title = Video tag
+html.tags_videos_description =
+html.tags_videos_keywords =
+html.tags_videos_seo_text =
+
+html.tags_albums_title = Album tag
+html.tags_albums_description =
+html.tags_albums_keywords =
+html.tags_albums_seo_text =
+
+html.channels_title = Reti video
+html.channels_description =
+html.channels_keywords =
+html.channels_seo_text =
+
+html.playlists_title = Playlist
+html.playlists_description =
+html.playlists_keywords =
+html.playlists_seo_text =
+
+# %title%, %description%, %total_videos%, %rating%, %rating_amount%, %playlist_viewed%, %added_date%, %username%
+# %tags_as_string%, %categories_as_string%
+html.playlist_details_title = %title%
+html.playlist_details_description = %description%
+html.playlist_details_keywords = %categories_as_string%
+
+html.community_title = Comunità
+html.community_description =
+html.community_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_profile_title = Profilo dell'utente %display_name%
+html.memberzone_member_profile_description =
+html.memberzone_member_profile_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_videos_title = Video dell'utente %display_name%
+html.memberzone_member_videos_description =
+html.memberzone_member_videos_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_albums_title = Album dell'utente %display_name%
+html.memberzone_member_albums_description =
+html.memberzone_member_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_friends_title = Amici dell'utente %display_name%
+html.memberzone_member_friends_description =
+html.memberzone_member_friends_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_videos_title = Video preferiti dell'utente %display_name%
+html.memberzone_member_fav_videos_description =
+html.memberzone_member_fav_videos_keywords =
+
+# %username%, %display_name%, %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_member_fav_videos_playlist_title = Playlist dell'utente %display_name%: %title%
+html.memberzone_member_fav_videos_playlist_description =
+html.memberzone_member_fav_videos_playlist_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_albums_title = Album preferiti dell'utente %display_name%
+html.memberzone_member_fav_albums_description =
+html.memberzone_member_fav_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_playlists_title = Playlist dell'utente %display_name%
+html.memberzone_member_playlists_description =
+html.memberzone_member_playlists_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_channels_title = Reti dell'utente %display_name%
+html.memberzone_member_channels_description =
+html.memberzone_member_channels_keywords =
+
+html.memberzone_my_profile_title = Il mio profilo
+html.memberzone_my_profile_description =
+html.memberzone_my_profile_keywords =
+
+html.memberzone_my_videos_title = I miei video
+html.memberzone_my_videos_description =
+html.memberzone_my_videos_keywords =
+
+html.memberzone_my_albums_title = I miei album
+html.memberzone_my_albums_description =
+html.memberzone_my_albums_keywords =
+
+html.memberzone_my_friends_title = I miei amici
+html.memberzone_my_friends_description =
+html.memberzone_my_friends_keywords =
+
+html.memberzone_my_fav_videos_title = I miei video preferiti
+html.memberzone_my_fav_videos_description =
+html.memberzone_my_fav_videos_keywords =
+
+# %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_my_fav_videos_playlist_title = Il mio playlist: %title%
+html.memberzone_my_fav_videos_playlist_description =
+html.memberzone_my_fav_videos_playlist_keywords =
+
+html.memberzone_my_fav_albums_title = I miei album preferiti
+html.memberzone_my_fav_albums_description =
+html.memberzone_my_fav_albums_keywords =
+
+html.memberzone_my_playlists_title = I miei playlist
+html.memberzone_my_playlists_description =
+html.memberzone_my_playlists_keywords =
+
+html.memberzone_my_channels_title = Le mie reti
+html.memberzone_my_channels_description =
+html.memberzone_my_channels_keywords =
+
+html.memberzone_my_channel_title = Gestione delle reti
+html.memberzone_my_channel_description =
+html.memberzone_my_channel_keywords =
+
+html.memberzone_my_subscriptions_title = Le mie sottoscrizioni
+html.memberzone_my_subscriptions_description =
+html.memberzone_my_subscriptions_keywords =
+
+html.memberzone_my_purchases_title = I miei acquisti
+html.memberzone_my_purchases_description =
+html.memberzone_my_purchases_keywords =
+
+html.memberzone_my_video_upload_title = Invia video. Film porno gratuiti - WOW.XXX
+html.memberzone_my_video_upload_description =
+html.memberzone_my_video_upload_keywords =
+
+html.memberzone_my_album_upload_title = Gestione delle foto
+html.memberzone_my_album_upload_description =
+html.memberzone_my_album_upload_keywords =
+
+html.memberzone_my_messages_title = I miei messaggi
+html.memberzone_my_messages_description =
+html.memberzone_my_messages_keywords =
+
+# %display_name%
+html.memberzone_my_conversation_title = Conversazione con %display_name%
+html.memberzone_my_conversation_description =
+html.memberzone_my_conversation_keywords =
+
+html.static_html_title.terms = Termini di servizio - WOW.XXX
+html.static_html_description.terms =
+html.static_html_keywords.terms =
+
+html.static_html_title.dmca = DMCA. Film Porno Gratuiti - WOW.XXX
+html.static_html_description.dmca =
+html.static_html_keywords.dmca =
+
+html.static_html_title.2257 = Dichiarazione 18 USC 2257. Film porno gratuiti - WOW.XXX
+html.static_html_description.2257 =
+html.static_html_keywords.2257 =
+
+# ======================================================================================================================
+# Pagination
+# ======================================================================================================================
+
+pagination.prev_page = Indietro
+pagination.next_page = Avanti
+pagination.jump_left = ...
+pagination.jump_right = ...
+
+# ======================================================================================================================
+# Videos
+# ======================================================================================================================
+
+videos.list_title_error_404 = Video top di oggi
+
+videos.list_title_by_sorting.rating = Video top
+videos.list_title_by_sorting.rating_month = Video top del mese
+videos.list_title_by_sorting.rating_week = Video top della settimana
+videos.list_title_by_sorting.rating_today = Video top di oggi
+videos.list_title_by_sorting.video_viewed = Video popolari
+videos.list_title_by_sorting.video_viewed_month = Video popolari del mese
+videos.list_title_by_sorting.video_viewed_week = Video popolari della settimana
+videos.list_title_by_sorting.video_viewed_today = Video popolari di oggi
+videos.list_title_by_sorting.duration = Video di lunga durata
+videos.list_title_by_sorting.most_commented = Video commentati
+videos.list_title_by_sorting.most_favourited = Video nei preferiti
+
+videos.list_title_by_tag.post_date = Video nuovi con il tag %1%
+videos.list_title_by_tag.rating = Video top con il tag %1%
+videos.list_title_by_tag.video_viewed = Video popolari con il tag %1%
+videos.list_title_by_tag.duration = Video di lunga durata con il tag %1%
+videos.list_title_by_tag.most_commented = Video commentati con il tag %1%
+videos.list_title_by_tag.most_favourited = Video nei preferiti con il tag %1%
+
+videos.list_title_by_category.duration = Video di lunga durata dalla categoria %1%
+videos.list_title_by_category.most_commented = Video commentati dalla categoria %1%
+videos.list_title_by_category.most_favourited = Video nei preferiti dalla categoria %1%
+
+videos.list_title_by_categories.post_date = Video nuovi dalle categorie %1%
+videos.list_title_by_categories.rating = Video top dalle categorie %1%
+videos.list_title_by_categories.video_viewed = Video popolari dalle categorie %1%
+videos.list_title_by_categories.duration = Video di lunga durata dalle categorie %1%
+videos.list_title_by_categories.most_commented = Video commentati dalle categorie %1%
+videos.list_title_by_categories.most_favourited = Video nei preferiti dalle categorie %1%
+
+videos.list_title_by_model.duration = Video di lunga durata con la modella %1%
+videos.list_title_by_model.most_commented = Video commentati con la modella %1%
+videos.list_title_by_model.most_favourited = Video nei preferiti con la modella %1%
+
+videos.list_title_by_sponsor.duration = Video di lunga durata da %1%
+videos.list_title_by_sponsor.most_commented = Video commentati da %1%
+videos.list_title_by_sponsor.most_favourited = Video nei preferiti da %1%
+
+videos.list_title_by_channel.post_date = Video nuovi dalla rete %1%
+videos.list_title_by_channel.rating = Video top dalla rete %1%
+videos.list_title_by_channel.video_viewed = Video popolari dalla rete %1%
+videos.list_title_by_channel.duration = Video di lunga durata dalla rete %1%
+videos.list_title_by_channel.most_commented = Video commentati dalla rete %1%
+videos.list_title_by_channel.most_favourited = Video nei preferiti dalla rete %1%
+
+videos.list_title_private.post_date = Video personali nuovi
+videos.list_title_private.rating = Video personali top
+videos.list_title_private.video_viewed = Video personali popolari
+videos.list_title_private.duration = Video personali di lunga durata
+videos.list_title_private.most_commented = Video personali commentati
+videos.list_title_private.most_favourited = Video personali nei preferiti
+
+videos.list_title_premium.post_date = Video premium nuovi
+videos.list_title_premium.rating = Video premium top
+videos.list_title_premium.video_viewed = Video premium popolari
+videos.list_title_premium.duration = Video premium di lunga durata
+videos.list_title_premium.most_commented = Video premium commentati
+videos.list_title_premium.most_favourited = Video premium nei preferiti
+
+videos.list_title_by_search.duration = Video di lunga durata su richiesta: %1%
+videos.list_title_by_search.most_commented = Video commentati su richiesta: %1%
+videos.list_title_by_search.most_favourited = Video nei preferiti su richiesta: %1%
+
+videos.list_sorting.duration = Di lunga durata
+videos.list_sorting.most_commented = Commentati
+videos.list_sorting.most_favourited = Nei preferiti
+
+
+videos.list_sorting_private. = Tutti video
+videos.list_sorting_private.all = Tutti video
+videos.list_sorting_private.0 = Pubblici
+videos.list_sorting_private.1 = Personali
+videos.list_sorting_private.2 = Premium
+
+videos.list_label_disabled = Non attivi
+videos.list_label_error = Errore
+videos.list_label_processing = In elaborazione...
+videos.list_label_private = Personale
+videos.list_label_premium = Premium
+videos.list_label_see_more_favourites = La presente lista è vuota. Seleziona il gruppo dei preferiti per vedere un video da un altro gruppo dei preferiti.
+
+videos.list_action_add_to_favourites.0 = Nei preferiti
+videos.list_action_add_to_favourites.1 = Vedere più tardi
+videos.list_action_delete = Rimuov.
+videos.list_action_edit = Cambiare
+videos.list_action_delete_confirm_favourites = Per favore, conferma la rimozione del video "%1%" dai tuoi preferiti.
+videos.list_action_delete_confirm_channel = Per favore, conferma la rimozione del video "%1%" dalla tua rete.
+videos.list_action_delete_confirm_uploaded = Per favore, conferma la rimozione del video "%1%" dal nostro sito.
+videos.list_action_select_all = Scegliere tutti
+videos.list_action_delete_selected = Rimuovere scelti
+videos.list_action_delete_selected_confirm_favourites = Per favore, conferma la rimozione di [count]%1% video[/count] dai tuoi preferiti.
+videos.list_action_delete_selected_confirm_channel = Per favore, conferma la rimozione di [count]%1% video[/count] dalla tua rete.
+videos.list_action_delete_selected_confirm_uploaded = Per favore, conferma la rimozione di [count]%1% video[/count] dal nostro sito.
+videos.list_action_move_to_playlist = Spostare in playlist...
+videos.list_action_edit_playlist = Cambiare il playlist...
+videos.list_action_delete_playlist = Rimuovere il playlist
+videos.list_action_delete_playlist_confirm = Per favore, conferma la rimozione del playlist "%1%".
+videos.list_action_upload_channel = Caricare il video...
+videos.list_action_edit_channel = Cambiare la rete...
+videos.list_action_delete_channel = Rimuovere la rete
+videos.list_action_delete_channel_confirm = Per favore, conferma la rimozione della rete "%1%".
+
+videos.list_switch_videos = Video
+videos.list_switch_albums = Album
+videos.list_switch_favourites.0 = Preferiti
+videos.list_switch_favourites.1 = Vedere più tardi
+
+videos.video_player_limit_over_member = Hai superato la quantità consentita delle visualizzazioni.
+videos.video_player_limit_over_guest = Hai superato la quantità consentita delle visualizzazioni. Gli utenti iscritti al sito non hanno le limitazioni. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Entra nella zona personale</a> come l'utente iscritto o <a href="%SIGNUP%" data-fancybox="ajax">iscriviti</a> gratis.
+videos.video_player_not_allowed = Non hai l'accesso a questo file.
+videos.video_player_guest.private = Questo è il video personale dell'utente %MEMBER%. Solo gli utenti iscritti al sito possono avere l'accesso ai video personali. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Entra nella zona personale</a> come l'utente iscritto o <a href="%SIGNUP%" data-fancybox="ajax">iscriviti</a> gratis.
+videos.video_player_guest.premium = Questo è il video premium dell'utente %MEMBER%. Solo gli utenti iscritti al sito possono avere l'accesso ai video premium. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Entra nella zona personale</a> come l'utente iscritto o <a href="%SIGNUP%" data-fancybox="ajax">iscriviti</a> gratis.
+videos.video_player_tokens_not_enough.private = Questo è il video personale dell'utente %MEMBER%. Puoi comprare l'accesso a questo video a <em>%TOKENS_COST%</em> gettoni. <br/><br/> Adesso hai <em>%TOKENS_AVAILABLE%</em> gettoni. <br/> Ti manca ancora <em>%TOKENS_LEFT%</em> gettoni.
+videos.video_player_tokens_not_enough.premium = Questo è il video premium dell'utente %MEMBER%. Puoi comprare l'accesso a questo video a <em>%TOKENS_COST%</em> gettoni. <br/><br/> Adesso hai <em>%TOKENS_AVAILABLE%</em> gettoni. <br/> Ti manca ancora <em>%TOKENS_LEFT%</em> gettoni.
+videos.video_player_tokens_purchase.private = Questo è il video personale dell'utente %MEMBER%. Puoi comprare l'accesso a questo video a <em>%TOKENS_COST%</em> gettoni. <br/><br/> Adesso hai <em>%TOKENS_AVAILABLE%</em> gettoni. <br/> Per favore, conferma che vuoi spendere <em>%TOKENS_COST%</em> gettoni per questo video.
+videos.video_player_tokens_purchase.premium = Questo è il video premium dell'utente %MEMBER%. Puoi comprare l'accesso a questo video a <em>%TOKENS_COST%</em> gettoni. <br/><br/> Adesso hai <em>%TOKENS_AVAILABLE%</em> gettoni. <br/> Per favore, conferma che vuoi spendere <em>%TOKENS_COST%</em> gettoni per questo video.
+videos.video_player_premium_required.private = Questo è il video personale dell'utente %MEMBER%. Solo gli utenti <a href="%UPGRADE%" data-fancybox="ajax">premium</a> hanno l'accesso ai video personali.
+videos.video_player_premium_required.premium = Questo è il video premium dell'utente %MEMBER%. Solo gli utenti <a href="%UPGRADE%" data-fancybox="ajax">premium</a> hanno l'accesso ai video premium.
+videos.video_player_friend_required = Questo è il video personale dell'utente %MEMBER%. Solo gli amici dell'utente <a href="%PROFILE%">%MEMBER%</a> hanno l'accesso ai video personali.
+videos.video_player_tokens_btn_spend = Spendere %TOKENS_COST% gettoni per questo video
+videos.video_player_tokens_btn_buy = Comprare più gettoni
+videos.video_player_premium_btn_buy = Diventare l'utente premium
+videos.video_player_flash_required = Per il funzionamento della pagina serve Adobe Flash Player
+
+videos.video_details_rate_like = Mi piace
+videos.video_details_rate_dislike = Non mi piace
+videos.video_details_rate_not_allowed = Non potete votare per questo video
+videos.video_details_rating_votes = ([count]%1% voti || 1: 1 voto[/count])
+videos.video_details_rating_message_success = Grazie!
+videos.video_details_rating_message_error = IP ha già votato
+videos.video_details_tab_video_info = Informazione
+videos.video_details_tab_report_error = Reclamare
+videos.video_details_tab_screenshots = Schermata
+videos.video_details_tab_share = Condividere
+videos.video_details_tab_comments = Commenti (%1%)
+videos.video_details_action_add_to_favourites.0 = In preferiti
+videos.video_details_action_add_to_favourites.1 = Vedere più tardi
+videos.video_details_action_add_to_playlist = Aggiungere in "%1%"
+videos.video_details_action_add_to_new_playlist = Aggiungere in un nuovo playlist...
+videos.video_details_action_delete_from_favourites = [x]
+videos.video_details_label_description = Descrizione
+videos.video_details_label_duration = Durata
+videos.video_details_label_added_date = Aggiunto
+videos.video_details_label_tags = Tag
+videos.video_details_label_channel = Rete
+videos.video_details_field_flag_action = Reclamare il video
+videos.video_details_field_flag_action_flags.flag_inappropriate_video = Non appropriato
+videos.video_details_field_flag_action_flags.flag_error_video = Errore (immagine o suono assenti)
+videos.video_details_field_flag_action_flags.flag_copyrighted_video = Violazione del diritto d'autore
+videos.video_details_field_flag_action_flags.flag_other_video = Altro
+videos.video_details_field_flag_reason = Causa (opzionale)
+videos.video_details_btn_send_flag = Inviare
+videos.video_details_field_link = Link per questo video
+videos.video_details_field_bbcode = Codice BB
+videos.video_details_field_embed = Codice Embed
+videos.video_details_field_embed_private = Codici Embed inaccessibili per i video personali o premium
+videos.video_details_field_embed_size = Formato embed
+videos.video_details_label_embed_size_custom = Formato proprio
+videos.video_details_label_embed_size_size = Formato
+videos.video_details_success_message_flag = Grazie! Siamo grati per il tuo aiuto.
+
+videos.related_videos_title_default = Video simili
+videos.related_videos_title_by_model = Altri video con %1%
+videos.related_videos_title_by_models = Altri video con %1% e %2%
+videos.related_videos_title_by_sponsor = Altri video da %1%
+
+# ======================================================================================================================
+# Albums
+# ======================================================================================================================
+
+albums.list_title_error_404 = Album top di oggi
+
+albums.list_title_by_sorting.post_date = Album nuovi
+albums.list_title_by_sorting.rating = Album top
+albums.list_title_by_sorting.rating_month = Album top del mese
+albums.list_title_by_sorting.rating_week = Album top della settimana
+albums.list_title_by_sorting.rating_today = Album top di oggi
+albums.list_title_by_sorting.album_viewed = Album popolari
+albums.list_title_by_sorting.album_viewed_month = Album popolari del mese
+albums.list_title_by_sorting.album_viewed_week = Album popolari della settimana
+albums.list_title_by_sorting.album_viewed_today = Album popolari di oggi
+albums.list_title_by_sorting.most_commented = Album commentati
+albums.list_title_by_sorting.most_favourited = Album nei preferiti
+
+albums.list_title_by_tag.post_date = Album nuovi con il tag %1%
+albums.list_title_by_tag.rating = Album top con il tag %1%
+albums.list_title_by_tag.album_viewed = Album popolari con il tag %1%
+albums.list_title_by_tag.most_commented = Album commentati con il tag %1%
+albums.list_title_by_tag.most_favourited = Album nei preferiti con il tag %1%
+
+albums.list_title_by_category.post_date = Album nuovi dalla categoria %1%
+albums.list_title_by_category.rating = Album top dalla categoria %1%
+albums.list_title_by_category.album_viewed = Album popolari dalla categoria %1%
+albums.list_title_by_category.most_commented = Album commentati dalla categoria %1%
+albums.list_title_by_category.most_favourited = Album nei preferiti dalla categoria %1%
+
+albums.list_title_by_categories.post_date = Album nuovi dalle categorie %1%
+albums.list_title_by_categories.rating = Album top dalle categorie %1%
+albums.list_title_by_categories.album_viewed = Album popolari dalle categorie %1%
+albums.list_title_by_categories.most_commented = Album commentati dalle categorie %1%
+albums.list_title_by_categories.most_favourited = Album nei preferiti dalle categorie %1%
+
+albums.list_title_by_model.post_date = Album nuovi con la modella %1%
+albums.list_title_by_model.rating = Album top con la modella %1%
+albums.list_title_by_model.album_viewed = Album popolari con la modella %1%
+albums.list_title_by_model.most_commented = Album commentati con la modella %1%
+albums.list_title_by_model.most_favourited = Album nei preferiti con la modella %1%
+
+albums.list_title_by_sponsor.post_date = Album nuovi da %1%
+albums.list_title_by_sponsor.rating = Album top da %1%
+albums.list_title_by_sponsor.album_viewed = Album popolari da %1%
+albums.list_title_by_sponsor.most_commented = Album commentati da %1%
+albums.list_title_by_sponsor.most_favourited = Album nei preferiti da %1%
+
+albums.list_title_private.post_date = Album personali nuovi
+albums.list_title_private.rating = Album personali top
+albums.list_title_private.album_viewed = Album personali popolari
+albums.list_title_private.most_commented = Album personali commentati
+albums.list_title_private.most_favourited = Album personali nei preferiti
+
+albums.list_title_premium.post_date = Album premium nuovi
+albums.list_title_premium.rating = Album premium top
+albums.list_title_premium.album_viewed = Album premium popolari
+albums.list_title_premium.most_commented = Album premium commentati
+albums.list_title_premium.most_favourited = Album premium nei preferiti
+
+albums.list_title_by_search.relevance = Ricerca degli album su richiesta: %1%
+albums.list_title_by_search.post_date = Album nuovi su richiesta: %1%
+albums.list_title_by_search.rating = Album top su richiesta: %1%
+html.videos_by_category_title.post_date = Porno %1% Gratuito - WOW.XXX
+html.videos_by_category_title.rating = Porno %1% Gratuito. Più Votati 😜 - WOW.XXX
+html.videos_by_category_title.video_viewed = Porno %1% Gratuito. Più Popolare 😜 - WOW.XXX
+html.sponsors_videos_title.avg_videos_rating = Video Porno Gratuiti di %1%. Più Votati 😜 - WOW.XXX
+html.videos_by_sponsor_groups_title.video_viewed = Video Porno Gratuiti di %1%. Più Popolare 😜 - WOW.XXX
+html.videos_by_sponsor_groups_title.rating = Video Porno Gratuiti di %1%. Più Votati 😜 - WOW.XXX
+html.videos_by_category_description.post_date = Raccolta completata di porno integrali di %1% ordinati per data! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+html.videos_by_category_description.rating = Raccolta completata di porno integrali di %1% ordinati per valutazione video! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+html.videos_by_category_description.video_viewed = Raccolta completata di porno integrali di %1% ordinati per popolarità! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+html.sponsors_videos_description.avg_videos_rating = Raccolta completata di porno integrali di %1% ordinati per valutazione video! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+html.videos_by_sponsor_groups_description.video_viewed = Raccolta completata di porno integrali di %1% ordinati per popolarità! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+html.videos_by_sponsor_groups_description.rating = Raccolta completata di porno integrali di %1% ordinati per valutazione video! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+header.primary_menu_videos = Video
+header.primary_menu_latest = Ultima
+header.primary_menu_top_rated = Più votati
+header.primary_menu_most_popular = I più visti
+header.primary_menu_categories = Categorie
+header.primary_menu_models = Pornostar
+header.primary_menu_sponsors = Siti porno
+header.primary_menu_upload = Caricamento
+btn.view_all = Mostra tutto
+search_box.search_hint = Mencari
+videos.list_title_watched_right_now = Video Porno Gratuiti
+albums.album_details_label_images = Immagini
+albums.album_details_label_description = Descrizione
+albums.album_details_label_categories = Categorie
+albums.album_details_label_added_date = Inviato
+videos.list_title_by_sorting.post_date = Nuovi Video Porno
+sponsors.list_title_index = Siti Porno di Tendenza
+categories.list_title_index = Principali Categorie
+models.list_title_index = Le pornostar più Trendy
+footer.primary_menu_terms = Termini di utilizzo
+footer.primary_menu_privacy = Politica sulla riservatezza
+footer.primary_menu_dmca = DCMA
+footer.primary_menu_2257 = 18 USG 2257
+footer.primary_menu_support = Contattaci
+pagination.last_page = Ultima
+pagination.first_page = Prima
+btn.see_all = Altri
+models.list_label_no_image = nessuna immagine
+search.related_search_title_default = Richieste di ricerca di tendenza
+videos.video_details_label_sponsor = Canale
+videos.video_details_label_categories = Categorie
+videos.video_details_label_models = Pornostar
+videos.video_details_label_added_by = Inviato da
+videos.video_details_label_views = Visualizzazioni
+videos.video_details_label_download = Scaricare
+common_list.load_more_related = Mostra altri video correlati
+common_list.load_more_related_m = Mostra di più
+categories.list_title_by_sorting.title = Categorie Ordinate Alfabeticamente
+models.list_title_by_sorting.avg_videos_popularity = Pornostar Più Viste
+models.list_title_by_sorting.model_viewed = Pornostar Più Viste
+list_sorting_btn_filters = Filtri
+list_sorting_text_sort = Ordina per
+models.list_sorting.title = In Ordine Alfabetico
+models.list_sorting.model_viewed = Più popolare
+models.list_sorting.rating = Più Votati
+models.list_sorting.total_videos = Numero di video
+models.list_title_by_section_sorting.total_videos = Pornostar con Più Video
+models.list_title_by_sorting.total_videos = Pornostar con Più Video
+models.list_title_by_sorting.title = Pornostar in Ordine Alfabetico
+models.list_title_by_section_sorting.title = Pornostar in Ordine Alfabetico
+videos.list_title_by_category.post_date = Video Porno %1% - Nuovi
+videos.list_title_by_category.video_viewed = Video Porno %1% - I Più Visti
+videos.list_title_by_category.rating = Video Porno %1% - Più Votati
+cookies.banner.text = Utilizziamo i cookie. Per saperne di più leggi la cookie policy.
+cookies.banner.btn = Saperne di più...
+list_404_tex = Non trovato!
+list_404_btn = Pagina iniziale
+videos.list_title_by_search.relevance = %1%
+videos.list_title_by_search.post_date = Video Porno %1% - Nuovi
+videos.list_title_by_search.rating = Video Porno %1% - Più Votati
+videos.list_title_by_search.video_viewed = Video Porno %1% - I Più Visti
+videos.list_sorting.relevance = Più Rilevanti
+videos.list_sorting.post_date = Più Nuovi
+videos.list_sorting.rating = Più Votati
+videos.list_sorting.video_viewed = Più popolare
+sponsors.list_title_by_sorting.rating = Siti Più Votati
+sponsors.list_title_by_sorting.title = In Ordine Alfabetico Z-A
+sponsors.list_title_by_sorting.title2 = In Ordine Alfabetico A-Z
+sponsors.list_title_by_sorting.last_content_date = Recientemente Actualizado
+sponsors.list_title_by_sorting.total_videos = Siti Con Più Video
+sponsors.list_sorting.avg_videos_rating = Più Votati
+sponsors.list_sorting.last_content_date = Data di Aggiornamento
+sponsors.list_sorting.title = In Ordine Alfabetico Z-A
+sponsors.list_sorting.title2 = In Ordine Alfabetico A-Z
+sponsors.list_sorting.total_videos = Molti video
+videos.list_title_by_sponsor.post_date = Video da %1%
+videos.list_title_by_sponsor.rating = Video da %1%
+videos.list_title_by_sponsor.video_viewed = Video da %1%
+videos.list_title_by_model.post_date = Video di %1%
+videos.list_title_by_model.rating = Video di %1%
+videos.list_title_by_model.video_viewed = Video di %1%
+sponsors.list_cs.all_videos = Vedi Tutti e %1% i Video
+html.seo_title = Video Porno Gratuiti. Guarda il porno premium gratuitamente!
+html.seo_text = WOW.XXX è il posto migliore per guardare film porno gratuiti dai migliori siti porno premium su Internet. Goditi lo streaming porno gratuito da siti come: Brazzers, Blacked, Team Skeet, MYLF, Bangbros, Adult Time e molti altri! Tutti i video sono disponibili nella massima risoluzione possibile. Più aggiornamenti, meno pubblicità. Hai appena trovato il sito porno giusto!
+videos.list_sorting_post_date_all = Di tutti i tempi
+videos.list_sorting_post_date.3 = Ultimi 3 giorni
+videos.list_sorting_post_date.7 = Questa settimana
+videos.list_sorting_post_date.30 = Questo mese
+videos.list_sorting_post_date.90 = Ultimi 3 mesi
+videos.list_sorting_post_date.180 = Ultimi 6 mesi
+models.gender_female = Femminile
+models.gender_male = Maschile
+memberzone.search_members_label_gender = Genere
+models.info_line1 = Paese
+models.alphabet_all = Tutti
+advertisement.text_after_player = Annuncio
+advertisement.text_right_player = Annuncio
+videos.list_sorting_period.rating = Tutto il Tempo
+videos.list_sorting_period.rating_month = Questo Mese
+videos.list_sorting_period.rating_week = Questa settimana
+videos.list_sorting_period.rating_today = Oggi
+videos.list_sorting_period.video_viewed = Tutto il Tempo
+videos.list_sorting_period.video_viewed_month = Questo Mese
+videos.list_sorting_period.video_viewed_week = Questa settimana
+videos.list_sorting_period.video_viewed_today = Oggi
+search_filtering.search_options_categories = Categorie
+models.list_sorting.avg_videos_popularity = Più popolare
+models.list_sorting.avg_videos_rating = Più Votati
+videos.list_label_full = Video completo
+models.list_title_top_models_sidebar = Le migliori pornostar
+categories.list_title_top_categories_sidebar = Categorie principali
+sponsors.list_title_top_sponsors_sidebar = Siti principali
+html.videos_by_sponsor_groups_keywords = %categories_as_string%
+html.videos_by_model_category_keywords = %alias%, %categories_as_string%
+html.latest_videos_title_3 = Nuovi Video Porno Gratuiti Negli Ultimi 3 Giorni - WOW.XXX
+html.latest_videos_title_7 = Nuovi Video Porno Gratuiti Questa Settimana. - WOW.XXX
+html.latest_videos_title_30 = Nuovi Video Porno Gratuiti Questo Mese- WOW.XXX
+html.latest_videos_title_90 = Nuovi Video Porno Gratuiti Negli Ultimi 3 Mesi - WOW.XXX
+html.latest_videos_title_180 = Nuovi Video Porno Gratuiti Negli Ultimi 6 Mesi - WOW.XXX
+html.top_rated_videos_title.rating = Video Porno Gratuiti più Votati - WOW.XXX
+html.top_rated_videos_title.rating_month = Video Video Porno Gratuiti del Mese - WOW.XXX
+html.top_rated_videos_title.rating_week = Video Porno Gratuiti della Settimana - WOW.XXX
+html.top_rated_videos_title.rating_today = I Video Porno Gratuiti di Oggi - WOW.XXX
+html.most_popular_videos_title.video_viewed = Video Porno Gratuiti di Tendenza - WOW.XXX
+html.most_popular_videos_title.video_viewed_month = Tendenze di Questo Mese. Video Porno Gratuiti - WOW.XXX
+html.most_popular_videos_title.video_viewed_week = Le Tendenze di Questa Settimana. Video Porno Gratuiti - WOW.XXX
+html.most_popular_videos_title.video_viewed_today = Video di Tendenza di Oggi. Video Porno Gratuiti - WOW.XXX
+html.search_title_sort.post_date = Nuovi Video Porno %1% Gratuiti - WOW.XXX
+html.search_title_sort.video_viewed = Video Porno %1% Gratuiti - WOW.XXX
+html.search_title_sort.rating = Video Porno %1% Gratuiti - Video più Votati - WOW.XXX
+html.videos_by_category_title.ctr = Video Porno %1% Gratuiti - WOW.XXX
+html.models_videos_title.avg_videos_popularity = Video Porno Gratuiti di Pornostar - WOW.XXX
+html.models_videos_country_title.avg_videos_popularity = Pornostar Dalla %1%. Video Porno Gratuiti - WOW.XXX
+html.models_videos_title.avg_videos_rating = Le Pornostar più Votate. Video Porno Gratuiti - WOW.XXX
+html.models_videos_country_title.avg_videos_rating = Le Pornostar più Votate Dalla %1%. Video Porno Gratuiti - WOW.XXX
+html.models_videos_title.title = Pornostar dalla A alla Z. Video Porno Gratuiti - WOW.XXX
+html.models_videos_country_title.title = Pornostar dalla A alla Z Dalla %1%. Video Porno Gratuiti - WOW.XXX
+html.models_videos_title.total_videos = Pornostar Popolari. Video Porno Gratuiti - WOW.XXX
+html.models_videos_country_title.total_videos = Famose Pornostar dalla %1%. Video Porno Gratuiti - WOW.XXX
+html.videos_by_model_title.post_date = Video Porno di %1% in Tutta la loro Lunghezza - WOW.XXX
+html.videos_by_model_title.rating = Video Porno di %1% Miglior - WOW.XXX
+html.videos_by_model_title.video_viewed = Video Porno di %1% - Tendenza - WOW.XXX
+html.sponsors_videos_title2 = Siti Porno Popolari. Video Porno Gratuiti  - WOW.XXX
+html.sponsors_videos_title3.az = Siti Porno Dalla A alla Z. Video Porno Gratuiti  - WOW.XXX
+html.sponsors_videos_title3.za = Z-A Siti Porno. Video Porno Gratuiti  - WOW.XXX
+html.sponsors_videos_title.last_content_date = Nuovi Siti Porno. Video Porno Gratuiti - WOW.XXX
+html.sponsors_videos_title.total_videos = I più Grandi Siti Porno. Video Porno Gratuiti - WOW.XXX
+html.videos_by_sponsor_title.post_date = Porno Gratuito di %1% - WOW.XXX
+html.videos_by_sponsor_title.video_viewed = Porno Gratuito di %1% - Tendenze - WOW.XXX
+html.videos_by_sponsor_title.rating = Il Porno di %1% Più Votato. Video Porno Gratuiti - WOW.XXX
+html.static_html_title.privacy = Politica sulla Riservatezza - WOW.XXX
+html.static_html_title.support = Contatta la pagina di supporto - WOW.XXX
+html.videos_by_model_category_title.post_date = Porno %2% Gratuito di %1% - WOW.XXX
+html.videos_by_sponsor_groups_title.post_date = Porno Gratuito di %1% - WOW.XXX
+html.index_description = WOW.XXX - Raccolta aggiornata quotidianamente di film porno COMPLETI gratuiti dai più grandi siti porno premium: MYLF, Brazzers, BLACKED, TeamSkeet e molti altri.
+html.latest_videos_description = Guarda gli aggiornamenti giornalieri di film porno integrali gratuiti dai più grandi siti porno premium: MYLF, Brazzers, Blacked, Team Skeet e molti altri.
+html.latest_videos_description_3 = Guarda gli aggiornamenti giornalieri di film porno integrali gratuiti dai più grandi siti porno premium: MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.latest_videos_description_7 = Ultimi aggiornamenti questa settimana! Guarda film porno integrali gratuitamente dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.latest_videos_description_30 = Ultimi aggiornamenti di questo mese! Guarda film porno integrali gratuitamente dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.latest_videos_description_90 = Ultimi aggiornamenti degli ultimi 3 mesi! Guarda film porno integrali gratuitamente dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.latest_videos_description_180 = Ultimi aggiornamenti degli ultimi 6 mesi! Guarda film porno integrali gratuitamente dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.top_rated_videos_description.rating = Film porno più votati! Guarda video di sesso integrali gratuiti dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri!
+html.top_rated_videos_description.rating_month = I film porno più votati del mese! Guarda video di sesso integrali gratuiti dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri!
+html.top_rated_videos_description.rating_week = I film porno più votati della settimana! Guarda video di sesso integrali gratuiti dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri!
+html.top_rated_videos_description.rating_today = I film porno più votati di oggi! Guarda video di sesso integrali gratuiti dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri!
+html.most_popular_videos_description.video_viewed = Film porno più popolari: guarda video di sesso integrali gratuiti dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.most_popular_videos_description.video_viewed_today = I film porno più hot di oggi: guarda video di sesso integrali gratuiti dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.most_popular_videos_description.video_viewed_week = I film porno più hot della settimana: guarda video di sesso integrali gratuiti dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.most_popular_videos_description.video_viewed_month = I film porno più hot del mese - Guarda video di sesso integrali gratuiti dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.search_description = Guarda film porno %1% integrali gratuitamente dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.search_description_sort.post_date = Guarda film porno %1% gratuiti ordinati per data. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.search_description_sort.video_viewed = Guarda %1% film porno gratuiti ordinati per popolarità. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.search_description_sort.rating = Guarda gratuitamente film porno %1% ordinati per valutazione. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.categories_videos_description = Elenco delle categorie porno popolari! Guarda film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri!
+html.videos_by_category_description.ctr = Guarda film porno %1% completi gratuiti dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.models_videos_description.avg_videos_popularity = Elenco delle pornostar più popolari ordinate per popolarità. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.models_videos_country_description.avg_videos_popularity = Elenco delle pornostar più popolari in %1% ordinate per popolarità. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.models_videos_description.avg_videos_rating = Elenco delle pornostar più popolari ordinate in base alla valutazione del video. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.models_videos_country_description.avg_videos_rating = Elenco delle pornostar %1% più famose, ordinate in base alla classificazione dei video. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.models_videos_description.title = Elenco delle pornostar più hot disegnato da A-Z. Film di sesso integrali dai migliori siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri!
+html.models_videos_country_description.title = Elenco delle pornostar %1% più popolari ordinate dalla A alla Z. Film di sesso completi dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.models_videos_description.total_videos = Elenco delle pornostar più popolari ordinate per numero di video. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.models_videos_country_description.total_videos = Elenco delle pornostar %1% più popolari, ordinate per numero di video. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.videos_by_model_description.post_date = La migliore raccolta di film porno di %1% ordinati per data. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.videos_by_model_description.rating = La migliore raccolta di film porno di %1% ordinati per classificazione video. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.videos_by_model_description.video_viewed = La migliore raccolta di film porno di %1% ordinati per popolarità. Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.sponsors_videos_description2 = Film di sesso integrali dai più grandi siti porno premium: Brazzers, MYLF, Private, TUSHY, KINK, RK e molti altri.
+html.sponsors_videos_description3.az = Elenco dalla A alla Z dei migliori siti porno premium. Guarda film di sesso completi!
+html.sponsors_videos_description3.za = Elenco Z-A dei migliori siti porno premium. Guarda film di sesso completi!
+html.sponsors_videos_description.last_content_date = Film di sesso completi dai più grandi siti porno premium ordinati per data. Guarda film di sesso completi!
+html.sponsors_videos_description.total_videos = Film di sesso completi dai più grandi siti porno premium ordinati per numero di video. Guarda film di sesso completi!
+html.videos_by_sponsor_description.post_date = Collezione porno completa di %1%! Guarda film di sesso gratuiti dai migliori siti porno premium!
+html.videos_by_sponsor_description.video_viewed = Raccolta completata di porno integrali di Brazzers ordinati per popolarità! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+html.videos_by_sponsor_description.rating = Raccolta completata di porno integrali di %1% ordinati per valutazione video! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+html.error_404_description = WOW.XXX - raccolta aggiornata quotidianamente di film porno gratuiti in lunghezza COMPLETA dai più grandi siti porno premium: MYLF, Brazzers, BLACKED, TeamSkeet e molti altri!
+html.static_html_description.terms = WOW.XXX - raccolta aggiornata quotidianamente di film porno gratuiti in lunghezza COMPLETA dai più grandi siti porno premium: MYLF, Brazzers, BLACKED, TeamSkeet e molti altri!
+html.static_html_description.privacy = WOW.XXX - raccolta aggiornata quotidianamente di film porno gratuiti in lunghezza COMPLETA dai più grandi siti porno premium: MYLF, Brazzers, BLACKED, TeamSkeet e molti altri!
+html.static_html_description.dmca = WOW.XXX - raccolta aggiornata quotidianamente di film porno gratuiti in lunghezza COMPLETA dai più grandi siti porno premium: MYLF, Brazzers, BLACKED, TeamSkeet e molti altri!
+html.static_html_description.2257 = WOW.XXX - raccolta aggiornata quotidianamente di film porno gratuiti in lunghezza COMPLETA dai più grandi siti porno premium: MYLF, Brazzers, BLACKED, TeamSkeet e molti altri!
+html.static_html_description.support = WOW.XXX - raccolta aggiornata quotidianamente di film porno gratuiti in lunghezza COMPLETA dai più grandi siti porno premium: MYLF, Brazzers, BLACKED, TeamSkeet e molti altri!
+html.memberzone_my_video_upload_description = WOW.XXX - raccolta aggiornata quotidianamente di film porno gratuiti in lunghezza COMPLETA dai più grandi siti porno premium: MYLF, Brazzers, BLACKED, TeamSkeet e molti altri!
+html.videos_by_model_category_description.post_date = Raccolta completata di porno %2% di %1% a figura intera ordinati per data! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+html.videos_by_sponsor_groups_description.post_date = Raccolta completata di porno integrali di %1% ordinati per data! Guarda film di sesso gratuiti dai più grandi siti porno premium!
+html.video_details_description2 = Film porno completo, con %1% e %2%. Risoluzione: 4K HD. Data di rilascio: %m% %d%, %y%.
+html.video_details_description3 = Film porno completo, con %1% e %2%. Risoluzione: 4K HD. Data di rilascio: %m% %d%, %y%.
+search_suggestions.similar_sponsors_groups =
+btn.videos_by_sponsor_groups = Tutti i video
+videos.list_title_by_sponsor_groups_all = %1% Network
+videos.list_title_by_sponsor_groups.post_date = Video da %1%
+videos.list_title_by_sponsor_groups.rating = I migliori video di %1%
+videos.list_title_by_sponsor_groups.video_viewed = Video popolari di %1%
+search_suggestions.similar_sponsors_groups =
+videos.list_title_by_sponsor_groups_all = %1% Network

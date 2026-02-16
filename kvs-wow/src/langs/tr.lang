@@ -1,0 +1,1688 @@
+# syntax rules:
+# #comment
+# key = value
+# key = array(value1, value2, ..., valueN)
+
+# ======================================================================================================================
+# common & global
+# ======================================================================================================================
+
+php.default_lang = en_US.UTF8
+header.default_lang = tr
+
+header.greeting_member = Merhaba, %1%
+
+header.action_signup = Üye ol
+header.action_login = Oturum aç
+header.action_logout = Çıkış
+header.action_profile = Profil
+header.action_playlists = Oynatma listesi (%1%)
+header.action_fav_videos = Beğendiğim videolar (%1%)
+header.action_fav_albums = Beğendiğim albümler (%1%)
+header.action_subscriptions = Abonelikler (%1%)
+header.action_messages = Mesajlar (%1%)
+
+header.primary_menu_home = Anasayfa
+header.primary_menu_latest = En yeni
+header.primary_menu_top_rated = Yüksek reytingli
+header.primary_menu_most_popular = En çok izlenen
+header.primary_menu_albums = Albümler
+header.primary_menu_categories = Kategoriler
+header.primary_menu_sponsors = Siteler
+header.primary_menu_channels = Kanallar
+header.primary_menu_models = Modeller
+header.primary_menu_playlists = Oynatma listeleri
+header.primary_menu_community = Topluluk
+header.primary_menu_upload = Yükle
+header.primary_menu_upload_video = Videolar
+header.primary_menu_upload_album = Resimler
+header.secondary_menu_tokens = %1% token
+
+search_box.search_hint = Arama
+search_box.search_action = Ara
+
+footer.primary_menu_home = Anasayfa
+footer.primary_menu_profile = Profil
+footer.primary_menu_fav_videos = Beğendiğim videolar (%1%)
+footer.primary_menu_fav_albums = Beğendiğim albümler (%1%)
+footer.primary_menu_signup = Üye ol
+footer.primary_menu_login = Oturum aç
+footer.primary_menu_support = Destek
+footer.primary_menu_terms = Kullanma şartları
+footer.primary_menu_dmca = DMCA
+footer.primary_menu_2257 = 18 U.S.C. 2257
+
+footer.copyright_year = 2005
+footer.copyright_text = Tüm hakları saklıdır.
+footer.site_text = Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin pellentesque mollis enim, at vulputate odio mollis sed. Praesent vestibulum tempor augue, vel egestas nulla commodo quis. In hac habitasse platea dictumst. Nam non tempor nunc. Nulla facilisi. Sed lectus justo, viverra in sodales eget, congue ac tellus.
+
+common_list.link_more_items = Daha fazla (%1%)
+common_list.no_data = Boş liste.
+common_list.paginated_postfix = , sayfa %1%
+common_list.load_more = Daha fazla göster...
+
+common_forms.file_upload_btn_browse = Seç...
+common_forms.file_upload_btn_change = Değiştir...
+common_forms.field_select_day = gün...
+common_forms.field_select_month = ay...
+common_forms.field_select_month_values.1 = Ocak
+common_forms.field_select_month_values.2 = Şubat
+common_forms.field_select_month_values.3 = Mart
+common_forms.field_select_month_values.4 = Nisan
+common_forms.field_select_month_values.5 = Mayıs
+common_forms.field_select_month_values.6 = Haziran
+common_forms.field_select_month_values.7 = Temmuz
+common_forms.field_select_month_values.8 = Ağustos
+common_forms.field_select_month_values.9 = Eylül
+common_forms.field_select_month_values.10 = Ekim
+common_forms.field_select_month_values.11 = Kasım
+common_forms.field_select_month_values.12 = Aralık
+common_forms.field_select_year = yıl...
+common_forms.field_select_default = seç...
+common_forms.field_captcha = Captcha güvenlik kodu
+common_forms.field_captcha_image = Captcha resmi
+common_forms.field_captcha_hint = Lütfen, otomatik bir program olmadığınızı kanıtlayın.
+common_forms.field_filter_hint = Listeyi kısaltmak için yazmaya başlayın
+
+date_format.right_now = şimdi
+date_format.unknown = bilinmiyor
+
+date_format.long.seconds = %1% saniye önce
+date_format.long.minutes = %1% dakika önce
+date_format.long.hours = %1% saat önce
+date_format.long.days = %1% gün önce
+date_format.long.weeks = %1% hafta önce
+date_format.long.months = %1% ay önce
+date_format.long.years = %1% sene önce
+
+date_format.short.seconds = %1% saniye
+date_format.short.minutes = %1% dakika
+date_format.short.hours = %1% saat
+date_format.short.days = %1% gün
+date_format.short.weeks = %1% hafta
+date_format.short.months = %1% ay
+date_format.short.years = %1% sene
+
+search_filtering.title = Arama ayarları
+search_filtering.search_options_text = Metin arama
+search_filtering.search_options_categories = Kategorilerde arama
+
+search_suggestions.similar_videos = Videolar
+search_suggestions.similar_albums = Albümler
+search_suggestions.similar_models = Modeller
+
+error_404.title = 404 / Sayfa bulunamadı
+
+# ======================================================================================================================
+# HTML page titles, descs and keywords, SE optimization
+# ======================================================================================================================
+
+html.default_title = Varsayılan başlık
+html.default_description = Varsayılan site tanıtım.
+html.default_keywords = Varsayılan anahtar kelimeler
+
+# %1% - original page title, %2% - page number
+html.default_paginated_title = %1%, sayfa %2%
+html.default_paginated_description = %1% sayfa %2%.
+
+html.index_title = Anasayfa
+html.index_description =
+html.index_keywords =
+html.index_seo_text = Sample SEO text for showing on index page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.error_404_title = Sayfa bulunamadı
+html.error_404_description =
+html.error_404_keywords =
+html.error_404_seo_text =
+
+html.email_links_title = E-posta adresi doğrulama
+html.email_links_description =
+html.email_links_keywords =
+
+html.payment_links_title = Ödeme işlemlerin işlenmesi
+html.payment_links_description =
+html.payment_links_keywords =
+
+html.advanced_search_title = Gelişmiş arama
+html.advanced_search_description =
+html.advanced_search_keywords =
+
+# %search_keyword%
+html.search_title = %search_keyword% arama sonuçları
+html.search_description =
+html.search_keywords =
+html.search_seo_text = Sample SEO text for showing on %search_keyword% search page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.latest_videos_title = Yeni videolar
+html.latest_videos_description =
+html.latest_videos_keywords =
+html.latest_videos_seo_text =
+
+html.top_rated_videos_title = Yüksek reytingli videolar
+html.top_rated_videos_description =
+html.top_rated_videos_keywords =
+html.top_rated_videos_seo_text =
+
+html.most_popular_videos_title = En çok izlenen videolar
+html.most_popular_videos_description =
+html.most_popular_videos_keywords =
+html.most_popular_videos_seo_text =
+
+html.private_videos_title = Özel videolar
+html.private_videos_description =
+html.private_videos_keywords =
+html.private_videos_seo_text =
+
+html.premium_videos_title = Premium videolar
+html.premium_videos_description =
+html.premium_videos_keywords =
+html.premium_videos_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.videos_by_tag_title = %tag% etiketli videolar
+html.videos_by_tag_description =
+html.videos_by_tag_keywords = %synonyms%
+html.videos_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_category_title = %title% kategorisindeki videolar
+html.videos_by_category_description = %description%
+html.videos_by_category_keywords = %synonyms%
+html.videos_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_model_title = %title% oyuncusu ile ilgili videolar
+html.videos_by_model_description = %description%
+html.videos_by_model_keywords = %alias%, %categories_as_string%, %tags_as_string%
+html.videos_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %group_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_sponsor_title = %title% sponsorundan videolar
+html.videos_by_sponsor_description = %description%
+html.videos_by_sponsor_keywords = %categories_as_string%, %tags_as_string%
+html.videos_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %today_videos%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_channel_title = %title% kanalından videolar
+html.videos_by_channel_description = %description%
+html.videos_by_channel_keywords = %categories_as_string%, %tags_as_string%
+html.videos_by_channel_seo_text = Sample SEO text for showing on %title% channel page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %duration%, %rating%, %rating_amount%, %video_viewed%, %post_date%, %username%, %release_year%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%, %dvd_as_string%
+html.video_details_title = %title%
+html.video_details_description = %description%
+html.video_details_keywords = %categories_as_string%, %tags_as_string%, %models_as_string%
+
+html.albums_title = Albümler
+html.albums_description =
+html.albums_keywords =
+html.albums_seo_text =
+
+html.top_rated_albums_title = Yüksek reytingli albümler
+html.top_rated_albums_description =
+html.top_rated_albums_keywords =
+html.top_rated_albums_seo_text =
+
+html.most_popular_albums_title = En çok izlenen albümler
+html.most_popular_albums_description =
+html.most_popular_albums_keywords =
+html.most_popular_albums_seo_text =
+
+html.private_albums_title = Özel albümler
+html.private_albums_description =
+html.private_albums_keywords =
+html.private_albums_seo_text =
+
+html.premium_albums_title = Premium albümler
+html.premium_albums_description =
+html.premium_albums_keywords =
+html.premium_albums_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.albums_by_tag_title = %tag% etiketli albümler
+html.albums_by_tag_description =
+html.albums_by_tag_keywords = %synonyms%
+html.albums_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_category_title = %title% kategorisindeki albümler
+html.albums_by_category_description = %description%
+html.albums_by_category_keywords = %synonyms%
+html.albums_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_model_title = %title% oyuncusu ile ilgili albümler
+html.albums_by_model_description = %description%
+html.albums_by_model_keywords = %alias%, %categories_as_string%, %tags_as_string%
+html.albums_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_sponsor_title = %title% sponsorundan albümler
+html.albums_by_sponsor_description = %description%
+html.albums_by_sponsor_keywords = %categories_as_string%, %tags_as_string%
+html.albums_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %photos_amount%, %rating%, %rating_amount%, %album_viewed%, %post_date%, %username%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%
+html.album_details_title = %title%
+html.album_details_description = %description%
+html.album_details_keywords = %categories_as_string%, %tags_as_string%, %models_as_string%
+
+html.categories_videos_title = Video kategorileri
+html.categories_videos_description =
+html.categories_videos_keywords =
+html.categories_videos_seo_text =
+
+html.categories_albums_title = Albüm kategorileri
+html.categories_albums_description =
+html.categories_albums_keywords =
+html.categories_albums_seo_text =
+
+html.sponsors_videos_title = Video içerikli siteler
+html.sponsors_videos_description =
+html.sponsors_videos_keywords =
+html.sponsors_videos_seo_text =
+
+html.sponsors_albums_title = Albümler içerikli siteler
+html.sponsors_albums_description =
+html.sponsors_albums_keywords =
+html.sponsors_albums_seo_text =
+
+html.models_videos_title = Video modelleri
+html.models_videos_description =
+html.models_videos_keywords =
+html.models_videos_seo_text =
+
+html.models_albums_title = Albüm modelleri
+html.models_albums_description =
+html.models_albums_keywords =
+html.models_albums_seo_text =
+
+html.tags_videos_title = Video etiketleri
+html.tags_videos_description =
+html.tags_videos_keywords =
+html.tags_videos_seo_text =
+
+html.tags_albums_title = Albüm etiketleri
+html.tags_albums_description =
+html.tags_albums_keywords =
+html.tags_albums_seo_text =
+
+html.channels_title = Video kanalları
+html.channels_description =
+html.channels_keywords =
+html.channels_seo_text =
+
+html.playlists_title = Oynatma listeleri
+html.playlists_description =
+html.playlists_keywords =
+html.playlists_seo_text =
+
+# %title%, %description%, %total_videos%, %rating%, %rating_amount%, %playlist_viewed%, %added_date%, %username%
+# %tags_as_string%, %categories_as_string%
+html.playlist_details_title = %title%
+html.playlist_details_description = %description%
+html.playlist_details_keywords = %categories_as_string%, %tags_as_string%
+
+html.community_title = Topluluk
+html.community_description =
+html.community_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_profile_title = %display_name% kullanıcısının profili
+html.memberzone_member_profile_description =
+html.memberzone_member_profile_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_videos_title = %display_name% kullanıcısının videoları
+html.memberzone_member_videos_description =
+html.memberzone_member_videos_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_albums_title = %display_name% kullanıcısının albümleri
+html.memberzone_member_albums_description =
+html.memberzone_member_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_friends_title = %display_name% kullanıcısının arkadaşları
+html.memberzone_member_friends_description =
+html.memberzone_member_friends_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_videos_title = %display_name% kullanıcısının beğendiği videolar
+html.memberzone_member_fav_videos_description =
+html.memberzone_member_fav_videos_keywords =
+
+# %username%, %display_name%, %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_member_fav_videos_playlist_title = %display_name% kullanıcısının %title% oynatma listesi
+html.memberzone_member_fav_videos_playlist_description =
+html.memberzone_member_fav_videos_playlist_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_albums_title = %display_name% kullanıcısının beğendiği albümler
+html.memberzone_member_fav_albums_description =
+html.memberzone_member_fav_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_playlists_title = %display_name% kullanıcısının oynatma listeleri
+html.memberzone_member_playlists_description =
+html.memberzone_member_playlists_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_channels_title = %display_name% kullanıcısının kanalları
+html.memberzone_member_channels_description =
+html.memberzone_member_channels_keywords =
+
+html.memberzone_my_profile_title = Profilim
+html.memberzone_my_profile_description =
+html.memberzone_my_profile_keywords =
+
+html.memberzone_my_videos_title = Videolarım
+html.memberzone_my_videos_description =
+html.memberzone_my_videos_keywords =
+
+html.memberzone_my_albums_title = Albümlerim
+html.memberzone_my_albums_description =
+html.memberzone_my_albums_keywords =
+
+html.memberzone_my_friends_title = Arkadaşlarım
+html.memberzone_my_friends_description =
+html.memberzone_my_friends_keywords =
+
+html.memberzone_my_fav_videos_title = Beğendiğim videolar
+html.memberzone_my_fav_videos_description =
+html.memberzone_my_fav_videos_keywords =
+
+# %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_my_fav_videos_playlist_title = Oynatma listem: %title%
+html.memberzone_my_fav_videos_playlist_description =
+html.memberzone_my_fav_videos_playlist_keywords =
+
+html.memberzone_my_fav_albums_title = Beğendiğim albümler
+html.memberzone_my_fav_albums_description =
+html.memberzone_my_fav_albums_keywords =
+
+html.memberzone_my_playlists_title = Oynatma listelerim
+html.memberzone_my_playlists_description =
+html.memberzone_my_playlists_keywords =
+
+html.memberzone_my_channels_title = Kanallarım
+html.memberzone_my_channels_description =
+html.memberzone_my_channels_keywords =
+
+html.memberzone_my_channel_title = Kanal ayarları
+html.memberzone_my_channel_description =
+html.memberzone_my_channel_keywords =
+
+html.memberzone_my_subscriptions_title = Aboneliklerim
+html.memberzone_my_subscriptions_description =
+html.memberzone_my_subscriptions_keywords =
+
+html.memberzone_my_purchases_title = Alışverişlerim
+html.memberzone_my_purchases_description =
+html.memberzone_my_purchases_keywords =
+
+html.memberzone_my_video_upload_title = Video ayarları
+html.memberzone_my_video_upload_description =
+html.memberzone_my_video_upload_keywords =
+
+html.memberzone_my_album_upload_title = Fotoğraf ayarları
+html.memberzone_my_album_upload_description =
+html.memberzone_my_album_upload_keywords =
+
+html.memberzone_my_messages_title = Mesajlarım
+html.memberzone_my_messages_description =
+html.memberzone_my_messages_keywords =
+
+# %display_name%
+html.memberzone_my_conversation_title = %display_name% ile yazışma
+html.memberzone_my_conversation_description =
+html.memberzone_my_conversation_keywords =
+
+html.static_html_title.terms = Kurallar
+html.static_html_description.terms =
+html.static_html_keywords.terms =
+
+html.static_html_title.dmca = DMCA Notice of Copyright Infringement
+html.static_html_description.dmca =
+html.static_html_keywords.dmca =
+
+html.static_html_title.2257 = 18 USC 2257 Statement
+html.static_html_description.2257 =
+html.static_html_keywords.2257 =
+
+# ======================================================================================================================
+# Pagination
+# ======================================================================================================================
+
+pagination.first_page = İlk
+pagination.last_page = Son
+pagination.prev_page = Geri
+pagination.next_page = İleri
+pagination.jump_left = ...
+pagination.jump_right = ...
+
+# ======================================================================================================================
+# Videos
+# ======================================================================================================================
+
+videos.list_title_watched_right_now = Şimdi izleniyor
+videos.list_title_error_404 = Bügünkü en yüksek reytingli videolar
+
+videos.list_title_by_sorting.post_date = Yeni videolar
+videos.list_title_by_sorting.rating = Yüksek reytingli videolar
+videos.list_title_by_sorting.rating_month = Bu ayın yüksek reytingli videoları
+videos.list_title_by_sorting.rating_week = Bu haftanın yüksek reytingli videoları
+videos.list_title_by_sorting.rating_today = Bugünün yüksek reytingli videoları
+videos.list_title_by_sorting.video_viewed = En çok izlenen videolar
+videos.list_title_by_sorting.video_viewed_month = Bu ayın en çok izlenen videoları
+videos.list_title_by_sorting.video_viewed_week = Bu haftanın en çok izlenen videoları
+videos.list_title_by_sorting.video_viewed_today = Bugünün en çok izlenen videoları
+videos.list_title_by_sorting.duration = Uzun süreli videolar
+videos.list_title_by_sorting.most_commented = En çok yorum alan videolar
+videos.list_title_by_sorting.most_favourited = En çok beğenilen videolar
+
+videos.list_title_by_tag.post_date = %1% etiketli yeni videolar
+videos.list_title_by_tag.rating = %1% etiketli yüksek reytingli videolar
+videos.list_title_by_tag.video_viewed = %1% etiketli en çok izlenen videolar
+videos.list_title_by_tag.duration = %1% etiketli uzun süreli videolar
+videos.list_title_by_tag.most_commented = %1% etiketli en çok yorum alan videolar
+videos.list_title_by_tag.most_favourited = %1% etiketli en çok beğenilen videolar
+
+videos.list_title_by_category.post_date = %1% kategorisindeki yeni videolar
+videos.list_title_by_category.rating = %1% kategorisindeki en yüksek reytingli videolar
+videos.list_title_by_category.video_viewed = %1% kategorisindeki en çok izlenen videolar
+videos.list_title_by_category.duration = %1% kategorisindeki uzun süreli videolar
+videos.list_title_by_category.most_commented = %1% kategorisindeki en çok yorum alan videolar
+videos.list_title_by_category.most_favourited = %1% kategorisindeki en çok beğenilen videolar
+
+videos.list_title_by_categories.post_date = %1% kategorilerindeki yeni videolar
+videos.list_title_by_categories.rating = %1% kategorilerindeki en yüksek reytingli videolar
+videos.list_title_by_categories.video_viewed = %1% kategorilerindeki en çok izlenen videolar
+videos.list_title_by_categories.duration = %1% kategorilerindeki uzun süreli videolar
+videos.list_title_by_categories.most_commented = %1% kategorilerindeki en çok yorum alan videolar
+videos.list_title_by_categories.most_favourited = %1% kategorilerindeki en çok beğenilen videolar
+
+videos.list_title_by_model.post_date = %1% oyuncusu ile ilgili yeni videolar
+videos.list_title_by_model.rating = %1% oyuncusu ile ilgili yüksek reytingli videolar
+videos.list_title_by_model.video_viewed = %1% oyuncusu ile ilgili en çok izlenen videolar
+videos.list_title_by_model.duration = %1% oyuncusu ile ilgili uzun süreli videolar
+videos.list_title_by_model.most_commented = %1% oyuncusu ile ilgili en çok yorum alan videolar
+videos.list_title_by_model.most_favourited = %1% oyuncusu ile ilgili en beğenilen videolar
+
+videos.list_title_by_sponsor.post_date = %1% sponsorundan yeni videolar
+videos.list_title_by_sponsor.rating = %1% sponsorundan yüksek reytingli videolar
+videos.list_title_by_sponsor.video_viewed = %1% sponsorundan en çok izlenen videolar
+videos.list_title_by_sponsor.duration = %1% sponsorundan uzun süreli videolar
+videos.list_title_by_sponsor.most_commented = %1% sponsorundan en çok yorum alan videolar
+videos.list_title_by_sponsor.most_favourited = %1% sponsorundan en beğenilen videolar
+
+videos.list_title_by_channel.post_date = %1% kanalından yeni videolar
+videos.list_title_by_channel.rating = %1% kanalından yüksek reytingli videolar
+videos.list_title_by_channel.video_viewed = %1% kanalından en çok izlenen videolar
+videos.list_title_by_channel.duration = %1% kanalından uzun süreli videolar
+videos.list_title_by_channel.most_commented = %1% kanalından en çok yorum alan videolar
+videos.list_title_by_channel.most_favourited = %1% kanalından en beğenilen videolar
+
+videos.list_title_private.post_date = Yeni özel videolar
+videos.list_title_private.rating = Yüksek reytingli özel videolar
+videos.list_title_private.video_viewed = En çok izlenen özel videolar
+videos.list_title_private.duration = Uzun süreli özel videolar
+videos.list_title_private.most_commented = En çok yorum alan özel videolar
+videos.list_title_private.most_favourited = En çok beğenilen özel videolar
+
+videos.list_title_premium.post_date = Yeni premium videolar
+videos.list_title_premium.rating = Yüksek reytingli premium videolar
+videos.list_title_premium.video_viewed = En çok izlenen premium videolar
+videos.list_title_premium.duration = Uzun süreli premium videolar
+videos.list_title_premium.most_commented = En çok yorum alan premium videolar
+videos.list_title_premium.most_favourited = En çok beğenilen premium videolar
+
+videos.list_title_by_search.relevance = %1% talebi ile ilgili arama sonuçları
+videos.list_title_by_search.post_date = %1% talebi ile ilgili yeni videolar
+videos.list_title_by_search.rating = %1% talebi ile ilgili yüksek reytingli videolar
+videos.list_title_by_search.video_viewed = %1% talebi ile ilgili en çok izlenen videolar
+videos.list_title_by_search.duration = %1% talebi ile ilgili uzun süreli videolar
+videos.list_title_by_search.most_commented = %1% talebi ile ilgili en çok yorum alan videolar
+videos.list_title_by_search.most_favourited = %1% talebi ile ilgili en çok beğenilen videolar
+
+videos.list_sorting.post_date = Yeni
+videos.list_sorting.rating = Yüksek reytingli
+videos.list_sorting.rating_today = Yüksek reytingli
+videos.list_sorting.rating_week = Yüksek reytingli
+videos.list_sorting.rating_month = Yüksek reytingli
+videos.list_sorting.video_viewed = En çok izlenen
+videos.list_sorting.video_viewed_today = En çok izlenen
+videos.list_sorting.video_viewed_week = En çok izlenen
+videos.list_sorting.video_viewed_month = En çok izlenen
+videos.list_sorting.duration = Uzun süreli
+videos.list_sorting.most_commented = En çok yorum alan
+videos.list_sorting.most_favourited = En beğenilen
+videos.list_sorting.relevance = Konu ile ilgili
+
+videos.list_sorting_period.rating = Gelmiş geçmiş
+videos.list_sorting_period.rating_month = Bu ay
+videos.list_sorting_period.rating_week = Bu hafta
+videos.list_sorting_period.rating_today = Bugün
+videos.list_sorting_period.video_viewed = Gelmiş geçmiş
+videos.list_sorting_period.video_viewed_month = Bu ay
+videos.list_sorting_period.video_viewed_week = Bu hafta
+videos.list_sorting_period.video_viewed_today = Bugün
+
+videos.list_sorting_private. = Tüm videolar
+videos.list_sorting_private.all = Tüm videolar
+videos.list_sorting_private.0 = Ortak
+videos.list_sorting_private.1 = Özel
+videos.list_sorting_private.2 = Premium
+
+videos.list_label_disabled = Yayınlanmamış
+videos.list_label_error = Hata
+videos.list_label_processing = Yükleniyor...
+videos.list_label_private = Özel
+videos.list_label_premium = Premium
+videos.list_label_see_more_favourites = Bu liste boştur. Başka favori grubundan video izlemek için favori grubu değiştirin.
+
+videos.list_action_add_to_favourites.0 = Favoriye ekle
+videos.list_action_add_to_favourites.1 = Daha sonra izle
+videos.list_action_delete = Sil
+videos.list_action_edit = Değiştir
+videos.list_action_delete_confirm_favourites = "%1%" videosunu favorilerinizden silmek istediğinizi onaylayın.
+videos.list_action_delete_confirm_channel = "%1%" videosunu kanalınızdan silmek istediğinizi onaylayın.
+videos.list_action_delete_confirm_uploaded = "%1%" videosunu sitemizden silmek istediğinizi onaylayın.
+videos.list_action_select_all = Tümünü seç
+videos.list_action_delete_selected = Seçileni sil
+videos.list_action_delete_selected_confirm_favourites = %1% videosunu favorilerinizden silmek istediğinizi onaylayın.
+videos.list_action_delete_selected_confirm_channel = %1% videosunu kanalınızdan silmek istediğinizi onaylayın.
+videos.list_action_delete_selected_confirm_uploaded = %1% videosunu sitemizden silmek istediğinizi onaylayın.
+videos.list_action_move_to_playlist = Oynatma listesine taşı...
+videos.list_action_edit_playlist = Oynatma listesini düzenle...
+videos.list_action_delete_playlist = Oynatma listesini kaldır
+videos.list_action_delete_playlist_confirm = "%1%" oynatma listesini silmek istediğinizi onaylayın.
+videos.list_action_upload_channel = Video yükle...
+videos.list_action_edit_channel = Kanalı düzenle...
+videos.list_action_delete_channel = Kanalı kaldır
+videos.list_action_delete_channel_confirm = "%1%" kanalını silmek istediğinizi onaylayın.
+
+videos.list_switch_videos = Video
+videos.list_switch_albums = Albümler
+videos.list_switch_favourites.0 = Favori
+videos.list_switch_favourites.1 = Daha sonra izle
+
+videos.video_player_limit_over_member = Müsaade edilen izleme limitiniz doldu.
+videos.video_player_limit_over_guest = Müsaade edilen izleme limitiniz doldu. Üye olan site kullanıcımızın limiti yoktur. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Oturumunuzu açın</a> ya da <a href="%SIGNUP%" data-fancybox="ajax">ücretsiz olarak</a> üye olun.
+videos.video_player_not_allowed = Bu videoya erişim izniniz yoktur.
+videos.video_player_guest.private = Bu %MEMBER% kullanıcısının özel videosu. Sadece üye olan site kullanıcımızın özel videolara erişim izni vardır. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Oturumunuzu açın</a> ya da <a href="%SIGNUP%" data-fancybox="ajax">ücretsiz olarak</a> üye olun.
+videos.video_player_guest.premium = Bu %MEMBER% kullanıcısının premium videosu. Sadece üye olan site kullanıcımızın premium videolara erişim izni vardır. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Oturumunuzu açın</a> ya da <a href="%SIGNUP%" data-fancybox="ajax">ücretsiz olarak</a> üye olun.
+videos.video_player_tokens_not_enough.private = Bu %MEMBER% kullanıcısının özel videosu. Bu videoya erişebilmek için <em>%TOKENS_COST%</em> token harcamanız lazım. <br/><br/> Şimdi hesabınızda <em>%TOKENS_AVAILABLE%</em> token vardır. <br/> Erişebilmeniz için <em>%TOKENS_LEFT%</em> token daha lazım.
+videos.video_player_tokens_not_enough.premium = Bu%MEMBER% kullanıcısının premium videosu. Bu videoya erişebilmek için <em>%TOKENS_COST%</em> token harcamanız lazım. <br/><br/> Şimdi hesabınızda <em>%TOKENS_AVAILABLE%</em> token vardır. <br/> Erişebilmeniz için <em>%TOKENS_LEFT%</em> token daha lazım.
+videos.video_player_tokens_purchase.private = Bu %MEMBER% kullanıcısının özel videosu. Bu videoya erişebilmek için <em>%TOKENS_COST%</em> token harcamanız lazım. <br/><br/> Şimdi hesabınızda <em>%TOKENS_AVAILABLE%</em> token vardır. <br/> Lütfen, bu video için <em>%TOKENS_COST%</em> token harcamak istediğinizi onaylayın.
+videos.video_player_tokens_purchase.premium = Bu %MEMBER% kullanıcısının premium videosu.Bu videoya erişebilmek için <em>%TOKENS_COST%</em> token harcamanız lazım. <br/><br/> Şimdi hesabınızda <em>%TOKENS_AVAILABLE%</em> token vardır. <br/> Lütfen, bu video için <em>%TOKENS_COST%</em> token harcamak istediğinizi onaylayın.
+videos.video_player_premium_required.private = Bu %MEMBER% kullanıcısının özel videosu. Sadece <a href="%UPGRADE%" data-fancybox="ajax">premium</a> kullanıcılarımızın özel videolara erişim imkanı vardır.
+videos.video_player_premium_required.premium = Bu %MEMBER% kullanıcısının premium videosu. Sadece <a href="%UPGRADE%" data-fancybox="ajax">premium</a> kullanıcılarımızın premium videolara erişim imkanı vardır.
+videos.video_player_friend_required = Bu %MEMBER% kullanıcısının özel videosu. Sadece <a href="%PROFILE%">%MEMBER%</a> kullanıcımızın arkadaşları özel videolara erişebilir.
+videos.video_player_tokens_btn_spend = Bu video için %TOKENS_COST% token harca
+videos.video_player_tokens_btn_buy = Daha fazla token al
+videos.video_player_premium_btn_buy = Premium üyemiz olun
+videos.video_player_flash_required = Bu sayfanın çalışması için Adobe Flash Player gerekmektedir.
+
+videos.video_details_rate_like = Beğen
+videos.video_details_rate_dislike = Beğenme
+videos.video_details_rate_not_allowed = Bu video için oy veremezsiniz
+videos.video_details_rating_votes = (%1% oy)
+videos.video_details_rating_message_success = Teşekkürler!
+videos.video_details_rating_message_error = IP artık oyunu kullanmıştı
+videos.video_details_tab_video_info = Bilgi
+videos.video_details_tab_report_error = Hata raporu gönder
+videos.video_details_tab_screenshots = Ekran resimleri
+videos.video_details_tab_share = Paylaş
+videos.video_details_tab_comments = Yorumlar (%1%)
+videos.video_details_action_add_to_favourites.0 = Favoriye ekle
+videos.video_details_action_add_to_favourites.1 = Daha sonra izle
+videos.video_details_action_add_to_playlist = "%1%" oynatma listesine ekle
+videos.video_details_action_add_to_new_playlist = Yeni oynatma listesine ekle...
+videos.video_details_action_delete_from_favourites = [x]
+videos.video_details_label_description = Video tarifi
+videos.video_details_label_duration = Video süresi
+videos.video_details_label_views = İzlenme
+videos.video_details_label_added_date = Eklenme tarihi
+videos.video_details_label_added_by = Ekleyen kullanıcı
+videos.video_details_label_sponsor = Sponsor
+videos.video_details_label_categories = Kategoriler
+videos.video_details_label_tags = Etiketler
+videos.video_details_label_models = Modeller
+videos.video_details_label_channel = Kanal
+videos.video_details_label_download = İndir
+videos.video_details_field_flag_action = Videoyu rapor et
+videos.video_details_field_flag_action_flags.flag_inappropriate_video = Uygunsuz
+videos.video_details_field_flag_action_flags.flag_error_video = Hata (ses ya da görüntü yok)
+videos.video_details_field_flag_action_flags.flag_copyrighted_video = Telif hakkı olan video
+videos.video_details_field_flag_action_flags.flag_other_video = Başka videolar
+videos.video_details_field_flag_reason = Sebep (gerekli değil)
+videos.video_details_btn_send_flag = Gönder
+videos.video_details_field_link = Bağlantı
+videos.video_details_field_bbcode = BB kodu
+videos.video_details_field_embed = Embed kodu
+videos.video_details_field_embed_private = Özel veya premium videolar için Embed kodları kullanılmaz
+videos.video_details_field_embed_size = Embed boyutu
+videos.video_details_label_embed_size_custom = Özel boyut
+videos.video_details_label_embed_size_size = Boyut
+videos.video_details_success_message_flag = Yardımınız için teşekkür ederiz!
+
+videos.related_videos_title_default = Benzer videolar
+videos.related_videos_title_by_model = %1% ile ilgile başka videolar
+videos.related_videos_title_by_models = %1% ve %2% ile ilgili başka videolar
+videos.related_videos_title_by_sponsor = %1% sponsorundan başka videolar
+
+# ======================================================================================================================
+# Albums
+# ======================================================================================================================
+
+albums.list_title_error_404 = Bugünkü en yüksek reytingli albümler
+
+albums.list_title_by_sorting.post_date = Yeni albümler
+albums.list_title_by_sorting.rating = En yüksek reytingli albümler
+albums.list_title_by_sorting.rating_month = Bu ayın en yüksek reytingli albümleri
+albums.list_title_by_sorting.rating_week = Bu haftanın en yüksek reytingli albümleri
+albums.list_title_by_sorting.rating_today = Bugünün en çok izlenen albümleri
+albums.list_title_by_sorting.album_viewed = En çok izlenen albümler
+albums.list_title_by_sorting.album_viewed_month = Bu ayın en çok izlenen albümleri
+albums.list_title_by_sorting.album_viewed_week = Bu haftanın en çok izlenen albümleri
+albums.list_title_by_sorting.album_viewed_today = Bugünün en çok izlenen albümleri
+albums.list_title_by_sorting.most_commented = En çok yorum alan albümler
+albums.list_title_by_sorting.most_favourited = En beğenilen albümler
+
+albums.list_title_by_tag.post_date = %1% etiketli yeni albümler
+albums.list_title_by_tag.rating = %1% etiketli en yüksek reytingli albümler
+albums.list_title_by_tag.album_viewed = %1% etiketli en çok izlenen albümler
+albums.list_title_by_tag.most_commented = %1% etiketli en çok yorum alan albümler
+albums.list_title_by_tag.most_favourited = %1% etiketli en beğenilen albümler
+
+albums.list_title_by_category.post_date = %1% kategorisindeki yeni albümler
+albums.list_title_by_category.rating = %1% kategorisindeki en yüksek reytingli albümler
+albums.list_title_by_category.album_viewed = %1% kategorisindeki en çok izlenen albümler
+albums.list_title_by_category.most_commented = %1% kategorisindeki en çok yorum alan albümler
+albums.list_title_by_category.most_favourited = %1% kategorisindeki en beğenilen albümler
+
+albums.list_title_by_categories.post_date = %1% kategorilerindeki yeni albümler
+albums.list_title_by_categories.rating = %1% kategorilerindeki en yüksek reytingli albümler
+albums.list_title_by_categories.album_viewed = %1% kategorilerindeki en çok izlenen albümler
+albums.list_title_by_categories.most_commented = %1% kategorilerindeki en çok yorum alan albümler
+albums.list_title_by_categories.most_favourited = %1% kategorilerindeki en beğenilen albümler
+
+albums.list_title_by_model.post_date = %1% oyuncusu ile ilgili yeni albümler
+albums.list_title_by_model.rating = %1% oyuncusu ile ilgili en yüksek reytingli albümler
+albums.list_title_by_model.album_viewed = %1% oyuncusu ile ilgili en çok izlenen albümler
+albums.list_title_by_model.most_commented = %1% oyuncusu ile ilgili en çok yorum alan albümler
+albums.list_title_by_model.most_favourited = %1% oyuncusu ile ilgili en beğenilen albümler
+
+albums.list_title_by_sponsor.post_date = %1% sponsorundan yeni albümler
+albums.list_title_by_sponsor.rating = %1% sponsorundan en yüksek reytingli albümler
+albums.list_title_by_sponsor.album_viewed = %1% sponsorundan en çok izlenen albümler
+albums.list_title_by_sponsor.most_commented = %1% sponsorundan en çok yorum alan albümler
+albums.list_title_by_sponsor.most_favourited = %1% sponsorundan en çok beğenilen albümler
+
+albums.list_title_private.post_date = Yeni özel albümler
+albums.list_title_private.rating = En yüksek reytingli özel albümler
+albums.list_title_private.album_viewed = En çok izlenen özel albümler
+albums.list_title_private.most_commented = En çok yorum alan özel albümler
+albums.list_title_private.most_favourited = En beğenilen özel albümler
+
+albums.list_title_premium.post_date = Yeni premium albümler
+albums.list_title_premium.rating = En yüksek reytingli premium albümler
+albums.list_title_premium.album_viewed = En çok izlenen premium albümler
+albums.list_title_premium.most_commented = En çok yorum alan premium albümler
+albums.list_title_premium.most_favourited = En beğenilen premium albümler
+
+albums.list_title_by_search.relevance = %1% talebi ile ilgili albüm arama sonuçları
+albums.list_title_by_search.post_date = %1% talebi ile ilgili yeni albümler
+albums.list_title_by_search.rating = %1% talebi ile ilgili yüksek reytingli albümler
+albums.list_title_by_search.album_viewed = %1% talebi ile ilgili en çok izlenen albümler
+albums.list_title_by_search.most_commented = %1% talebi ile ilgili en çok yorum alan albümler
+albums.list_title_by_search.most_favourited = %1% talebi ile ilgili en çok beğenilen albümler
+
+albums.list_sorting.post_date = Yeni
+albums.list_sorting.rating = Yüksek reytingli
+albums.list_sorting.rating_month = Yüksek reytingli
+albums.list_sorting.rating_week = Yüksek reytingli
+albums.list_sorting.rating_today = Yüksek reytingli
+albums.list_sorting.album_viewed = En çok izlenen
+albums.list_sorting.album_viewed_month = En çok izlenen
+albums.list_sorting.album_viewed_week = En çok izlenen
+albums.list_sorting.album_viewed_today = En çok izlenen
+albums.list_sorting.most_commented = En çok yorum alan
+albums.list_sorting.most_favourited = En beğenilen
+albums.list_sorting.relevance = Konu ile ilgili
+
+albums.list_sorting_period.rating = Gelmiş geçmiş
+albums.list_sorting_period.rating_month = Bu ay
+albums.list_sorting_period.rating_week = Bu hafta
+albums.list_sorting_period.rating_today = Bugün
+albums.list_sorting_period.album_viewed = Gelmiş geçmiş
+albums.list_sorting_period.album_viewed_month = Bu ay
+albums.list_sorting_period.album_viewed_week = Bu hafta
+albums.list_sorting_period.album_viewed_today = Bugün
+
+albums.list_sorting_private. = Tüm albümler
+albums.list_sorting_private.all = Tüm albümler
+albums.list_sorting_private.0 = Ortak
+albums.list_sorting_private.1 = Özel
+albums.list_sorting_private.2 = Premium
+
+albums.list_label_disabled = Yayınlanmamış
+albums.list_label_error = Hata
+albums.list_label_processing = Yükleniyor...
+albums.list_label_photos = %1% resim
+albums.list_label_private = Özel
+albums.list_label_premium = Premium
+albums.list_label_see_more_favourites = Bu liste boştur. Başka favori grubundan albüm izlemek için favori grubu değiştirin.
+
+albums.list_action_add_to_favourites.0 = Favoriye ekle
+albums.list_action_add_to_favourites.1 = Daha sonra izle
+albums.list_action_delete = Sil
+albums.list_action_edit = Değiştir
+albums.list_action_delete_confirm_favourites = "%1%" albümünü favorilerinizden silmek istediğinizi onaylayın.
+albums.list_action_delete_confirm_uploaded = "%1%" albümünü sitemizden silmek istediğinizi onaylayın.
+albums.list_action_select_all = Tümünü seç
+albums.list_action_delete_selected = Seçileni sil
+albums.list_action_delete_selected_confirm_favourites = %1% albümlerini favorilerinizden silmek istediğinizi onaylayın.
+albums.list_action_delete_selected_confirm_uploaded = %1% albümlerini sitemizden silmek istediğinizi onaylayın.
+
+albums.list_switch_videos = Videolar
+albums.list_switch_albums = Albümler
+albums.list_switch_favourites.0 = Favoriler
+albums.list_switch_favourites.1 = Daha sonra izle
+
+albums.album_images_limit_over_member = Müsaade edilen izleme limitiniz doldu.
+albums.album_images_limit_over_guest = Müsaade edilen izleme limitiniz doldu. Üye olan site kullanıcımızın limiti yoktur. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Oturumunuzu açın</a> ya da <a href="%SIGNUP%" data-fancybox="ajax">ücretsiz olarak</a> üye olun.
+albums.album_images_not_allowed = Bu albüme erişim izniniz yoktur.
+albums.album_images_guest.private = Bu %MEMBER% kullanıcısının özel albümü. Sadece üye olan site kullanıcımızın özel albümlere erişim izni vardır. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Oturumunuzu açın</a> ya da <a href="%SIGNUP%" data-fancybox="ajax">ücretsiz olarak</a> üye olun.
+albums.album_images_guest.premium = Bu %MEMBER% kullanıcısının premium albümü. Sadece üye olan site kullanıcımızın premium albümlere erişim izni vardır. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Oturumunuzu açın</a> ya da <a href="%SIGNUP%" data-fancybox="ajax">ücretsiz olarak</a> üye olun.
+albums.album_images_tokens_not_enough.private = Bu %MEMBER% kullanıcısının özel albümü. Bu albüme erişebilmek için <em>%TOKENS_COST%</em> token harcamanız lazım. <br/><br/> Şimdi hesabınızda <em>%TOKENS_AVAILABLE%</em> token vardır. <br/> Erişebilmeniz için <em>%TOKENS_LEFT%</em> token daha lazım.
+albums.album_images_tokens_not_enough.premium = Bu %MEMBER% kullanıcısının premium albümü. Bu albüme erişebilmek için <em>%TOKENS_COST%</em> token harcamanız lazım. <br/><br/> Şimdi hesabınızda <em>%TOKENS_AVAILABLE%</em> token vardır. <br/> Erişebilmeniz için <em>%TOKENS_LEFT%</em> token daha lazım.
+albums.album_images_tokens_purchase.private = Bu %MEMBER% kullanıcısının özel albümü. Bu albüme erişebilmek için <em>%TOKENS_COST%</em> token harcamanız lazım. <br/><br/> Şimdi hesabınızda <em>%TOKENS_AVAILABLE%</em> token vardır. <br/> Lütfen, bu albüm için <em>%TOKENS_COST%</em> token harcamak istediğinizi onaylayın.
+albums.album_images_tokens_purchase.premium = Bu %MEMBER% kullanıcısının premium albümü. Bu albüme erişebilmek için <em>%TOKENS_COST%</em> token harcamanız lazım. <br/><br/> Şimdi hesabınızda <em>%TOKENS_AVAILABLE%</em> token vardır. <br/> Lütfen, bu albüm için <em>%TOKENS_COST%</em> token harcamak istediğinizi onaylayın.
+albums.album_images_premium_required.private = Bu %MEMBER% kullanıcısının özel albümü. Sadece <a href="%UPGRADE%" data-fancybox="ajax">premium</a> kullanıcılarımızın özel albümlere erişim imkanı vardır.
+albums.album_images_premium_required.premium = Bu %MEMBER% kullanıcısının premium albümü. Sadece <a href="%UPGRADE%" data-fancybox="ajax">premium</a> kullanıcılarımızın premium albümlere erişim imkanı vardır.
+albums.album_images_friend_required = Bu %MEMBER% kullanıcısının özel albümü. Sadece <a href="%PROFILE%">%MEMBER%</a> kullanıcımızın arkadaşları özel albümlere erişebilir.
+albums.album_images_tokens_btn_spend = Bu albüm için %TOKENS_COST% token harca
+albums.album_images_tokens_btn_buy = Daha fazla token al
+albums.album_images_premium_btn_buy = Premium üyemiz olun
+
+albums.album_details_rate_like = Beğen
+albums.album_details_rate_dislike = Beğenme
+albums.album_details_rate_not_allowed = Bu albüm için oy veremezsiniz
+albums.album_details_rating_votes = (%1% oy)
+albums.album_details_rating_message_success = Teşekkürler!
+albums.album_details_rating_message_error = IP artık oyunu kullanmıştı
+albums.album_details_tab_album_info = Bilgi
+albums.album_details_tab_report_error = Hata raporu gönder
+albums.album_details_tab_share = Paylaş
+albums.album_details_tab_comments = Yorumlar (%1%)
+albums.album_details_action_add_to_favourites.0 = Favoriye ekle
+albums.album_details_action_add_to_favourites.1 = Daha sonra izle
+albums.album_details_action_delete_from_favourites = [x]
+albums.album_details_label_description = Albüm tarifi
+albums.album_details_label_images = Resim sayısı
+albums.album_details_label_views = İzlenme
+albums.album_details_label_added_date = Eklenme tarihi
+albums.album_details_label_added_by = Kullanıcı
+albums.album_details_label_sponsor = Sponsor
+albums.album_details_label_categories = Kategoriler
+albums.album_details_label_tags = Etiketler
+albums.album_details_label_models = Modeller
+albums.album_details_field_flag_action = Albümü rapor et
+albums.album_details_field_flag_action_flags.flag_inappropriate_album = Uygunsuz
+albums.album_details_field_flag_action_flags.flag_error_album = Hata
+albums.album_details_field_flag_action_flags.flag_copyrighted_album = Telif hakkı olan albüm
+albums.album_details_field_flag_action_flags.flag_other_album = Başka albümler
+albums.album_details_field_flag_reason = Sebep (gerekli değil)
+albums.album_details_btn_send_flag = Gönder
+albums.album_details_field_link = Bağlantı
+albums.album_details_field_bbcode = BB kodu
+albums.album_details_success_message_flag = Yardımınız için teşekkür ederiz!
+
+albums.related_albums_title_default = Benzer albümler
+albums.related_albums_title_by_model = %1% ile ilgili başka albümler
+albums.related_albums_title_by_models = %1% ve %2% ile ilgili başka albümler
+albums.related_albums_title_by_sponsor = %1% sponsorundan başka albümler
+
+# ======================================================================================================================
+# Categories
+# ======================================================================================================================
+
+categories.list_title_by_sorting.title = Alfabe sırasına göre kategoriler
+categories.list_title_by_sorting.avg_videos_popularity = Popüler kategoriler
+categories.list_title_by_sorting.avg_albums_popularity = Popüler kategoriler
+categories.list_title_by_sorting.avg_videos_rating = Yüksek reytingli kategoriler
+categories.list_title_by_sorting.avg_albums_rating = Yüksek reytingli kategoriler
+categories.list_title_by_sorting.total_videos = En çok video olan kategoriler
+categories.list_title_by_sorting.total_albums = En çok albüm olan kategoriler
+
+categories.list_sorting.title = Alfabe sırasına göre
+categories.list_sorting.avg_videos_popularity = Popüler
+categories.list_sorting.avg_albums_popularity = Popüler
+categories.list_sorting.avg_videos_rating = Yüksek reytingli
+categories.list_sorting.avg_albums_rating = Yüksek reytingli
+categories.list_sorting.total_videos = Daha fazla video
+categories.list_sorting.total_albums = Daha fazla albüm
+
+categories.list_switch_videos = Videolar
+categories.list_switch_albums = Albümler
+categories.list_label_videos = %1% video
+categories.list_label_albums = %1% albüm
+categories.list_label_no_image = resim yok
+
+categories.list_title_top_categories_sidebar = Yüksek reytingli kategoriler
+
+# ======================================================================================================================
+# Sponsors
+# ======================================================================================================================
+
+sponsors.list_title_by_sorting.title = Alfabe sırasına göre siteler
+sponsors.list_title_by_sorting.cs_viewed = Popüler siteler
+sponsors.list_title_by_sorting.avg_videos_popularity = Popüler siteler
+sponsors.list_title_by_sorting.avg_albums_popularity = Popüler siteler
+sponsors.list_title_by_sorting.rating = Reytingli siteler
+sponsors.list_title_by_sorting.avg_videos_rating = Reytingli siteler
+sponsors.list_title_by_sorting.avg_albums_rating = Reytingli siteler
+sponsors.list_title_by_sorting.total_videos = En çok video olan siteler
+sponsors.list_title_by_sorting.total_albums = En çok albüm olan siteler
+
+sponsors.list_sorting.title = Alfabe sırasına göre
+sponsors.list_sorting.cs_viewed = Popüler
+sponsors.list_sorting.avg_videos_popularity = Popüler
+sponsors.list_sorting.avg_albums_popularity = Popüler
+sponsors.list_sorting.rating = Yüksek reytingli
+sponsors.list_sorting.avg_videos_rating = Yüksek reytingli
+sponsors.list_sorting.avg_albums_rating = Yüksek reytingli
+sponsors.list_sorting.total_videos = Daha fazla video
+sponsors.list_sorting.total_albums = Daha fazla albüm
+
+sponsors.list_switch_videos = Video
+sponsors.list_switch_albums = Albümler
+sponsors.list_label_videos = %1% video
+sponsors.list_label_albums = %1% albüm
+sponsors.list_label_no_image = resim yok
+
+sponsors.list_title_top_sponsors_sidebar = Yüksek reytingli siteler
+
+sponsors.info_title = %1%
+sponsors.info_criteria1 = İçerik kalitesi
+sponsors.info_criteria2 = İçerik miktarı
+sponsors.info_criteria3 = Benzersizlik
+sponsors.info_criteria4 = Yorumlara göre reyting
+sponsors.info_link = Sponsor sitesine geç
+sponsors.info_no_description = Tarif yok
+sponsors.info_no_image = resim yok
+sponsors.info_action_subscribe = Abone ol
+sponsors.info_action_unsubscribe = Aboneliği kaldır
+
+# ======================================================================================================================
+# Channels
+# ======================================================================================================================
+
+channels.list_title_by_sorting.title = Alfabe sırasına göre kanallar
+channels.list_title_by_sorting.dvd_viewed = Popüler kanallar
+channels.list_title_by_sorting.avg_videos_popularity = Popüler kanallar
+channels.list_title_by_sorting.rating = Yüksek reytingli kanallar
+channels.list_title_by_sorting.avg_videos_rating = Yüksek reytingli kanallar
+channels.list_title_by_sorting.total_videos = En çok video olan kanallar
+
+channels.list_sorting.title = Alfabe sırasına göre
+channels.list_sorting.dvd_viewed = Popüler
+channels.list_sorting.avg_videos_popularity = Popüler
+channels.list_sorting.rating = Yüksek reytingli
+channels.list_sorting.avg_videos_rating = Yüksek reytingli
+channels.list_sorting.total_videos = Daha fazla video
+
+channels.list_label_videos = %1% video
+channels.list_label_no_image = resim yok
+channels.list_action_edit = Değiştir
+channels.list_action_delete = Sil
+channels.list_action_delete_confirm = "%1%" kanalını sitemizden silmek istediğinizi onaylayın.
+channels.list_action_select_all = Tümünü seç
+channels.list_action_delete_selected = Seçileni sil
+channels.list_action_delete_selected_confirm = %1% kanallarını sitemizden silmek istediğinizi onaylayın.
+channels.list_action_create_channel = Yeni kanal...
+
+channels.info_title = %1%
+channels.info_no_description = Tarif yok
+channels.info_no_image = resim yok
+channels.info_owner = %1%
+channels.info_website = Kanalın sitesi
+channels.info_action_subscribe = Abone ol
+channels.info_action_unsubscribe = Aboneliği kaldır
+channels.info_action_upload = Kanala video yükle
+channels.info_action_upload_friends = Sadece %1% kullanıcısının arkadaşları bu kanala video yükleyebilir
+
+# ======================================================================================================================
+# Models
+# ======================================================================================================================
+
+models.list_title_by_sorting.title = Alfabe sırasına göre modeller
+models.list_title_by_sorting.model_viewed = Popüler oyuncular
+models.list_title_by_sorting.avg_videos_popularity = Popüler oyuncular
+models.list_title_by_sorting.avg_albums_popularity = Popüler oyuncular
+models.list_title_by_sorting.rating = Yüksek reytingli oyuncular
+models.list_title_by_sorting.avg_videos_rating = Yüksek reytingli oyuncular
+models.list_title_by_sorting.avg_albums_rating = Yüksek reytingli oyuncular
+models.list_title_by_sorting.total_videos = En çok video olan modeller
+models.list_title_by_sorting.total_albums = En çok albüm olan modeller
+
+models.list_title_by_section_sorting.title = Alfabe sırasına göre "%1%" harfi ile başlayan modeller
+models.list_title_by_section_sorting.model_viewed = "%1%" harfi ile başlayan popüler oyuncular
+models.list_title_by_section_sorting.avg_videos_popularity = "%1%" harfi ile başlayan popüler oyuncular
+models.list_title_by_section_sorting.avg_albums_popularity = "%1%" harfi ile başlayan popüler oyuncular
+models.list_title_by_section_sorting.rating = "%1%" harfi ile başlayan yüksek reytingli oyuncular
+models.list_title_by_section_sorting.avg_videos_rating = "%1%" harfi ile başlayan yüksek reytingli oyuncular
+models.list_title_by_section_sorting.avg_albums_rating = "%1%" harfi ile başlayan yüksek reytingli oyuncular
+models.list_title_by_section_sorting.total_videos = "%1%" harfi ile başlayan en çok video olan modeller
+models.list_title_by_section_sorting.total_albums = "%1%" harfi ile başlayan en çok albüm olan modeller
+
+models.list_sorting.title = Alfabe sırasına göre
+models.list_sorting.model_viewed = Popüler
+models.list_sorting.avg_videos_popularity = Popüler
+models.list_sorting.avg_albums_popularity = Popüler
+models.list_sorting.rating = Yüksek reytingli
+models.list_sorting.avg_videos_rating = Yüksek reytingli
+models.list_sorting.avg_albums_rating = Yüksek reytingli
+models.list_sorting.total_videos = Daha fazla video
+models.list_sorting.total_albums = Daha fazla albüm
+
+models.list_switch_videos = Videolar
+models.list_switch_albums = Albümler
+models.list_label_videos = %1% video
+models.list_label_albums = %1% albüm
+models.list_label_no_image = resim yok
+
+models.list_title_top_models_sidebar = Yüksek reytingli oyuncular
+
+models.alphabet_title = A'dan Z'ye modeller
+models.alphabet_all = Hepsi
+models.alphabet_letters = array(A,B,C,Ç,D,E,F,G,H,I,İ,J,K,L,M,N,O,Ö,P,R,S,Ş,T,U,Ü,V,Y,Z,Q,W)
+
+models.info_title = %1%
+models.info_line1 = Ülke
+models.info_line2 = Şehir
+models.info_line3 = Yaş
+models.info_line4 = Boy
+models.info_line5 = Kilo
+models.info_website = Oyuncunun sitesi
+models.info_na = bilgi yok
+models.info_no_description = tarif yok
+models.info_no_image = resim yok
+models.info_action_subscribe = Abone ol
+models.info_action_unsubscribe = Aboneliği kaldır
+
+# ======================================================================================================================
+# Tags
+# ======================================================================================================================
+
+tags.list_switch_videos = Videolar
+tags.list_switch_albums = Albümler
+tags.list_title = Etiketler
+tags.alphabet_letters = array(#,A,B,C,Ç,D,E,F,G,H,I,İ,J,K,L,M,N,O,Ö,P,R,S,Ş,T,U,Ü,V,Y,Z,Q,W)
+tags.label_all_tags = Etiketlerin hepsi göster
+
+# ======================================================================================================================
+# Comments
+# ======================================================================================================================
+
+comments.action_edit = Değiştir
+comments.label_anonymous_user = Anonim
+comments.label_comment_deleted = Yorum silindi.
+
+comments.edit_popup_title = Yorumu değiştir
+comments.btn_add_comment = Yorum ekle
+comments.btn_send = Gönder
+comments.field_comments = Yorumlar
+comments.field_comments_hint_count = %1% yorum
+comments.field_comments_hint_not_allowed = Yorum yapamazsınız
+comments.field_anonymous_name = Adınız
+comments.field_anonymous_name_hint = yorumunuzu kişiselleştirmek istiyorsanız, adınızı yazın
+comments.field_comment = Yorum
+comments.success_message = Teşekkürler! Yorumunuz denetim için bekliyor.
+
+# ======================================================================================================================
+# Playlists
+# ======================================================================================================================
+
+playlists.list_title_by_sorting.last_content_date = Yeni güncelleştirilmiş oynatma listeleri
+playlists.list_title_by_sorting.rating = Yüksek reytingli oynatma listeleri
+playlists.list_title_by_sorting.playlist_viewed = Popüler oynatma listeleri
+playlists.list_title_by_sorting.total_videos = En çok video olan oynatma listeleri
+playlists.list_title_by_sorting.most_commented = En çok yorum alan oynatma listeleri
+
+playlists.list_sorting.last_content_date = Yeni güncelleştirilmiş
+playlists.list_sorting.rating = Yüksek reytingli
+playlists.list_sorting.playlist_viewed = Popüler
+playlists.list_sorting.total_videos = Daha fazla video
+playlists.list_sorting.most_commented = En çok yorum alan
+
+playlists.list_sorting_private. = Oynatma listelerinin hepsi
+playlists.list_sorting_private.all = Oynatma listelerinin hepsi
+playlists.list_sorting_private.0 = Ortak
+playlists.list_sorting_private.1 = Özel
+
+playlists.list_label_private = Özel
+playlists.list_label_disabled = Yayınlanmamış
+playlists.list_label_no_videos = Video yok
+playlists.list_label_videos = %1% video
+playlists.list_action_edit = Değiştir
+playlists.list_action_delete = Sil
+playlists.list_action_delete_confirm = "%1%" oynatma listesini sitemizden kaldırmak istediğinizi onaylayın.
+playlists.list_action_select_all = Tümünü seç
+playlists.list_action_delete_selected = Seçileni sil
+playlists.list_action_delete_selected_confirm = "%1%" oynatma listelerini sitemizden kaldırmak istediğinizi onaylayın.
+playlists.list_action_create_playlist = Yeni oynatma listesi...
+
+playlists.playlist_details_rate_like = Beğen
+playlists.playlist_details_rate_dislike = Beğenme
+playlists.playlist_details_rating_votes = (%1% oy)
+playlists.playlist_details_rating_message_success = Teşekkürler!
+playlists.playlist_details_rating_message_error = IP artık oyunu kullanmıştı
+playlists.playlist_details_tab_playlist_info = Bilgi
+playlists.playlist_details_tab_share = Paylaş
+playlists.playlist_details_tab_comments = Yorumlar (%1%)
+playlists.playlist_details_action_subscribe = Abone ol
+playlists.playlist_details_action_unsubscribe = Aboneliği kaldır
+playlists.playlist_details_label_no_videos = Bu oynatma listesinde şimdilik video yok.
+playlists.playlist_details_label_loading = Video yükleniyor...
+playlists.playlist_details_label_description = Tarif
+playlists.playlist_details_label_videos = Videolar
+playlists.playlist_details_label_views = İzlenme
+playlists.playlist_details_label_content_date = Güncelleştirildi
+playlists.playlist_details_label_added_by = Kullanıcı
+playlists.playlist_details_label_categories = Kategoriler
+playlists.playlist_details_label_tags = Etiketler
+playlists.playlist_details_field_link = Bağlantı
+playlists.playlist_details_field_bbcode = BB kodu
+
+# ======================================================================================================================
+# Subscriptions
+# ======================================================================================================================
+
+subscriptions.list_action_delete = Aboneliği kaldır
+subscriptions.list_action_delete_confirm = "%1%" aboneliklerinizden iptal etmek istediğinizi onaylayın.
+subscriptions.list_action_select_all = Tümünü seç
+subscriptions.list_action_delete_selected = Seçilenleri aboneliklerden iptal et
+subscriptions.list_action_delete_selected_confirm = %1% öğe aboneliklerinizden iptal etmek istediğinizi onaylayın.
+
+# ======================================================================================================================
+# Memberzone
+# ======================================================================================================================
+
+memberzone.no_avatar = resim yok
+memberzone.search_members_title = Arkadaş bul
+memberzone.search_members_label_gender = Cinsiyet
+memberzone.search_members_label_gender_values.1 = Erkek
+memberzone.search_members_label_gender_values.2 = Bayan
+memberzone.search_members_label_country = Ülke
+memberzone.search_members_label_city = Şehir
+memberzone.search_members_age = Yaş
+memberzone.search_members_age_interval = -
+memberzone.search_members_label_only_with_avatar = Resimli
+memberzone.search_members_btn_search = Ara
+memberzone.latest_comments_title = En son eklenen yorumlar
+
+memberzone.list_title_by_sorting.added_date = Yeni kullanıcılar
+memberzone.list_title_by_sorting.display_name = Alfabe sırasına göre kullanıcılar
+memberzone.list_title_by_sorting.profile_viewed = Popüler kullanıcılar
+memberzone.list_title_by_sorting.video_viewed = Popüler içerik olan kullanıcılar
+memberzone.list_title_by_sorting.activity = En çok aktif kullanıcılar
+
+memberzone.list_sorting.added_date = Yeni
+memberzone.list_sorting.display_name = Alfabe sırasına göre
+memberzone.list_sorting.profile_viewed = Popüler
+memberzone.list_sorting.video_viewed = Popüler içerik
+memberzone.list_sorting.activity = Aktif
+
+memberzone.list_label_new_messages = yeni mesajlar
+memberzone.list_action_delete = Sil
+memberzone.list_action_delete_confirm = %1% kullanıcısını arkadaşınızdan silmek istediğinizi onaylayın.
+memberzone.list_action_select_all = Tümünü seç
+memberzone.list_action_delete_selected = Seçileni sil
+memberzone.list_action_delete_selected_confirm = %1% kullanıcılarını arkadaşınızdan silmek istediğinizi onaylayın.
+
+memberzone.member_menu_title = Kullanıcı menüsü
+memberzone.member_menu_title_own = Benim menüm
+memberzone.member_menu_profile = Profilim
+memberzone.member_menu_purchases = Alış verişler
+memberzone.member_menu_videos = Videolar
+memberzone.member_menu_albums = Albümler
+memberzone.member_menu_friends = Arkadaşlar
+memberzone.member_menu_fav_videos.0 = Favori videolar
+memberzone.member_menu_fav_videos.1 = Daha sonra izlenecek videolar
+memberzone.member_menu_fav_albums.0 = Favori albümler
+memberzone.member_menu_fav_albums.1 = Daha sonra izlenecek albümler
+memberzone.member_menu_playlists = Oynatma listeleri
+memberzone.member_menu_channels = Kanallar
+memberzone.member_menu_subscriptions = Abonelikler
+memberzone.member_menu_messages = Mesajlar
+memberzone.member_menu_many_items = 99+
+
+memberzone.profile_member_title = %1% - Profil
+memberzone.profile_member_fav_videos.0 = %1% - Favori videolar (%2%)
+memberzone.profile_member_fav_videos.1 = %1% - Daha sonra izlenecek videolar (%2%)
+memberzone.profile_member_playlist_videos = %1% - Oynatma listesi <a href="%PLAYLIST%">%3%</a> (%2%)
+memberzone.profile_member_fav_albums.0 = %1% - Favori albümler (%2%)
+memberzone.profile_member_fav_albums.1 = %1% - Daha sonra izlenecek albümler (%2%)
+memberzone.profile_member_videos = %1% - Videolar (%2%)
+memberzone.profile_member_videos_public = %1% - Ortak videolar (%2%)
+memberzone.profile_member_videos_private = %1% - Özel videolar (%2%)
+memberzone.profile_member_videos_premium = %1% - Premium videolar (%2%)
+memberzone.profile_member_albums = %1% - Albümler (%2%)
+memberzone.profile_member_albums_public = %1% - Ortak albümler (%2%)
+memberzone.profile_member_albums_private = %1% - Özel albümler (%2%)
+memberzone.profile_member_albums_premium = %1% - Premium albümler (%2%)
+memberzone.profile_member_friends = %1% - Arkadaşlar (%2%)
+memberzone.profile_member_playlists = %1% - Oynatma listeleri (%2%)
+memberzone.profile_member_channels = %1% - Kanallar (%2%)
+
+memberzone.profile_member_label_unknown = bilgi yok
+memberzone.profile_member_label_country = Ülke
+memberzone.profile_member_label_city = Şehir
+memberzone.profile_member_label_age = Yaş
+memberzone.profile_member_label_gender = Cinsiyet
+memberzone.profile_member_label_gender_values.0 = bilgi yok
+memberzone.profile_member_label_gender_values.1 = Erkek
+memberzone.profile_member_label_gender_values.2 = Bayan
+memberzone.profile_member_label_relationship_status = Medeni durum
+memberzone.profile_member_label_relationship_status_values.0 = bilgi yok
+memberzone.profile_member_label_relationship_status_values.1 = Bekar
+memberzone.profile_member_label_relationship_status_values.2 = Evli
+memberzone.profile_member_label_relationship_status_values.3 = Yeni ilişkilere açık
+memberzone.profile_member_label_relationship_status_values.4 = Boşanmış
+memberzone.profile_member_label_relationship_status_values.5 = Dul
+memberzone.profile_member_label_orientation = Cinsel eğilim
+memberzone.profile_member_label_orientation_values.0 = bilgi yok
+memberzone.profile_member_label_orientation_values.1 = Emin değilim
+memberzone.profile_member_label_orientation_values.2 = Heteroseksüel
+memberzone.profile_member_label_orientation_values.3 = Homoseksüel
+memberzone.profile_member_label_orientation_values.4 = Lesbi
+memberzone.profile_member_label_orientation_values.5 = Biseksüel
+memberzone.profile_member_label_joined = Katıldı
+memberzone.profile_member_label_content = Ekledi
+memberzone.profile_member_label_favourites = Favoriler
+memberzone.profile_member_label_n_videos = %1% video
+memberzone.profile_member_label_n_albums = %1% albüm
+memberzone.profile_member_label_n_channels = %1% kanal
+memberzone.profile_member_label_n_playlists = %1% oynatma listesi
+memberzone.profile_member_label_n_nothing = hiç bir şey
+memberzone.profile_member_label_about_me = Hakkımda
+
+memberzone.profile_member_action_subscribe = Abone ol
+memberzone.profile_member_action_unsubscribe = Aboneliği kaldır
+memberzone.profile_member_action_send_message = Mesaj gönder...
+memberzone.profile_member_action_add_to_friends = Arkadaş ol...
+memberzone.profile_member_action_edit = Değiştir...
+memberzone.profile_member_action_edit_personal = Profil
+memberzone.profile_member_action_edit_password = Şifre
+memberzone.profile_member_action_edit_email = E-posta
+memberzone.profile_member_action_delete_profile = Profili kaldır
+
+memberzone.profile_my_title = Profilim
+memberzone.profile_my_fav_videos.0 = Favori videolarım (%2%)
+memberzone.profile_my_fav_videos.1 = Daha sonra izlenecek videolarım (%2%)
+memberzone.profile_my_playlist_videos = Oynatma listem <a href="%PLAYLIST%">%3%</a> (%2%)
+memberzone.profile_my_fav_albums.0 = Favori albümlerim (%2%)
+memberzone.profile_my_fav_albums.1 = Daha sonra izlenecek albümlerim (%2%)
+memberzone.profile_my_videos = Videolarım (%2%)
+memberzone.profile_my_videos_public = Ortak videolarım (%2%)
+memberzone.profile_my_videos_private = Özel videolarım (%2%)
+memberzone.profile_my_videos_premium = Premium videolarım (%2%)
+memberzone.profile_my_albums = Albümlerim (%2%)
+memberzone.profile_my_albums_public = Ortak albümlerim (%2%)
+memberzone.profile_my_albums_private = Özel albümlerim (%2%)
+memberzone.profile_my_albums_premium = Premium albümlerim (%2%)
+memberzone.profile_my_friends = Arkadaşlarım (%2%)
+memberzone.profile_my_playlists = Oynatma listelerim (%2%)
+memberzone.profile_my_playlists_public = Ortak oynatma listelerim (%2%)
+memberzone.profile_my_playlists_private = Özel oynatma listelerim (%2%)
+memberzone.profile_my_channels = Kanallarım (%2%)
+memberzone.profile_my_channel_videos = <a href="%CHANNELS%">Kanallarım</a> / Kanal düzenleme - <a href="%CHANNEL%">%3%</a> (%2%)
+memberzone.profile_my_subscriptions = Aboneliklerim (%2%)
+memberzone.profile_my_videos_from_subscriptions = Aboneliklerimdeki video (%2%)
+memberzone.profile_my_albums_from_subscriptions = Aboneliklerimdeki albümler (%2%)
+memberzone.profile_my_purchased_videos = Aldığım videolar (%2%)
+memberzone.profile_my_purchased_albums = Aldığım albümler (%2%)
+memberzone.profile_my_messages = Mesajlarım (%2%)
+memberzone.profile_my_conversation = <a href="%PROFILE%">%3%</a> ile ilgili mesaj arşivi
+
+memberzone.access_packages.free = Teşekkürler, ücretsiz erişim imkanı istiyorum
+
+memberzone.messages_deleted = Bu mesaj silindi.
+memberzone.messages_unread = (okunmadı)
+memberzone.messages_no_data = Mesaj yok.
+memberzone.messages_system_types_received.1 = %1% kullanıcısı arkadaşınız olmak istiyor.
+memberzone.messages_system_types_received.2 = %1% kullanıcısı arkadaşlık talebinizi reddetti.
+memberzone.messages_system_types_received.3 = %1% kullanıcısı sizi arkadaş listesinden sildi.
+memberzone.messages_system_types_received.4 = %1% kullanıcısı davetinizi kabul etti ve arkadaş listenize eklendi.
+memberzone.messages_system_types_sent.1 = %2% kullanıcısını arkadaş olmaya davet ettiniz.
+memberzone.messages_system_types_sent.2 = %2% kullanıcısının davetini reddettiniz.
+memberzone.messages_system_types_sent.3 = %2% kullanıcısını arkadaş listenizden sildiniz.
+memberzone.messages_system_types_sent.4 = %2% kullanıcısının davetini kabul ettiniz ve arkadaş listesine eklendiniz.
+memberzone.messages_action_edit = Seçenekler...
+memberzone.messages_action_edit_delete = Mesaj arşivi sil
+memberzone.messages_action_edit_delete_confirm = %1% kullanıcısı ile mesaj arşivinizi silmek istediğinizi onaylayın.
+memberzone.messages_action_edit_ignore = Engelle
+memberzone.messages_action_edit_ignore_confirm = Lütfen, %1% kullanıcısını engellemek istediğinizi onaylayın. Bundan sonra bu kullanıcıdan mesaj alamazsınız.
+
+memberzone.send_message_popup_title = %1% kullanıcısına mesaj gönder
+memberzone.add_to_friends_popup_title = %1% kullanıcısını arkadaş olmaya davet et
+memberzone.field_message = Mesaj
+memberzone.field_invitation = Mesaj
+memberzone.field_invitation_hint = Davet yazısı (gerekli değil)
+memberzone.btn_send = Gönder
+memberzone.btn_invite = Gönder
+memberzone.btn_confirm = Kabul et
+memberzone.btn_reject = Reddet
+memberzone.btn_delete = Sil
+memberzone.btn_delete_confirm = %1% kullanıcısını arkadaş listenizden silmek istediğinizi onaylayın.
+
+memberzone.info_friend = %1% kullanıcısı arkadaş listenize eklendi.
+memberzone.info_friend_invitation_sent = %1% kullanıcısına arkadaşlık isteğiniz gönderildi.
+memberzone.info_friend_invitation_received = %1% kullanıcısı sizi arkadaş olmaya davet ediyor.
+
+# ======================================================================================================================
+# Forms
+# ======================================================================================================================
+
+signup.title = Üye ol
+signup.sub_title_account = Profil bilgisi
+signup.sub_title_premium = Erişim paketi seçin
+signup.sub_title_personal = Kişisel bilgi
+signup.field_username = Kullanıcı adı
+signup.field_username_hint = kullanıcı adınız, burada e-posta adresinizi kullanabilirsiniz
+signup.field_password = Şifre
+signup.field_password_hint = en az 5 karakter
+signup.field_password2 = Şifre onaylama
+signup.field_password2_hint = şifrenizi tekrar giriniz
+signup.field_email = E-posta adresiniz
+signup.field_email_hint = erişim kurtarma için kullanılacak
+signup.field_email_hint2 = kullanıcı adı olarak kullanılacak
+signup.field_access_code = Giriş kodu
+signup.field_display_name = Takma ad
+signup.field_display_name_hint = diğer kullanıcılarımız sizi böyle görecekler
+signup.field_avatar = Resim
+signup.field_avatar_hint = asgari boyut: %1%
+signup.field_country = Ülke
+signup.field_city = Şehir
+signup.field_gender = Cinsiyet
+signup.field_gender_values.1 = Erkek
+signup.field_gender_values.2 = Bayan
+signup.field_relationship_status = Medeni durum
+signup.field_relationship_status_values.1 = Bekar
+signup.field_relationship_status_values.2 = Evli
+signup.field_relationship_status_values.3 = Yeni ilişkiye açık
+signup.field_relationship_status_values.4 = Boşanmış
+signup.field_relationship_status_values.5 = Dul
+signup.field_birth_date = Doğum tarihi
+signup.btn_signup = Üye ol
+signup.success_message_active_member = Teşekkürler! Sitemize aktif kullanıcı olarak katıldınız.
+signup.success_message_premium_member = Teşekkürler! Sitemize premium kullanıcı olarak katıldınız.
+signup.success_message_not_confirmed_member = Teşekkürler! Sitemize aktif kullanıcı olarak katılmanıza bir adım kaldı. Kullanıcı aktivasyona ilişkin bir mektup e-posta adresinize gönderildi. Lütfen, bu mektuptaki talimatları yerine getirin. Gelen kutunuzda aktivasyon e-postası görünmüyorsa bize ulaşın.
+
+login.title = Giriş
+login.field_username = Kullanıcı adı
+login.field_username_hint = kullanıcı adınızı girin
+login.field_password = Şifre
+login.field_remember_me = beni hatırla
+login.btn_log_in = Giriş yap
+login.link_join_now = Profiliniz yok mu? Ücretsiz olarak üye olun!
+login.link_reset_password = Şifrenizi unuttunuz mu?
+login.link_resend_confirmation = Kullanıcı aktivasyon e-postası görünmüyor mu?
+login.error_message_only_for_members = Bunu kullanabilmeniz için sitemize üye olmanız gerekmektedir.
+
+reset_password.title = Şifreyi sıfırla
+reset_password.field_email = E-posta
+reset_password.field_email_hint = hesap oluştururken kullandığınız e-posta adresini girin
+reset_password.btn_reset_password = Sıfırla
+reset_password.success_message = Teşekkürler! Yeni şifreniz e-posta adresinize gönderilmiştir. Lütfen, mektuptaki talimatları yerine getirin. Gelen kutunuzda mektup görünmüyorsa bize ulaşın.
+
+resend_confirmation.title = E-posta adresi yoluyla kullanıcı aktivasyon
+resend_confirmation.field_email = E-posta
+resend_confirmation.field_email_hint = hesap oluştururken kullandığınız e-posta adresini girin
+resend_confirmation.btn_resend_confirmation = Talimat gönder
+resend_confirmation.success_message = Teşekkürler! Kullanıcı aktivasyona ilişkin bir mektup e-posta adresinize gönderildi. Lütfen, bu mektuptaki talimatları yerine getirin. Gelen kutunuzda aktivasyon e-postası görünmüyorsa bize ulaşın.
+
+upgrade.title = Premium erişim paketi
+upgrade.success_message_active_member = Teşekkürler! İşleminiz gerçekleştirildi.
+upgrade.success_message_premium_member = Teşekkürler! İşleminiz gerçekleştirildi. Sitemizin premium kullanıcısı oldunuz.
+upgrade.btn_purchase = Alış veriş yap
+
+feedback.title = Bize ulaşın
+feedback.field_message = Mesajınız
+feedback.field_message_hint = burada sitemiz ile ilgili fikirlerinizi paylaşıp hata bildirim yapabilirsiniz
+feedback.field_email = E-posta
+feedback.field_email_hint_optional = bizden cevap almak istiyorsanız e-posta adresinizi girin
+feedback.field_email_hint_required = e-posta adresinizi girin
+feedback.field_custom1 = İlave alan 1
+feedback.field_custom1_hint = ipucu
+feedback.field_custom2 = İlave alan 2
+feedback.field_custom2_hint = ipucu
+feedback.field_custom3 = İlave alan 3
+feedback.field_custom3_hint = ipucu
+feedback.field_custom4 = İlave alan 4
+feedback.field_custom4_hint = ipucu
+feedback.field_custom5 = İlave alan 5
+feedback.field_custom5_hint = ipucu
+feedback.btn_send = Gönder
+feedback.success_message = Teşekkürler! Fikirleriniz bizim için çok önemli. En yakın zamanda size cevap göndeririz.
+
+edit_playlist.title_create_playlist = Yeni oynatma listesi
+edit_playlist.title_edit_playlist = Oynatma listesini düzenle
+edit_playlist.field_title = İsim
+edit_playlist.field_description = Tarif
+edit_playlist.field_category = Kategori
+edit_playlist.field_categories = Kategoriler
+edit_playlist.field_categories_hint = en çok %1% kategori seçebilirsiniz
+edit_playlist.field_tags = Etiketler
+edit_playlist.field_tags_hint = etiketler arasında virgül olmalı
+edit_playlist.field_is_private = Gizlilik ayarları
+edit_playlist.field_is_private_values.0 = Ortak, herkes görebilir
+edit_playlist.field_is_private_values.1 = Özel, siz görebilirsiniz
+edit_playlist.btn_create_playlist = Oluştur
+edit_playlist.btn_edit_playlist = Kayıt et
+edit_playlist.success_message = "%1%" oynatma listesinin özellikleri değiştirildi.
+edit_playlist.success_message_create = "%1%" oynatma listesi oluşturuldu.
+
+select_playlist.title = Oynatma listesi seçimi
+select_playlist.label_new_playlist = Yeni oynatma listesi...
+select_playlist.label_private = Özel
+select_playlist.label_public = Ortak
+select_playlist.label_videos = %1% video
+select_playlist.btn_select = Seç
+
+edit_channel.title_create_channel = Yeni kanal
+edit_channel.title_edit_channel = Kanalı düzenle
+edit_channel.field_title = İsim
+edit_channel.field_description = Tarif
+edit_channel.field_cover1_front = Ekran görüntüsü 1
+edit_channel.field_cover1_front_hint = liste için, en az %1%
+edit_channel.field_cover2_front = Ekran görüntüsü 2
+edit_channel.field_cover2_front_hint = sayfa görüntüleme için, en az %1%
+edit_channel.field_category = Kategori
+edit_channel.field_categories = Kategoriler
+edit_channel.field_categories_hint = en çok %1% kategori seçebilirsiniz
+edit_channel.field_tags = Etiketler
+edit_channel.field_tags_hint = etiketler arasında virgül olmalı
+edit_channel.field_website = Kanalın sitesi
+edit_channel.field_website_hint = bağlantı
+edit_channel.field_is_video_upload_allowed = Bu kanala kim video ekleyebilir
+edit_channel.field_is_video_upload_allowed_values.0 = Herkes
+edit_channel.field_is_video_upload_allowed_values.1 = Sadece arkadaşlarınız
+edit_channel.field_is_video_upload_allowed_values.2 = Sadece siz
+edit_channel.btn_create_channel = Oluştur
+edit_channel.btn_edit_channel = Kayıt et
+edit_channel.success_message = "%1%" kanalın özellikleri değiştirildi.
+edit_channel.success_message_create = "%1%" kanalı oluşturuldu.
+
+edit_profile.title_edit_profile = Profili düzenle
+edit_profile.title_edit_password = Şifreyi değiştir
+edit_profile.title_edit_email = E-postayı değiştir
+edit_profile.sub_title_display = Profil görüntüleme
+edit_profile.sub_title_more = Hakkınızda daha fazla bilgi
+edit_profile.field_old_password = Şimdiki şifre
+edit_profile.field_old_email = Şimdiki e-posta
+edit_profile.field_email = Yeni e-posta
+edit_profile.field_password = Yeni şifre
+edit_profile.field_password_hint = en az 5 karakter
+edit_profile.field_password2 = Yeni şifreyi onayla
+edit_profile.field_password2_hint = şifreyi tekrar yazınız
+edit_profile.field_display_name = Takma ad
+edit_profile.field_display_name_hint = diğer kullanıcılarımız sizi böyle görecekler
+edit_profile.field_avatar = Resim
+edit_profile.field_avatar_hint = asgari boyut: %1%
+edit_profile.field_country = Ülke
+edit_profile.field_city = Şehir
+edit_profile.field_gender = Cinsiyet
+edit_profile.field_gender_values.1 = Erkek
+edit_profile.field_gender_values.2 = Bayan
+edit_profile.field_relationship_status = Medeni durum
+edit_profile.field_relationship_status_values.1 = Bekar
+edit_profile.field_relationship_status_values.2 = Evli
+edit_profile.field_relationship_status_values.3 = Yeni ilişkiye açık
+edit_profile.field_relationship_status_values.4 = Boşanmış
+edit_profile.field_relationship_status_values.5 = Dul
+edit_profile.field_orientation = Cinsel eğilim
+edit_profile.field_orientation_values.1 = Emin değilim
+edit_profile.field_orientation_values.2 = Heteroseksüel
+edit_profile.field_orientation_values.3 = Homoseksüel
+edit_profile.field_orientation_values.4 = Lesbi
+edit_profile.field_orientation_values.5 = Biseksüel
+edit_profile.field_birth_date = Doğum tarihiniz
+edit_profile.field_about_me = Hakkınızda bir şey yazın
+edit_profile.btn_change = Değiştir
+edit_profile.success_message_changed_profile = Profilinizin özellikleri değiştirildi.
+edit_profile.success_message_changed_password = Şifreniz değiştirildi.
+edit_profile.success_message_changed_email = E-postanız değiştirildi
+edit_profile.success_message_changed_email_confirm = E-posta değiştirme aktivasyon işlemine ilişkin bir mektup e-posta adresinize gönderildi. Lütfen, bu mektuptaki talimatları yerine getirin. Gelen kutunuzda aktivasyon e-postası görünmüyorsa bize ulaşın.
+
+delete_profile.title = Profili sil
+delete_profile.field_reason = Sebep
+delete_profile.field_reason_hint = lütfen, profilinizi neden silmek istediğinizi açıklayın
+delete_profile.btn_request = Talep gönder
+delete_profile.success_message_submitted_request = Profil silme talebiniz gönderildi. İşlem bizzat site yönetimi tarafından yapılmaktadır.
+
+email_links.title_confirm_signup = Profil oluşturma aktivasyonu
+email_links.title_confirm_reset_password = Şifreyi değiştir
+email_links.title_confirm_unblock = Profil engeli kaldır
+email_links.title_confirm_change_email = E-posta değiştir
+email_links.message_confirm_signup_successful = Teşekkürler! Profiliniz aktif hale getirildi. Sitemize aktif kullanıcı olarak katıldınız.
+email_links.message_confirm_reset_password_successful = Teşekkürler! Şifreniz değiştirildi. Şimdi yeni şifrenizi kullanabilirsiniz.
+email_links.message_confirm_unblock_successful = Teşekkürler! Profilinizin engeli kaldırıldı.
+email_links.message_confirm_email_change_successful = Teşekkürler! E-postanız değiştirildi.
+email_links.message_confirm_error = Kullandığınız doğrulama bağlantısı yanlıştır. Bu bağlantıyı tekrar mı kullanmaktasınız? Lütfen, bize ulaşın.
+
+billing_links.title_payment_successful = Ödeme işleminiz gerçekleştirildi
+billing_links.title_payment_failed = Ödeme işleminiz gerçekleştirilemiyor
+billing_links.message_payment_successful = Teşekkürler! Ödeme işleminiz gerçekleştirildi.
+billing_links.message_payment_failed = Maalesef ödeme işleminizi gerçekleştiremedik. Lütfen, bize ulaşın.
+
+edit_video.title_upload_step1 = <a href="%VIDEOS%">Benim videolarım</a> / Video yükleme
+edit_video.title_upload_channel_step1 = <a href="%CHANNEL%">%1%</a> / Video yükleme
+edit_video.title_edit = <a href="%VIDEOS%">Benim videolarım</a> / Video düzenleme - <a href="%VIDEO%">%1%</a>
+edit_video.sub_title_upload = Video yükleme
+edit_video.sub_title_info = Video bilgisi
+edit_video.sub_title_screenshots = Video ekran görüntüleri
+edit_video.sub_title_preview = Video seç
+edit_video.sub_title_rules = Yükleme kuralları
+edit_video.field_upload_option_file = Bilgisayardan video yükle
+edit_video.field_upload_option_file_hint = dosyayı seçin ya da sürükleyin
+edit_video.field_upload_option_url = İnternet'ten video yükle
+edit_video.field_upload_option_url_hint = videonun adresini yazın
+edit_video.field_upload_option_embed = Diğer siteden video kodu ekle
+edit_video.field_embed_code = Embed kodu
+edit_video.field_embed_code_hint = iframe video kodu yazın
+edit_video.field_embed_duration = Süre
+edit_video.field_embed_duration_hint = süreyi saniye formatında ya da DK:SN veya SS:DK:SN formatında belirleyin
+edit_video.field_embed_screenshot = Ekran görüntüsü
+edit_video.field_embed_screenshot_hint = JPG, asgari boyut: %1%
+edit_video.field_file_info = %1%, %2%, %3%
+edit_video.field_title = İsim
+edit_video.field_description = Tarif
+edit_video.field_category = Kategori
+edit_video.field_categories = Kategoriler
+edit_video.field_categories_hint = en fazla %1% kategori seçebilirsiniz
+edit_video.field_tags = Etiketler
+edit_video.field_tags_hint = etiketler arasında virgül olmalı
+edit_video.field_models = Modeller
+edit_video.field_models_hint = bu videodan oyuncu seçin
+edit_video.field_sponsor = Video sponsoru
+edit_video.field_channel = Kanal
+edit_video.field_screenshot = Baş ekran görüntüsü değiştir
+edit_video.field_screenshot_hint = JPG, asgari boyut: %1%
+edit_video.field_is_private = Gizlilik ayarları
+edit_video.field_is_private_values.0 = Ortak, herkes görebilir
+edit_video.field_is_private_values.1 = Özel, sadece site üyeleri görebilir
+edit_video.field.upload_rules.1 = Kendi yaptığınız ya da kullanma hakkı olduğunuz videoları yükleyebilirsiniz.
+edit_video.field.upload_rules.2 = Site yönetimi herhangi bir videoyu haber vermeden kaldırabilir.
+edit_video.label_disabled = Yayınlanmamış
+edit_video.label_main = Baş
+edit_video.btn_continue = Devam et  >>
+edit_video.btn_upload = Yükle
+edit_video.btn_edit = Kayıt et
+edit_video.success_message_upload = Teşekkürler! Videonuz yüklendi. Video işlenmesi biraz zaman alabilir.
+edit_video.success_message_edit = Video özellikleri değiştirildi.
+
+edit_album.title_upload_step1 = <a href="%ALBUMS%">Benim albümlerim</a> / Resim yükleme
+edit_album.title_edit = <a href="%ALBUMS%">Benim albümlerim</a> / Albüm düzenleme - <a href="%ALBUM%">%1%</a>
+edit_album.sub_title_upload = Dosya yükle
+edit_album.sub_title_info = Albüm bilgisi
+edit_album.sub_title_images = Albümdeki resimler
+edit_album.sub_title_preview = Albüm seç
+edit_album.sub_title_rules = Yükleme kuralları
+edit_album.field_file_info = %1% dosya, %2%, %3% dosya yüklenmedi
+edit_album.field_file_info2 = %1% dosya, %2%
+edit_album.field_upload_files = Bilgisayardan dosya indir
+edit_album.field_upload_files_hint = dosyayı seçin ya da sürükleyin, asgari boyut: %1%
+edit_album.field_title = İsim
+edit_album.field_description = Tarif
+edit_album.field_category = Kategori
+edit_album.field_categories = Kategoriler
+edit_album.field_categories_hint = en fazla %1% kategori seçebilirsiniz
+edit_album.field_tags = Etiketler
+edit_album.field_tags_hint = etiketler arasında virgül olmalı
+edit_album.field_models = Modeller
+edit_album.field_models_hint = bu albümden oyuncu seçin
+edit_album.field_sponsor = Albümün sponsoru
+edit_album.field_is_private = Gizlilik ayarları
+edit_album.field_is_private_values.0 = Ortak, herkes görebilir
+edit_album.field_is_private_values.1 = Özel, sadece site üyeleri görebilir
+edit_album.field.upload_rules.1 = Kendi çektiğiniz ya da kullanma hakkı olduğunuz resimleri yükleyebilirsiniz.
+edit_album.field.upload_rules.2 = Site yönetimi herhangi bir resmi haber vermeden kaldırabilir.
+edit_album.label_disabled = Yayınlanmamış
+edit_album.label_delete = Sil
+edit_album.label_main = Baş
+edit_album.label_no_image = Yükleniyor...
+edit_album.btn_continue = Devam et  >>
+edit_album.btn_upload = Yükle
+edit_album.btn_edit = Kayıt et
+edit_album.success_message_upload = Teşekkürler! Albümünüz yüklendi. Albüm işlenmesi biraz zaman alabilir.
+edit_album.success_message_edit = Albümün özellikleri değiştirildi. Fotoğraflardaki herhangi bir değişim ancak işlenme sürecinden sonra görülebilir.
+edit_album.success_message_processing_new_photos = Şu anda %1% resim işlenmekte.
+
+# ======================================================================================================================
+# Error messages
+# ======================================================================================================================
+
+validation.common.not_logged_in = Bu tür olanaklar sadece üye olan site kullanıcılarımız için mevcuttur.
+validation.common.invalid_params = Beklenmeyen bir hata oluştu. Lütfen bize ulaşın.
+validation.common.unknown_error = Beklenmeyen bir hata oluştu (%1%). Lütfen bize ulaşın.
+validation.common.required = Bu formu doldurmanız şart
+validation.common.email_invalid = Yazdığınız e-posta adresi doğru değildir
+validation.common.code_invalid = Güvenlik kodunu yanlış girdiniz. Tekrar deneyiniz
+validation.common.access_code_invalid = Girilen erişim kodu geçerli değil
+validation.common.comment_minimum = Yorum içinde en az %1% karakter olmalı
+validation.common.playlist_locked = Bu oynatma listesinin değiştirilmesi site yönetimi tarafından engellenmiştir.
+validation.common.video_locked = Bu videonun değiştirilmesi site yönetimi tarafından engellenmiştir.
+validation.common.video_screenshots_locked = Bu videodaki ekran görüntüsünün değiştirilmesi site yönetimi tarafından engellenmiştir.
+validation.common.album_locked = Bu albümün değiştirilmesi site yönetimi tarafından engellenmiştir.
+validation.common.album_images_locked = Bu albümdeki resimlerin değiştirilmesi site yönetimi tarafından engellenmiştir.
+validation.common.dvd_locked = Bu kanalın değiştirilmesi site yönetimi tarafından engellenmiştir.
+validation.common.title_minimum = İsim içinde en az %1% karakter olmalı
+validation.common.category_ids_maximum = En çok %1% kategori seçebilirsiniz
+validation.common.tokens_required_integer = Lütfen bir tamsayı girin
+validation.common.flagging_not_enough_tokens = Bu olanağı kullanmanız için yeterli tokeniniz yok.
+validation.common.message_not_enough_tokens = Diğer kullanıcılara mesaj göndermeniz için yeterli tokeniniz yok.
+
+validation.signup.username_minimum = Kullanıcı adı içinde en az %1% karakter olmalı
+validation.signup.username_characters = Sadece Latin karakterleri kullanabilirsiniz: 0-9, A-Z, a-z, '_', '-', '@' ve '.'
+validation.signup.username_exists = İstediğiniz kullanıcı adı uygun değil
+validation.signup.pass_minimum = Şifre içinde en az %1% karakter olmalı
+validation.signup.pass2_invalid = Yazdığınız şifre uygun değil
+validation.signup.email_exists = Yazdığınız e-posta adresi uygun değil
+validation.signup.email_blocked = Yazdığınız e-posta adresi engellenmişti
+validation.signup.email_doesnt_exist = Yazdığınız e-posta adresi için profil yok. Doğru yazdığınızı kontrol ediniz.
+validation.signup.email_already_confirmed = Bu profil artık aktif
+validation.signup.display_name_minimum = Takma ad içinde en az %1% karakter olmalı
+validation.signup.display_name_exists = İstediğiniz takma ad uygun değil
+validation.signup.birth_date_invalid = Bütün formları doldurmanız şart
+validation.signup.birth_date_min_age = You must be at least %1% years old
+validation.signup.avatar_invalid_format = Buraya sadece resim yükleyebilirsiniz
+validation.signup.avatar_invalid_size = Resmin boyutu %1% ölçüsünden daha çok olmalı
+validation.signup.cover_invalid_format = Buraya sadece resim yükleyebilirsiniz
+validation.signup.cover_invalid_size = Resmin boyutu %1% ölçüsünden daha çok olmalı
+validation.signup.payment_option_required = Erişim formatı seçiniz
+validation.signup.ip_blocked = İP adresiniz engellenmişti
+
+validation.logon.please_wait = Güvenlik uyarı. Tekrar denemek için bir kaç dakika bekleyiniz.
+validation.logon.not_confirmed = Profiliniz aktif değildir. Aktivasyon işlemine ilişkin bir mektup e-posta adresinize gönderildi. Mektuptaki talimatları yerine getirin. Gelen kutunuzda mektup görünmüyorsa bize ulaşın.
+validation.logon.invalid_login = Kullanıcı adı ya da şifre uygun değildir. Yazdığınız harfleri (büyük/küçük) kontrol ediniz.
+validation.logon.disabled_login = Profiliniz site yönetimi tarafından engellenmiştir. Engeli kaldırmak için bize ulaşın.
+validation.logon.tempbanned_login = Profilinizi başka kişiler kullanıyor olabilir diye engel koyduk. Engel kaldırma ile ilgili talimatlar e-posta adresinize gönderildi. Mektuptaki talimatları yerine getirin. Gelen kutunuzda mektup görünmüyorsa bize ulaşın.
+validation.logon.banned_login = Profilinizi başka kişiler kullanıyor olabilir diye engel koyduk. Engeli kaldırmak için bize ulaşın.
+
+validation.video_view.ip_already_voted = Bu video için oyunuzu kullanmıştınız.
+validation.video_view.not_enough_tokens = Bu videoya erişebilmek için yeterli tokeniniz yok.
+validation.album_view.ip_already_voted = Bu albüm için oyunuzu kullanmıştınız.
+validation.album_view.not_enough_tokens = Bu albüme erişebilmek için yeterli tokeniniz yok.
+
+validation.member_profile_edit.old_pass_invalid = Yanlış şifre
+validation.member_profile_edit.pass_minimum = Şifre içinde en az %1% karakter olmalı
+validation.member_profile_edit.pass_blocked = Bu şifre engellenmiştir. Başka şifreyi kullanın
+validation.member_profile_edit.pass2_invalid = Şifreler uygun değil
+validation.member_profile_edit.email_exists = Yazdığınız e-posta kullanılmaktadır
+validation.member_profile_edit.email_not_changed = E-posta adresini ayınısına değiştiremezsiniz
+validation.member_profile_edit.display_name_minimum = Takma ad içinde en az %1% karakter olmalı
+validation.member_profile_edit.display_name_exists = Bu takma ad kullanılmaktadır
+validation.member_profile_edit.birth_date_invalid = Bütün formları doldurmanız şart
+validation.member_profile_edit.birth_date_min_age = You must be at least %1% years old
+validation.member_profile_edit.avatar_invalid_format = Buraya sadece resim yükleyebilirsiniz
+validation.member_profile_edit.avatar_invalid_size = Resmin boyutu %1% ölçüsünden daha çok olmalı
+validation.member_profile_edit.cover_invalid_format = Buraya sadece resim yükleyebilirsiniz
+validation.member_profile_edit.cover_invalid_size = Resmin boyutu %1% ölçüsünden daha çok olmalı
+
+validation.playlist_edit.title_exists = Adı aynı olan oynatma listeniz var
+
+validation.dvd_edit.title_exists = Adı aynı olan kanal mevcuttur
+validation.dvd_edit.cover1_front_invalid_format = Buraya sadece resim yükleyebilirsiniz
+validation.dvd_edit.cover1_front_invalid_size = Resmin boyutu %1% ölçüsünden daha çok olmalı
+validation.dvd_edit.cover2_front_invalid_format = Buraya sadece resim yükleyebilirsiniz
+validation.dvd_edit.cover2_front_invalid_size = Resmin boyutu %1% ölçüsünden daha çok olmalı
+
+validation.video_edit.upload_forbidden = Video yüklenmesi İP adresiniz için engellenmiştir.
+validation.video_edit.invalid_file_key = Yüklediğiniz video mevcut değil. Tekrar yükleyin.
+validation.video_edit.content_filesize_limit = Video boyutu fazla olduğu için yüklenemez
+validation.video_edit.content_invalid_format = Yüklediğiniz videonun formatı uygun değil. Uygun formatlar: %1%
+validation.video_edit.content_duration_minimum = Videonun süresi %1% saniyeden daha çok olmalı
+validation.video_edit.content_duration_maximum = Videonun süresi %1% saniyeden daha az olmalı
+validation.video_edit.content_duplicate = Bu video sitemizde mevcuttur
+validation.video_edit.url_filesize_limit = Video boyutu fazla olduğu için yüklenemez
+validation.video_edit.url_invalid = Bağlantı çalışmıyor ya da video yüklenemiyor
+validation.video_edit.url_invalid_format = Yüklediğiniz dosyanın formatı uygun değil. Uygun formatlar: %1%
+validation.video_edit.url_duration_minimum = Videonun süresi %1% saniyeden daha çok olmalı
+validation.video_edit.url_duration_maximum = Videonun süresi %1% saniyeden daha az olmalı
+validation.video_edit.url_duplicate = Bu video sitemizde mevcuttur
+validation.video_edit.embed_invalid = Yazdığınız embed kodu doğru değildir
+validation.video_edit.embed_domain_forbidden = %1% sitesinden alınmış embed kodları kullanılmaz
+validation.video_edit.embed_duplicate = Bu video sitemizde mevcuttur.
+validation.video_edit.duration_invalid = Belirlediğiniz süre formatı doğru değildir
+validation.video_edit.dvd_id_forbidden = Bu kanala video yükleyemezsiniz.
+validation.video_edit.screenshot_invalid_format = Resimler için sadece JPG formatı uygundur
+validation.video_edit.screenshot_invalid_size = Ekran görüntüsünün boyutu %1% ölçüsünden daha çok olmalı
+
+validation.album_edit.upload_forbidden = Albüm yüklenmesi İP adresiniz ya da profiliniz için engellenmiştir.
+validation.album_edit.invalid_files_key = Yüklediğiniz resimler mevcut değil. Tekrar yükleyin.
+validation.album_edit.content_filesize_limit = Resimlerin boyutu fazla olduğu için yüklenemez
+validation.album_edit.content_images_empty = Yüklediğiniz resimler JPG formatında değil ya da boyutları %1% ölçüsünden daha az
+validation.album_edit.content_images_minimum = Albüm oluşturmak için en az %1% resim yüklemeniz lazım
+
+validation.list_videos.delete_forbidden = Videolarınızı kaldırmak için bize ulaşın.
+validation.list_albums.delete_forbidden = Albümlerinizi kaldırmak için bize ulaşın.
+validation.list_dvds.delete_forbidden = Kanallarınızı kaldırmak için bize ulaşın.
+
+# ======================================================================================================================
+# Custom texts added by user
+# ======================================================================================================================

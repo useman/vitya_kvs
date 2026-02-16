@@ -1,0 +1,1837 @@
+# syntax rules:
+# #comment
+# key = value
+# key = array(value1, value2, ..., valueN)
+
+# ======================================================================================================================
+# common & global
+# ======================================================================================================================
+
+php.default_lang = ja_JP.UTF8
+header.default_lang = ja
+
+header.greeting_member = こんにちは　%1%
+
+header.action_signup = 新規登録
+header.action_login = ログイン
+header.action_logout = ログアウト
+header.action_profile = プロフィール
+header.action_playlists = プレイリスト (%1%)
+header.action_fav_videos = 件のお気に入りビデオ (%1%)
+header.action_fav_albums = 件のお気に入りアルバム (%1%)
+header.action_subscriptions = 件の登録チャンネル (%1%)
+header.action_messages = メッセージ (%1%)
+
+header.primary_menu_home = ホームページ
+header.primary_menu_albums = アルバム
+header.primary_menu_channels = チャネル
+header.primary_menu_playlists = プレイリスト
+header.primary_menu_community = コミュニティ
+header.secondary_menu_tokens = %1%トーケン・コイン
+
+
+footer.primary_menu_home = ホーム
+footer.primary_menu_profile = プロフィール
+footer.primary_menu_fav_videos = 件のお気に入りビデオ (%1%)
+footer.primary_menu_fav_albums = 件のお気に入りアルバム (%1%)
+footer.primary_menu_signup = 新規登録
+footer.primary_menu_login = ログイン
+
+footer.copyright_year = 2005
+footer.copyright_text = 不許複製。
+footer.site_text = Copyright ©
+
+common_list.link_more_items = もっと見る (%1%)
+common_list.no_data = このリスト内のデータがありません。
+common_list.paginated_postfix = 、ページ%1%
+common_list.load_more = もっと読み込む...
+
+common_forms.file_upload_btn_browse = 選択...
+common_forms.file_upload_btn_change = 変更...
+common_forms.field_select_day = 日付...
+common_forms.field_select_month = 月...
+common_forms.field_select_month_values.1 = 1月
+common_forms.field_select_month_values.2 = 2月
+common_forms.field_select_month_values.3 = 行進
+common_forms.field_select_month_values.4 = 4月
+common_forms.field_select_month_values.5 = 5月
+common_forms.field_select_month_values.6 = 六月
+common_forms.field_select_month_values.7 = 7月
+common_forms.field_select_month_values.8 = 8月
+common_forms.field_select_month_values.9 = 9月
+common_forms.field_select_month_values.10 = 10月
+common_forms.field_select_month_values.11 = 11月
+common_forms.field_select_month_values.12 = 12月
+common_forms.field_select_year = 年...
+common_forms.field_select_default = 選択...
+common_forms.field_captcha = ロック・コード
+common_forms.field_captcha_image = キャプチャ画像
+common_forms.field_captcha_hint = あなたが人間であることを確認する必要があります。
+common_forms.field_filter_hint = リストを減らすために入力を開始してください
+
+date_format.right_now = 今のところ
+date_format.unknown = 不明
+
+date_format.long.seconds = %1%秒前
+date_format.long.minutes = %1%分前
+date_format.long.hours = %1%時間前
+date_format.long.days = %1%日前
+date_format.long.weeks = %1%週間前
+date_format.long.months = %1%ヶ月前
+date_format.long.years = %1%年前
+
+date_format.short.seconds = %1%秒
+date_format.short.minutes = %1%分
+date_format.short.hours = %1%時間
+date_format.short.days = %1%日
+date_format.short.weeks = %1%週間
+date_format.short.months = %1%ヶ月
+date_format.short.years = %1%年
+
+search_filtering.title = 検索の設定
+search_filtering.search_options_text = 検索条件
+
+search_suggestions.similar_videos = ビデオ
+search_suggestions.similar_albums = アルバム
+
+error_404.title = 404 / 未検出
+
+# ======================================================================================================================
+# HTML page titles, descs and keywords, SE optimization
+# ======================================================================================================================
+
+html.default_title = 既定のサイト名
+html.default_description = 既定のサイト説明。
+html.default_keywords = 既定のサイトのキーワード
+
+# %1% - original page title, %2% - page number
+html.default_paginated_title = %1% #%2%
+html.default_paginated_description = %1%ページ%2%.
+
+html.index_title = 無料ポルノ映画 - WOW.XXX
+html.index_description =
+html.index_keywords =
+html.index_seo_text = Sample SEO text for showing on index page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.error_404_title = 申し訳ありませんがページが見つかりません - WOW.XXX
+html.error_404_description =
+html.error_404_keywords =
+html.error_404_seo_text =
+
+html.email_links_title = メールの確認
+html.email_links_description =
+html.email_links_keywords =
+
+html.payment_links_title = 支払い処理
+html.payment_links_description =
+html.payment_links_keywords =
+
+html.advanced_search_title = 高度な検索
+html.advanced_search_description =
+html.advanced_search_keywords =
+
+# %search_keyword%
+html.search_title = %1% - 無料ポルノ映画 全長! - WOW.XXX
+html.search_description =
+html.search_keywords =
+html.search_seo_text = Sample SEO text for showing on %search_keyword% search page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.latest_videos_title = 新しいビデオ - 無料ポルノ映画 - WOW.XXX
+html.latest_videos_description =
+html.latest_videos_keywords =
+html.latest_videos_seo_text =
+
+html.top_rated_videos_keywords =
+html.top_rated_videos_seo_text =
+
+html.most_popular_videos_keywords =
+html.most_popular_videos_seo_text =
+
+html.private_videos_title = 非公開のビデオ
+html.private_videos_description =
+html.private_videos_keywords =
+html.private_videos_seo_text =
+
+html.premium_videos_title = プレミアムビデオ
+html.premium_videos_description =
+html.premium_videos_keywords =
+html.premium_videos_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.videos_by_tag_title = %tag%　のタグ付けビデオ
+html.videos_by_tag_description =
+html.videos_by_tag_keywords = %synonyms%
+html.videos_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_category_keywords = %synonyms%
+html.videos_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_model_keywords = %alias%, %categories_as_string%
+html.videos_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %group_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_sponsor_keywords = %categories_as_string%
+html.videos_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %today_videos%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_channel_title = %title%　のチャネルビデオ
+html.videos_by_channel_description = %description%
+html.videos_by_channel_keywords = %categories_as_string%
+html.videos_by_channel_seo_text = Sample SEO text for showing on %title% channel page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %duration%, %rating%, %rating_amount%, %video_viewed%, %post_date%, %username%, %release_year%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%, %dvd_as_string%
+html.video_details_title = [%1%] - %2%. 無料ポルノ映画 - WOW.XXX
+html.video_details_description = フルポルノ映画、主演: %1%。解像度: 4K HD。リリース日: %m% %d%, %y%。
+html.video_details_keywords = %categories_as_string%, %models_as_string%
+
+html.albums_title = アルバム
+html.albums_description =
+html.albums_keywords =
+html.albums_seo_text =
+
+html.top_rated_albums_title = トップアルバム
+html.top_rated_albums_description =
+html.top_rated_albums_keywords =
+html.top_rated_albums_seo_text =
+
+html.most_popular_albums_title = 人気のアルバム
+html.most_popular_albums_description =
+html.most_popular_albums_keywords =
+html.most_popular_albums_seo_text =
+
+html.private_albums_title = 非公開のアルバム
+html.private_albums_description =
+html.private_albums_keywords =
+html.private_albums_seo_text =
+
+html.premium_albums_title = プレミアムアルバム
+html.premium_albums_description =
+html.premium_albums_keywords =
+html.premium_albums_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.albums_by_tag_title = %tag%　のタグ付けアルバム
+html.albums_by_tag_description =
+html.albums_by_tag_keywords = %synonyms%
+html.albums_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_category_title = %title%　のジャンル付けアルバム
+html.albums_by_category_description = %description%
+html.albums_by_category_keywords = %synonyms%
+html.albums_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_model_title = %title%　のモデル付けアルバム
+html.albums_by_model_description = %description%
+html.albums_by_model_keywords = %alias%, %categories_as_string%
+html.albums_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_sponsor_title = %title%　制作されたアルバム
+html.albums_by_sponsor_description = %description%
+html.albums_by_sponsor_keywords = %categories_as_string%
+html.albums_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %photos_amount%, %rating%, %rating_amount%, %album_viewed%, %post_date%, %username%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%
+html.album_details_title = %title%
+html.album_details_description = %description%
+html.album_details_keywords = %categories_as_string%, %models_as_string%
+
+html.categories_videos_title = ポルノカテゴリー  - 無料ポルノ映画 - WOW.XXX
+html.categories_videos_description =
+html.categories_videos_keywords =
+html.categories_videos_seo_text =
+
+html.categories_albums_title = アルバムジャンル
+html.categories_albums_description =
+html.categories_albums_keywords =
+html.categories_albums_seo_text =
+
+html.sponsors_videos_keywords =
+html.sponsors_videos_seo_text =
+
+html.sponsors_albums_title = アルバムサイト
+html.sponsors_albums_description =
+html.sponsors_albums_keywords =
+html.sponsors_albums_seo_text =
+
+html.models_videos_keywords =
+html.models_videos_seo_text =
+
+html.models_albums_title = アルバムのモデル
+html.models_albums_description =
+html.models_albums_keywords =
+html.models_albums_seo_text =
+
+html.tags_videos_title = ビデオのタグ
+html.tags_videos_description =
+html.tags_videos_keywords =
+html.tags_videos_seo_text =
+
+html.tags_albums_title = アルバムのタグ
+html.tags_albums_description =
+html.tags_albums_keywords =
+html.tags_albums_seo_text =
+
+html.channels_title = ビデオのチャネル
+html.channels_description =
+html.channels_keywords =
+html.channels_seo_text =
+
+html.playlists_title = プレイリスト
+html.playlists_description =
+html.playlists_keywords =
+html.playlists_seo_text =
+
+# %title%, %description%, %total_videos%, %rating%, %rating_amount%, %playlist_viewed%, %added_date%, %username%
+# %tags_as_string%, %categories_as_string%
+html.playlist_details_title = %title%
+html.playlist_details_description = %description%
+html.playlist_details_keywords = %categories_as_string%
+
+html.community_title = コミュニティ
+html.community_description =
+html.community_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_profile_title = %display_name%　のプロフィール
+html.memberzone_member_profile_description =
+html.memberzone_member_profile_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_videos_title = %display_name%　のビデオ
+html.memberzone_member_videos_description =
+html.memberzone_member_videos_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_albums_title = %display_name%　のアルバム
+html.memberzone_member_albums_description =
+html.memberzone_member_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_friends_title = %display_name%　の友達
+html.memberzone_member_friends_description =
+html.memberzone_member_friends_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_videos_title = %display_name%　のお気に入りビデオ
+html.memberzone_member_fav_videos_description =
+html.memberzone_member_fav_videos_keywords =
+
+# %username%, %display_name%, %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_member_fav_videos_playlist_title = %display_name%　のプレイリスト　%title%
+html.memberzone_member_fav_videos_playlist_description =
+html.memberzone_member_fav_videos_playlist_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_albums_title = %display_name%　のお気に入りアルバム
+html.memberzone_member_fav_albums_description =
+html.memberzone_member_fav_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_playlists_title = %display_name%　のプレイリスト
+html.memberzone_member_playlists_description =
+html.memberzone_member_playlists_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_channels_title = %display_name%　のチャネル
+html.memberzone_member_channels_description =
+html.memberzone_member_channels_keywords =
+
+html.memberzone_my_profile_title = 私のプロフィール
+html.memberzone_my_profile_description =
+html.memberzone_my_profile_keywords =
+
+html.memberzone_my_videos_title = 私のビデオ
+html.memberzone_my_videos_description =
+html.memberzone_my_videos_keywords =
+
+html.memberzone_my_albums_title = 私のアルバム
+html.memberzone_my_albums_description =
+html.memberzone_my_albums_keywords =
+
+html.memberzone_my_friends_title = 私の友達
+html.memberzone_my_friends_description =
+html.memberzone_my_friends_keywords =
+
+html.memberzone_my_fav_videos_title = 私のお気に入りビデオ
+html.memberzone_my_fav_videos_description =
+html.memberzone_my_fav_videos_keywords =
+
+# %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_my_fav_videos_playlist_title = 私のプレイリスト　%title%
+html.memberzone_my_fav_videos_playlist_description =
+html.memberzone_my_fav_videos_playlist_keywords =
+
+html.memberzone_my_fav_albums_title = 私のお気に入りアルバム
+html.memberzone_my_fav_albums_description =
+html.memberzone_my_fav_albums_keywords =
+
+html.memberzone_my_playlists_title = 私のプレイリスト
+html.memberzone_my_playlists_description =
+html.memberzone_my_playlists_keywords =
+
+html.memberzone_my_channels_title = 私のチャネル
+html.memberzone_my_channels_description =
+html.memberzone_my_channels_keywords =
+
+html.memberzone_my_channel_title = チャネル管理
+html.memberzone_my_channel_description =
+html.memberzone_my_channel_keywords =
+
+html.memberzone_my_subscriptions_title = 私の登録チャンネル
+html.memberzone_my_subscriptions_description =
+html.memberzone_my_subscriptions_keywords =
+
+html.memberzone_my_purchases_title = 私の購買
+html.memberzone_my_purchases_description =
+html.memberzone_my_purchases_keywords =
+
+html.memberzone_my_video_upload_title = ビデオをアップロードする - WOW.XXX
+html.memberzone_my_video_upload_description =
+html.memberzone_my_video_upload_keywords =
+
+html.memberzone_my_album_upload_title = 写真管理
+html.memberzone_my_album_upload_description =
+html.memberzone_my_album_upload_keywords =
+
+html.memberzone_my_messages_title = 私のメッセージ
+html.memberzone_my_messages_description =
+html.memberzone_my_messages_keywords =
+
+# %display_name%
+html.memberzone_my_conversation_title = %display_name%　とチャット
+html.memberzone_my_conversation_description =
+html.memberzone_my_conversation_keywords =
+
+html.static_html_title.terms = サイト利用規約 - WOW.XXX
+html.static_html_description.terms =
+html.static_html_keywords.terms =
+
+html.static_html_title.dmca = DMCA。無料のポルノ - WOW.XXX
+html.static_html_description.dmca =
+html.static_html_keywords.dmca =
+
+html.static_html_title.2257 = 宣言 18 USC 2257. 無料のポルノビデオ - WOW.XXX
+html.static_html_description.2257 =
+html.static_html_keywords.2257 =
+
+# ======================================================================================================================
+# Pagination
+# ======================================================================================================================
+
+pagination.prev_page = 前へ
+pagination.next_page = 次へ
+pagination.jump_left = ...
+pagination.jump_right = ...
+
+# ======================================================================================================================
+# Videos
+# ======================================================================================================================
+
+videos.list_title_error_404 = 今日のトップビデオ
+
+videos.list_title_by_sorting.rating = トップビデオ
+videos.list_title_by_sorting.rating_month = 1ヶ月のトップビデオ
+videos.list_title_by_sorting.rating_week = 1週間のトップビデオ
+videos.list_title_by_sorting.rating_today = 今日の一日トップビデオ
+videos.list_title_by_sorting.video_viewed = 人気のビデオ
+videos.list_title_by_sorting.video_viewed_month = 1ヶ月の人気のビデオ
+videos.list_title_by_sorting.video_viewed_week = 1週間の人気のビデオ
+videos.list_title_by_sorting.video_viewed_today = 今日の一日人気のビデオ
+videos.list_title_by_sorting.duration = 長尺ビデオ
+videos.list_title_by_sorting.most_commented = コメント数が多いビデオ
+videos.list_title_by_sorting.most_favourited = お気に入りビデオ
+
+videos.list_title_by_tag.post_date = %1%　のタグ付け新着ビデオ
+videos.list_title_by_tag.rating = %1%　のタグ付けトップビデオ
+videos.list_title_by_tag.video_viewed = %1%　のタグ付け人気のビデオ
+videos.list_title_by_tag.duration = %1%　のタグ付け長尺ビデオ
+videos.list_title_by_tag.most_commented = %1%　のタグ付けコメント数が多いビデオ
+videos.list_title_by_tag.most_favourited = %1%　のタグ付けお気に入りビデオ
+
+videos.list_title_by_category.duration = %1%　のジャンル付け長尺ビデオ
+videos.list_title_by_category.most_commented = %1%　のジャンル付けコメント数が多いビデオ
+videos.list_title_by_category.most_favourited = %1%　のジャンル付けお気に入りビデオ
+
+videos.list_title_by_categories.post_date = ジャンル　%1%　の新着ビデオ
+videos.list_title_by_categories.rating = ジャンル　%1%　のトップビデオ
+videos.list_title_by_categories.video_viewed = ジャンル　%1%　の人気のビデオ
+videos.list_title_by_categories.duration = ジャンル　%1%　の長尺ビデオ
+videos.list_title_by_categories.most_commented = ジャンル　%1%　のコメント数が多いビデオ
+videos.list_title_by_categories.most_favourited = ジャンル　%1%　のお気に入りビデオ
+
+videos.list_title_by_model.duration = %1%　のモデル付け長尺ビデオ
+videos.list_title_by_model.most_commented = %1%　のモデル付けコメント数が多いビデオ
+videos.list_title_by_model.most_favourited = %1%　のモデル付お気に入りビデオ
+
+videos.list_title_by_sponsor.duration = %1%　制作された長尺ビデオ
+videos.list_title_by_sponsor.most_commented = %1%　制作されたコメント数が多いビデオ
+videos.list_title_by_sponsor.most_favourited = %1%　制作されたお気に入りビデオ
+
+videos.list_title_by_channel.post_date = %1%　のチャネル新着ビデオ
+videos.list_title_by_channel.rating = %1%　のチャネルトップビデオ
+videos.list_title_by_channel.video_viewed = %1%　のチャネル人気のビデオ
+videos.list_title_by_channel.duration = %1%　のチャネル長尺ビデオ
+videos.list_title_by_channel.most_commented = %1%　のチャネルコメント数が多いビデオ
+videos.list_title_by_channel.most_favourited = %1%　のチャネルお気に入りビデオ
+
+videos.list_title_private.post_date = 新着非公開のビデオ
+videos.list_title_private.rating = トップ非公開のビデオ
+videos.list_title_private.video_viewed = 人気の非公開のビデオ
+videos.list_title_private.duration = 長尺非公開のビデオ
+videos.list_title_private.most_commented = コメント数が多い非公開のビデオ
+videos.list_title_private.most_favourited = お気に入り非公開のビデオ
+
+videos.list_title_premium.post_date = 新着プレミアムビデオ
+videos.list_title_premium.rating = トッププレミアムビデオ
+videos.list_title_premium.video_viewed = 人気のプレミアムビデオ
+videos.list_title_premium.duration = 長尺プレミアムビデオ
+videos.list_title_premium.most_commented = コメント数が多いプレミアムビデオ
+videos.list_title_premium.most_favourited = お気に入りプレミアムビデオ
+
+videos.list_title_by_search.duration = 長尺ビデオ検索　%1%
+videos.list_title_by_search.most_commented = コメント数が多いビデオ検索　%1%
+videos.list_title_by_search.most_favourited = お気に入りビデオ検索　%1%
+
+videos.list_sorting.duration = 長尺の
+videos.list_sorting.most_commented = コメント数が多い
+videos.list_sorting.most_favourited = お気に入り
+
+
+videos.list_sorting_private. = すべてのビデオ
+videos.list_sorting_private.all = すべてのビデオ
+videos.list_sorting_private.0 = 公開の
+videos.list_sorting_private.1 = 非公開の
+videos.list_sorting_private.2 = プレミアムの
+
+videos.list_label_disabled = 非活動の
+videos.list_label_error = エラー
+videos.list_label_processing = 読み込み中...
+videos.list_label_private = 非公開の
+videos.list_label_premium = プレミアムの
+videos.list_label_see_more_favourites = このリスト内のデータがありません。他のカテゴリーでお気に入りのビデオを見るためにお気に入りのカテゴリを切り替えてください。
+
+videos.list_action_add_to_favourites.0 = お気に入りに追加
+videos.list_action_add_to_favourites.1 = 後で見る
+videos.list_action_delete = 削除する
+videos.list_action_edit = 編集
+videos.list_action_delete_confirm_favourites = お気に入りカテゴリから　%1%　ビデオを削除する確認してください。
+videos.list_action_delete_confirm_channel = あなたのチャネルから　%1%　ビデオを削除する確認してください。
+videos.list_action_delete_confirm_uploaded = 我々のサイトから　%1%　ビデオを削除する確認してください。
+videos.list_action_select_all = すべてを選択
+videos.list_action_delete_selected = 選択を削除する
+videos.list_action_delete_selected_confirm_favourites = お気に入りカテゴリから　%1%件のビデオ　を削除する確認してください。
+videos.list_action_delete_selected_confirm_channel = あなたのチャネルから　%1%件のビデオ　を削除する確認してください。
+videos.list_action_delete_selected_confirm_uploaded = 我々のサイトから　%1%件のビデオ　を削除する確認してください。
+videos.list_action_move_to_playlist = プレイリストに移動...
+videos.list_action_edit_playlist = プレイリストを編集...
+videos.list_action_delete_playlist = プレイリストを削除
+videos.list_action_delete_playlist_confirm = %1%　プレイリストを削除する確認してください。
+videos.list_action_upload_channel = ビデオのアップロード...
+videos.list_action_edit_channel = チャンネルを編集...
+videos.list_action_delete_channel = チャンネルを削除
+videos.list_action_delete_channel_confirm = %1%　チャンネルを削除する確認してください。
+
+videos.list_switch_videos = ビデオ
+videos.list_switch_albums = アルバム
+videos.list_switch_favourites.0 = お気に入り
+videos.list_switch_favourites.1 = 後で見る
+
+videos.video_player_limit_over_member = あなたはビデオの見える限界を超えています。
+videos.video_player_limit_over_guest = あなたはビデオの見える限界を超えています。他のビデオを見るためにメンバーになってください。<br/><br/><a href="%LOGIN%" data-fancybox="ajax">ログイン</a>及び無料で<a href="%SIGNUP%" data-fancybox="ajax">新規登録</a>してください。
+videos.video_player_not_allowed = このビデオを見るために許可されていません。
+videos.video_player_guest.private = これは　%MEMBER%　というユーザの非公開ビデオ。登録されたユーザのみ非公開ビデオを視聴することが出来ます。<br/><br/><a href="%LOGIN%" data-fancybox="ajax">ログイン</a>及び無料で<a href="%SIGNUP%" data-fancybox="ajax">新規登録</a>してください。
+videos.video_player_guest.premium = これは　%MEMBER%　というユーザのプレミアムビデオ。登録されたユーザのみプレミアムビデオを視聴することが出来ます。<br/><br/><a href="%LOGIN%" data-fancybox="ajax">ログイン</a>及び無料で<a href="%SIGNUP%" data-fancybox="ajax">新規登録</a>してください。
+videos.video_player_tokens_not_enough.private = これは　%MEMBER%　というユーザの非公開ビデオ。このビデオのアクセス権を手に入るため　<em>%TOKENS_COST%</em>　トーケン・コインをかける必要があります。<br/><br/>今のところ　<em>%TOKENS_AVAILABLE%</em>　トーケン・コインがあります。<br/><em>%TOKENS_LEFT%</em>　トーケン・コインが足りません。
+videos.video_player_tokens_not_enough.premium = これは　%MEMBER%　というユーザのプレミアムビデオ。このビデオのアクセス権を手に入るため　<em>%TOKENS_COST%</em>　トーケン・コインをかける必要があります。<br/><br/>今のところ　<em>%TOKENS_AVAILABLE%</em>　トーケン・コインがあります。<br/><em>%TOKENS_LEFT%</em>　トーケン・コインが足りません。
+videos.video_player_tokens_purchase.private = これは　%MEMBER%　というユーザの非公開ビデオ。このビデオのアクセス権を手に入るため　<em>%TOKENS_COST%</em>　トーケン・コインをかける必要があります。<br/><br/>今のところ　<em>%TOKENS_AVAILABLE%</em>　トーケン・コインがあります。<br/>あなたがこのビデオを買うため　<em>%TOKENS_COST%</em>　トーケン・コインをかける確認ください。
+videos.video_player_tokens_purchase.premium = これは　%MEMBER%　というユーザのプレミアムビデオ。このビデオのアクセス権を手に入るため　<em>%TOKENS_COST%</em>　トーケン・コインをかける必要があります。<br/><br/>今のところ　<em>%TOKENS_AVAILABLE%</em>　トーケン・コインがあります。<br/>あなたがこのビデオを買うため　<em>%TOKENS_COST%</em>　トーケン・コインをかける確認ください。
+videos.video_player_premium_required.private = これは　%MEMBER%　というユーザの非公開ビデオ。プレミアム・アカウントが持つユーザのみ非公開ビデオを視聴することが出来ます。
+videos.video_player_premium_required.premium = これは　%MEMBER%　というユーザのプレミアムビデオ。プレミアム・アカウントが持つユーザのみ非公開ビデオを視聴することが出来ます。
+videos.video_player_friend_required = これは　%MEMBER%　というユーザの非公開ビデオ。<a href="%PROFILE%">%MEMBER%</a>　の友達のみ非公開ビデオを視聴することが出来ます。
+videos.video_player_tokens_btn_spend = このビデオに　%TOKENS_COST%　トーケン・コインをかける
+videos.video_player_tokens_btn_buy = このビデオを視聴するには複数のトーケン・コインを購入する
+videos.video_player_premium_btn_buy = プレミアム・アカウントが持つユーザになる
+videos.video_player_flash_required = このページにはAdobe Flash Playerが必要です
+
+videos.video_details_rate_like = いいね
+videos.video_details_rate_dislike = このビデオを好きではありません
+videos.video_details_rate_not_allowed = このビデオを評価することが出来ません
+videos.video_details_rating_votes = (%1%件の投票数)
+videos.video_details_rating_message_success = 有難うございます！
+videos.video_details_rating_message_error = このIPはすでに投票しました
+videos.video_details_tab_video_info = 情報
+videos.video_details_tab_report_error = クレームをつける
+videos.video_details_tab_screenshots = スクリーンショット
+videos.video_details_tab_share = シェア
+videos.video_details_tab_comments = コメント数(%1%)
+videos.video_details_action_add_to_favourites.0 = お気に入りに追加
+videos.video_details_action_add_to_favourites.1 = 後で見る
+videos.video_details_action_add_to_playlist = %1%　に追加
+videos.video_details_action_add_to_new_playlist = 新しいプレイリストに追加...
+videos.video_details_action_delete_from_favourites = [x]
+videos.video_details_label_description = 解説
+videos.video_details_label_duration = 時間
+videos.video_details_label_added_date = 公開
+videos.video_details_label_tags = タグ
+videos.video_details_label_channel = チャネル
+videos.video_details_field_flag_action = ビデオにクレームする
+videos.video_details_field_flag_action_flags.flag_inappropriate_video = 不適切な
+videos.video_details_field_flag_action_flags.flag_error_video = エラー(ビデオ信号なし、音なし)
+videos.video_details_field_flag_action_flags.flag_copyrighted_video = 著作権侵害
+videos.video_details_field_flag_action_flags.flag_other_video = その他
+videos.video_details_field_flag_reason = 理由(随意)
+videos.video_details_btn_send_flag = 通信
+videos.video_details_field_link = このビデオへのリンク
+videos.video_details_field_bbcode = BB　コード
+videos.video_details_field_embed = Embed　コード
+videos.video_details_field_embed_private = 非公開またはプレミアムのビデオにはEmbedコードがありませんEmbed
+videos.video_details_field_embed_size = Embed　サイズ
+videos.video_details_label_embed_size_custom = 自分サイズ
+videos.video_details_label_embed_size_size = サイズ
+videos.video_details_success_message_flag = 有難うございます！あなたの助けに感謝しています。
+
+videos.related_videos_title_default = 関連ビデオ
+videos.related_videos_title_by_model = %1%　とより多くのビデオ
+videos.related_videos_title_by_models = %1%　や　%2%　とより多くのビデオ
+videos.related_videos_title_by_sponsor = %1%　制作されたより多くのビデオ
+
+# ======================================================================================================================
+# Albums
+# ======================================================================================================================
+
+albums.list_title_error_404 = 今日のトップアルバム
+
+albums.list_title_by_sorting.post_date = 新着アルバム
+albums.list_title_by_sorting.rating = トップアルバム
+albums.list_title_by_sorting.rating_month = 1ヶ月のトップアルバム
+albums.list_title_by_sorting.rating_week = 1週間のトップアルバム
+albums.list_title_by_sorting.rating_today = 今日の一日トップアルバム
+albums.list_title_by_sorting.album_viewed = 人気のアルバム
+albums.list_title_by_sorting.album_viewed_month = 1ヶ月の人気のアルバム
+albums.list_title_by_sorting.album_viewed_week = 1週間の人気のアルバム
+albums.list_title_by_sorting.album_viewed_today = 今日の一日人気のアルバム
+albums.list_title_by_sorting.most_commented = コメント数が多いアルバム
+albums.list_title_by_sorting.most_favourited = お気に入りアルバム
+
+albums.list_title_by_tag.post_date = %1%　のタグ付け新着アルバム
+albums.list_title_by_tag.rating = %1%　のタグ付けトップアルバム
+albums.list_title_by_tag.album_viewed = %1%　のタグ付け人気のアルバム
+albums.list_title_by_tag.most_commented = %1%　のタグ付けコメント数が多いアルバム
+albums.list_title_by_tag.most_favourited = %1%　のタグ付けお気に入りアルバム
+
+albums.list_title_by_category.post_date = %1%　のジャンル付け新着アルバム
+albums.list_title_by_category.rating = %1%　のジャンル付けトップアルバム
+albums.list_title_by_category.album_viewed = %1%　のジャンル付け人気のアルバム
+albums.list_title_by_category.most_commented = %1%　のジャンル付けコメント数が多いアルバム
+albums.list_title_by_category.most_favourited = %1%　のジャンル付けお気に入りアルバム
+
+albums.list_title_by_categories.post_date = ジャンル　%1%　の新着アルバム
+albums.list_title_by_categories.rating = ジャンル　%1%　のトップアルバム
+albums.list_title_by_categories.album_viewed = ジャンル　%1%　の人気のアルバム
+albums.list_title_by_categories.most_commented = ジャンル　%1%　のコメント数が多いアルバム
+albums.list_title_by_categories.most_favourited = ジャンル　%1%　のお気に入りアルバム
+
+albums.list_title_by_model.post_date = %1%　のモデル付け新着アルバム
+albums.list_title_by_model.rating = %1%　のモデル付けトップアルバム
+albums.list_title_by_model.album_viewed = %1%　のモデル付け人気のアルバム
+albums.list_title_by_model.most_commented = %1%　のモデル付けコメント数が多いアルバム
+albums.list_title_by_model.most_favourited = %1%　のモデル付お気に入りアルバム
+
+albums.list_title_by_sponsor.post_date = %1%　制作された新着アルバム
+albums.list_title_by_sponsor.rating = %1%　制作されたトップアルバム
+albums.list_title_by_sponsor.album_viewed = %1%　制作された人気のアルバム
+albums.list_title_by_sponsor.most_commented = %1%　制作されたコメント数が多いアルバム
+albums.list_title_by_sponsor.most_favourited = %1%　制作されたお気に入りアルバム
+
+albums.list_title_private.post_date = 新着非公開のアルバム
+albums.list_title_private.rating = トップ非公開のアルバム
+albums.list_title_private.album_viewed = 人気の非公開のアルバム
+albums.list_title_private.most_commented = コメント数が多い非公開のアルバム
+albums.list_title_private.most_favourited = お気に入り非公開のアルバム
+
+albums.list_title_premium.post_date = 新着プレミアムアルバム
+albums.list_title_premium.rating = トッププレミアムアルバム
+albums.list_title_premium.album_viewed = 人気のプレミアムアルバム
+albums.list_title_premium.most_commented = コメント数が多いプレミアムアルバム
+albums.list_title_premium.most_favourited = お気に入りプレミアムアルバム
+
+albums.list_title_by_search.relevance = アルバム検索　%1%
+albums.list_title_by_search.post_date = 新着アルバム検索　%1%
+albums.list_title_by_search.rating = トップアルバム検索　%1%
+albums.list_title_by_search.album_viewed = 人気のアルバム検索　%1%
+albums.list_title_by_search.most_commented = コメント数が多いアルバム検索　%1%
+albums.list_title_by_search.most_favourited = お気に入りアルバム検索　%1%
+
+albums.list_sorting.post_date = 新着の
+albums.list_sorting.rating = トップの
+albums.list_sorting.rating_month = トップの
+albums.list_sorting.rating_week = トップの
+albums.list_sorting.rating_today = トップの
+albums.list_sorting.album_viewed = 人気の
+albums.list_sorting.album_viewed_month = 人気の
+albums.list_sorting.album_viewed_week = 人気の
+albums.list_sorting.album_viewed_today = 人気の
+albums.list_sorting.most_commented = コメント数が多い
+albums.list_sorting.most_favourited = お気に入り
+albums.list_sorting.relevance = 一番関連性があるの
+
+albums.list_sorting_period.rating = すべての時間で
+albums.list_sorting_period.rating_month = 1ヶ月で
+albums.list_sorting_period.rating_week = 1週間で
+albums.list_sorting_period.rating_today = 今日の一日で
+albums.list_sorting_period.album_viewed = すべての時間で
+albums.list_sorting_period.album_viewed_month = 1ヶ月で
+albums.list_sorting_period.album_viewed_week = 1週間で
+albums.list_sorting_period.album_viewed_today = 今日の一日で
+
+albums.list_sorting_private. = すべてのアルバム
+albums.list_sorting_private.all = すべてのアルバム
+albums.list_sorting_private.0 = 公開の
+albums.list_sorting_private.1 = 非公開の
+albums.list_sorting_private.2 = プレミアムの
+
+albums.list_label_disabled = 非活動の
+albums.list_label_error = エラー
+albums.list_label_processing = 読み込み中...
+albums.list_label_photos = %1%枚の写真
+albums.list_label_private = 非公開の
+albums.list_label_premium = プレミアムの
+albums.list_label_see_more_favourites = このリスト内のデータがありません。他のカテゴリーでお気に入りのアルバムを見るためにお気に入りのカテゴリを切り替えてください。
+
+albums.list_action_add_to_favourites.0 = お気に入りに追加
+albums.list_action_add_to_favourites.1 = 後で見る
+albums.list_action_delete = 削除する
+albums.list_action_edit = 編集
+albums.list_action_delete_confirm_favourites = お気に入りカテゴリから　%1%　アルバムを削除する確認してください。
+albums.list_action_delete_confirm_uploaded = 我々のサイトから　%1%　アルバムを削除する確認してください。
+albums.list_action_select_all = すべてを選択
+albums.list_action_delete_selected = 選択を削除する
+albums.list_action_delete_selected_confirm_favourites = お気に入りカテゴリから　%1%冊のアルバム　を削除する確認してください。
+albums.list_action_delete_selected_confirm_uploaded = 我々のサイトから　%1%冊のアルバム　を削除する確認してください。
+
+albums.list_switch_videos = ビデオ
+albums.list_switch_albums = アルバム
+albums.list_switch_favourites.0 = お気に入り
+albums.list_switch_favourites.1 = 後で見る
+
+albums.album_images_limit_over_member = あなたはアルバムの見える限界を超えています。
+albums.album_images_limit_over_guest = あなたはアルバムの見える限界を超えています。他のアルバムを見るためにメンバーになってください。<br/><br/><a href="%LOGIN%" data-fancybox="ajax">ログイン</a>及び無料で<a href="%SIGNUP%" data-fancybox="ajax">新規登録</a>してください。
+albums.album_images_not_allowed = このアルバムを見るために許可されていません。
+albums.album_images_guest.private = これは　%MEMBER%　というユーザの非公開アルバム。登録されたユーザのみ非公開アルバムを見ることが出来ます。<br/><br/><a href="%LOGIN%" data-fancybox="ajax">ログイン</a>及び無料で<a href="%SIGNUP%" data-fancybox="ajax">新規登録</a>してください。
+albums.album_images_guest.premium = これは　%MEMBER%　というユーザのプレミアムアルバム。登録されたユーザのみプレミアムアルバムを見ることが出来ます。<br/><br/><a href="%LOGIN%" data-fancybox="ajax">ログイン</a>及び無料で<a href="%SIGNUP%" data-fancybox="ajax">新規登録</a>してください。
+albums.album_images_tokens_not_enough.private = これは　%MEMBER%　というユーザの非公開アルバム。このアルバムのアクセス権を手に入るため　<em>%TOKENS_COST%</em>　トーケン・コインをかける必要があります。<br/><br/>今のところ　<em>%TOKENS_AVAILABLE%</em>　トーケン・コインがあります。<br/><em>%TOKENS_LEFT%</em>　トーケン・コインが足りません。
+albums.album_images_tokens_not_enough.premium = これは　%MEMBER%　というユーザのプレミアムアルバム。このアルバムのアクセス権を手に入るため　<em>%TOKENS_COST%</em>　トーケン・コインをかける必要があります。<br/><br/>今のところ　<em>%TOKENS_AVAILABLE%</em>　トーケン・コインがあります。<br/><em>%TOKENS_LEFT%</em>　トーケン・コインが足りません。
+albums.album_images_tokens_purchase.private = これは　%MEMBER%　というユーザの非公開アルバム。このアルバムのアクセス権を手に入るため　<em>%TOKENS_COST%</em>　トーケン・コインをかける必要があります。<br/><br/>今のところ　<em>%TOKENS_AVAILABLE%</em>　トーケン・コインがあります。<br/>あなたがこのアルバムを買うため　<em>%TOKENS_COST%</em>　トーケン・コインをかける確認ください。
+albums.album_images_tokens_purchase.premium = これは　%MEMBER%　というユーザのプレミアムアルバム。このアルバムのアクセス権を手に入るため　<em>%TOKENS_COST%</em>　トーケン・コインをかける必要があります。<br/><br/>今のところ　<em>%TOKENS_AVAILABLE%</em>　トーケン・コインがあります。<br/>あなたがこのアルバムを買うため　<em>%TOKENS_COST%</em>　トーケン・コインをかける確認ください。
+albums.album_images_premium_required.private = これは　%MEMBER%　というユーザの非公開アルバム。プレミアム・アカウントが持つユーザのみ非公開アルバムを見ることが出来ます。
+albums.album_images_premium_required.premium = これは　%MEMBER%　というユーザのプレミアムアルバム。プレミアム・アカウントが持つユーザのみ非公開アルバムを見ることが出来ます。
+albums.album_images_friend_required = これは　%MEMBER%　というユーザの非公開アルバム。<a href="%PROFILE%">%MEMBER%</a>　の友達のみ非公開アルバムを見ることが出来ます。
+albums.album_images_tokens_btn_spend = このアルバムに　%TOKENS_COST%　トーケン・コインをかける
+albums.album_images_tokens_btn_buy = このアルバムを見るには複数のトーケン・コインを購入する
+albums.album_images_premium_btn_buy = プレミアム・アカウントが持つユーザになる
+
+albums.album_details_rate_like = いいね
+albums.album_details_rate_dislike = このアルバムを好きではありません
+albums.album_details_rate_not_allowed = このアルバムを評価することが出来ません
+albums.album_details_rating_votes = (%1%件の投票数)
+albums.album_details_rating_message_success = 有難うございます！
+albums.album_details_rating_message_error = このIPはすでに投票しました
+albums.album_details_tab_album_info = 情報
+albums.album_details_tab_report_error = クレームをつける
+albums.album_details_tab_share = シェア
+albums.album_details_tab_comments = コメント数(%1%)
+albums.album_details_action_add_to_favourites.0 = お気に入りに追加
+albums.album_details_action_add_to_favourites.1 = 後で見る
+albums.album_details_action_delete_from_favourites = [x]
+albums.album_details_label_description = 解説
+albums.album_details_label_images = 写真
+albums.album_details_label_views = 視聴回数
+albums.album_details_label_added_date = 公開
+albums.album_details_label_added_by = ユーザ
+albums.album_details_label_sponsor = ・・・によって後援
+albums.album_details_label_categories = ジャンル
+albums.album_details_label_tags = タグ
+albums.album_details_label_models = モデル
+albums.album_details_field_flag_action = アルバムにクレームする
+albums.album_details_field_flag_action_flags.flag_inappropriate_album = 不適切な
+albums.album_details_field_flag_action_flags.flag_error_album = エラー
+albums.album_details_field_flag_action_flags.flag_copyrighted_album = 著作権侵害
+albums.album_details_field_flag_action_flags.flag_other_album = その他
+albums.album_details_field_flag_reason = 理由(随意)
+albums.album_details_btn_send_flag = 通信
+albums.album_details_field_link = このアルバムへのリンク
+albums.album_details_field_bbcode = BB　コード
+albums.album_details_success_message_flag = 有難うございます！あなたの助けに感謝しています。
+
+albums.related_albums_title_default = 関連アルバム
+albums.related_albums_title_by_model = %1%　とより多くのアルバム
+albums.related_albums_title_by_models = %1%　や　%2%　とより多くのアルバム
+albums.related_albums_title_by_sponsor = %1%　制作されたより多くのアルバム
+
+# ======================================================================================================================
+# Categories
+# ======================================================================================================================
+
+categories.list_title_by_sorting.avg_videos_popularity = 人気のジャンル
+categories.list_title_by_sorting.avg_albums_popularity = 人気のジャンル
+categories.list_title_by_sorting.avg_videos_rating = トップのジャンル
+categories.list_title_by_sorting.avg_albums_rating = トップのジャンル
+categories.list_title_by_sorting.total_videos = ほとんどのビデオを持つジャンル
+categories.list_title_by_sorting.total_albums = ほとんどのアルバムを持つジャンル
+
+categories.list_sorting.title = アルファべト順
+categories.list_sorting.avg_videos_popularity = 人気順
+categories.list_sorting.avg_albums_popularity = 人気順
+categories.list_sorting.avg_videos_rating = トップ順
+categories.list_sorting.avg_albums_rating = トップ順
+categories.list_sorting.total_videos = もっと多いビデオ順
+categories.list_sorting.total_albums = もっと多いアルバム順
+
+categories.list_switch_videos = ビデオ
+categories.list_switch_albums = アルバム
+categories.list_label_videos = %1%件のビデオ
+categories.list_label_albums = %1%冊のアルバム
+categories.list_label_no_image = アイコンなし
+
+
+# ======================================================================================================================
+# Sponsors
+# ======================================================================================================================
+
+sponsors.list_title_by_sorting.cs_viewed = 人気のサイト
+sponsors.list_title_by_sorting.avg_videos_popularity = 人気のサイト
+sponsors.list_title_by_sorting.avg_albums_popularity = 人気のサイト
+sponsors.list_title_by_sorting.avg_videos_rating = トップのサイト
+sponsors.list_title_by_sorting.avg_albums_rating = トップのサイト
+sponsors.list_title_by_sorting.total_albums = ほとんどのアルバムを持つサイト
+
+sponsors.list_sorting.cs_viewed = 人気順
+sponsors.list_sorting.avg_videos_popularity = 人気順
+sponsors.list_sorting.avg_albums_popularity = 人気順
+sponsors.list_sorting.rating = トップ順
+sponsors.list_sorting.avg_albums_rating = トップ順
+sponsors.list_sorting.total_albums = もっと多いアルバム順
+
+sponsors.list_switch_videos = ビデオ
+sponsors.list_switch_albums = アルバム
+sponsors.list_label_videos = %1%件のビデオ
+sponsors.list_label_albums = %1%冊のアルバム
+sponsors.list_label_no_image = アイコンなし
+
+
+sponsors.info_title = %1%
+sponsors.info_criteria1 = コンテンツの品質
+sponsors.info_criteria2 = コンテンツの容量
+sponsors.info_criteria3 = 特異性
+sponsors.info_criteria4 = レビューの評価
+sponsors.info_link = 公式サイトをご覧ください
+sponsors.info_no_description = 解説なし
+sponsors.info_no_image = アイコンなし
+sponsors.info_action_subscribe = フォロー
+sponsors.info_action_unsubscribe = 退会
+
+# ======================================================================================================================
+# Channels
+# ======================================================================================================================
+
+channels.list_title_by_sorting.title = チャネルをアルファべト順で
+channels.list_title_by_sorting.dvd_viewed = 人気のチャネル
+channels.list_title_by_sorting.avg_videos_popularity = 人気のチャネル
+channels.list_title_by_sorting.rating = トップのチャネル
+channels.list_title_by_sorting.avg_videos_rating = トップのチャネル
+channels.list_title_by_sorting.total_videos = ほとんどのビデオを持つチャネル
+
+channels.list_sorting.title = アルファべト順で
+channels.list_sorting.dvd_viewed = 人気順
+channels.list_sorting.avg_videos_popularity = 人気順
+channels.list_sorting.rating = トップ順
+channels.list_sorting.avg_videos_rating = トップ順
+channels.list_sorting.total_videos = もっと多いビデオ順
+
+channels.list_label_videos = %1%件のビデオ
+channels.list_label_no_image = アイコンなし
+channels.list_action_edit = 編集
+channels.list_action_delete = 削除する
+channels.list_action_delete_confirm = 我々のサイトから　%1%　チャネルを削除する確認してください。
+channels.list_action_select_all = すべてを選択
+channels.list_action_delete_selected = 選択を削除する
+channels.list_action_delete_selected_confirm = 我々のサイトから　%1%チャネル数　を削除する確認してください。
+channels.list_action_create_channel = 新しいチャンネル...
+
+channels.info_title = %1%
+channels.info_no_description = 解説なし
+channels.info_no_image = アイコンなし
+channels.info_owner = %1%
+channels.info_website = チャンネルのページ
+channels.info_action_subscribe = フォロー
+channels.info_action_unsubscribe = 退会
+channels.info_action_upload = チャンネルにビデオをアップロード
+channels.info_action_upload_friends = このチャンネルに　%1%　の友達のみビデオをアップロードが出来ます
+
+# ======================================================================================================================
+# Models
+# ======================================================================================================================
+
+models.list_title_by_sorting.avg_albums_popularity = 人気のモデル
+models.list_title_by_sorting.rating = トップモデル
+models.list_title_by_sorting.avg_videos_rating = トップモデル
+models.list_title_by_sorting.avg_albums_rating = トップモデル
+models.list_title_by_sorting.total_albums = ほとんどのアルバムを持つモデル
+
+models.list_title_by_section_sorting.model_viewed = %1%　の文字から人気のモデル
+models.list_title_by_section_sorting.avg_videos_popularity = %1%　の文字から人気のモデル
+models.list_title_by_section_sorting.avg_albums_popularity = %1%　の文字から人気のモデル
+models.list_title_by_section_sorting.rating = %1%　の文字からトップのモデル
+models.list_title_by_section_sorting.avg_videos_rating = %1%　の文字からトップのモデル
+models.list_title_by_section_sorting.avg_albums_rating = %1%　の文字からトップのモデル
+models.list_title_by_section_sorting.total_albums = %1%　の文字からほとんどのアルバムを持つモデル
+
+models.list_sorting.avg_albums_popularity = 人気順
+models.list_sorting.avg_albums_rating = トップ順
+models.list_sorting.total_albums = もっと多いアルバム順
+
+models.list_switch_videos = ビデオ
+models.list_switch_albums = アルバム
+models.list_label_videos = %1%件のビデオ
+models.list_label_albums = %1%冊のアルバム
+
+
+models.alphabet_title = アルファべト順でモデル
+models.alphabet_letters = array(A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z)
+
+models.info_title = %1%
+models.info_line2 = 都市
+models.info_line3 = 年齢
+models.info_line4 = 身長
+models.info_line5 = 体重
+models.info_website = モデルのサイト
+models.info_na = 情報無し
+models.info_no_description = 解説なし
+models.info_no_image = アイコンなし
+models.info_action_subscribe = フォロー
+models.info_action_unsubscribe = 退会
+
+# ======================================================================================================================
+# Tags
+# ======================================================================================================================
+
+tags.list_switch_videos = ビデオ
+tags.list_switch_albums = アルバム
+tags.list_title = タグ
+tags.alphabet_letters = array(#,ア,イ,ウ,エ,オ,カ,キ,ク,ケ,コ,サ,シ,ス,セ,ソ,タ,チ,ツ,テ,ト,ナ,ニ,ヌ,ネ,ノ,ハ,ヒ,フ,ヘ,ホ,マ,ミ,ム,メ,モ,ヤ,ユ,ヨ,ラ,リ,ル,レ,ロ,ワ,ヱ,ン,ヴ,あ,い,う,え,お,か,き,く,け,こ,さ,し,す,せ,そ,た,ち,つ,て,と,な,に,ぬ,ね,の,は,ひ,ふ,へ,ほ,ま,み,む,め,も,や,ゆ,よ,ら,り,る,れ,ろ,わ,ん)
+tags.label_all_tags = 全てタグを見る
+
+# ======================================================================================================================
+# Comments
+# ======================================================================================================================
+
+comments.action_edit = 編集
+comments.label_anonymous_user = アノニム
+comments.label_comment_deleted = このコメントが削除されました。
+
+comments.edit_popup_title = コメントを編集
+comments.btn_add_comment = コメントを追加
+comments.btn_send = 通信
+comments.field_comments = コメント
+comments.field_comments_hint_count = %1%コメント数
+comments.field_comments_hint_not_allowed = コメントすることが出来ません
+comments.field_anonymous_name = あなたの名前
+comments.field_anonymous_name_hint = コメントをするため名前を入力画必要です
+comments.field_comment = コメント
+comments.success_message = 有難うございます！コメントはテック中です。
+
+# ======================================================================================================================
+# Playlists
+# ======================================================================================================================
+
+playlists.list_title_by_sorting.last_content_date = 最近更新されたプレイリスト
+playlists.list_title_by_sorting.rating = トップのプレイリスト
+playlists.list_title_by_sorting.playlist_viewed = 人気のプレイリスト
+playlists.list_title_by_sorting.total_videos = ほとんどのビデオを持つプレイリスト
+playlists.list_title_by_sorting.most_commented = ほとんどのコメントを持つプレイリスト
+
+playlists.list_sorting.last_content_date = 最近更新された順
+playlists.list_sorting.rating = トップ順
+playlists.list_sorting.playlist_viewed = 人気順
+playlists.list_sorting.total_videos = もっと多いビデオ順
+playlists.list_sorting.most_commented = もっと多いコメント順
+
+playlists.list_sorting_private. = すべてのプレイリスト
+playlists.list_sorting_private.all = すべてのプレイリスト
+playlists.list_sorting_private.0 = 公開の
+playlists.list_sorting_private.1 = 非公開の
+
+playlists.list_label_private = 非公開の
+playlists.list_label_disabled = 非アクティブ
+playlists.list_label_no_videos = ビデオがない
+playlists.list_label_videos = %1%件のビデオ
+playlists.list_action_edit = 編集
+playlists.list_action_delete = 削除する
+playlists.list_action_delete_confirm = 我々のサイトから　%1%　プレイリストを削除する確認してください。
+playlists.list_action_select_all = すべてを選択
+playlists.list_action_delete_selected = 選択を削除する
+playlists.list_action_delete_selected_confirm = 我々のサイトから　%1%プレイリスト数　を削除する確認してください。
+playlists.list_action_create_playlist = 新しいプレイリスト...
+
+playlists.playlist_details_rate_like = いいね
+playlists.playlist_details_rate_dislike = 好きではありません
+playlists.playlist_details_rating_votes = (%1%件の投票数)
+playlists.playlist_details_rating_message_success = 有難うございます！
+playlists.playlist_details_rating_message_error = このIPはすでに投票しました
+playlists.playlist_details_tab_playlist_info = 情報
+playlists.playlist_details_tab_share = シェア
+playlists.playlist_details_tab_comments = コメント数(%1%)
+playlists.playlist_details_action_subscribe = フォロー
+playlists.playlist_details_action_unsubscribe = 退会
+playlists.playlist_details_label_no_videos = このプレイリストにまだビデオがありません。
+playlists.playlist_details_label_loading = ビデオが読み込み中...
+playlists.playlist_details_label_description = 解説
+playlists.playlist_details_label_videos = ビデオ
+playlists.playlist_details_label_views = 視聴回数
+playlists.playlist_details_label_content_date = 公開
+playlists.playlist_details_label_added_by = ユーザ
+playlists.playlist_details_label_categories = ジャンル
+playlists.playlist_details_label_tags = タグ
+playlists.playlist_details_field_link = このプレイリストへのリンク
+playlists.playlist_details_field_bbcode = BB　コード
+
+# ======================================================================================================================
+# Subscriptions
+# ======================================================================================================================
+
+subscriptions.list_action_delete = 退会
+subscriptions.list_action_delete_confirm = %1%　ユーザから退会する確認してください。
+subscriptions.list_action_select_all = すべてを選択
+subscriptions.list_action_delete_selected = 選択されたのから退会する
+subscriptions.list_action_delete_selected_confirm = %1%対象数　から退会する確認してください。
+
+# ======================================================================================================================
+# Memberzone
+# ======================================================================================================================
+
+memberzone.no_avatar = 写真がありません
+memberzone.search_members_title = 友達を見つかる
+memberzone.search_members_label_country = 国の選択
+memberzone.search_members_label_city = 都市の選択
+memberzone.search_members_age = 年齢
+memberzone.search_members_age_interval = -
+memberzone.search_members_label_only_with_avatar = 写真付
+memberzone.search_members_btn_search = 検索
+memberzone.latest_comments_title = 最近のコメント
+
+memberzone.list_title_by_sorting.added_date = 新着ユーザー
+memberzone.list_title_by_sorting.display_name = アルファべト順
+memberzone.list_title_by_sorting.profile_viewed = 人気のユーザ
+memberzone.list_title_by_sorting.video_viewed = 最も人気のあるコンテンツを持つユーザー
+memberzone.list_title_by_sorting.activity = 最もアクチーヴユーザー
+
+memberzone.list_sorting.added_date = 新着順
+memberzone.list_sorting.display_name = アルファべト順
+memberzone.list_sorting.profile_viewed = 人気順
+memberzone.list_sorting.video_viewed = 人気のコンテンツ
+memberzone.list_sorting.activity = アクチーヴの
+
+memberzone.list_label_new_messages = 新着メッセージ
+memberzone.list_action_delete = 削除する
+memberzone.list_action_delete_confirm = あなたの友達から　%1%　ユーザを削除する確認してください。
+memberzone.list_action_select_all = すべてを選択
+memberzone.list_action_delete_selected = 選択を削除する
+memberzone.list_action_delete_selected_confirm = あなたの友達から　%1%ユーザ数　を削除する確認してください。
+
+memberzone.member_menu_title = ユーザのメニュー
+memberzone.member_menu_title_own = 私のメニュー
+memberzone.member_menu_profile = プロフィール概略
+memberzone.member_menu_purchases = 買い物
+memberzone.member_menu_videos = ビデオ
+memberzone.member_menu_albums = アルバム
+memberzone.member_menu_friends = 友達
+memberzone.member_menu_fav_videos.0 = お気に入りビデオ
+memberzone.member_menu_fav_videos.1 = 後で見るビデオ
+memberzone.member_menu_fav_albums.0 = お気に入りアルバム
+memberzone.member_menu_fav_albums.1 = 後で見るアルバム
+memberzone.member_menu_playlists = プレイリスト
+memberzone.member_menu_channels = チャンネル
+memberzone.member_menu_subscriptions = 登録チャンネル
+memberzone.member_menu_messages = メッセージ
+memberzone.member_menu_many_items = 99+
+
+memberzone.profile_member_title = %1% - プロフィール
+memberzone.profile_member_fav_videos.0 = %1% - お気に入りビデオ (%2%)
+memberzone.profile_member_fav_videos.1 = %1% - 後で見るビデオ (%2%)
+memberzone.profile_member_playlist_videos = %1% - プレイリスト名　<a href="%PLAYLIST%">%3%</a> (%2%)
+memberzone.profile_member_fav_albums.0 = %1% - お気に入りアルバム (%2%)
+memberzone.profile_member_fav_albums.1 = %1% - 後で見るアルバム (%2%)
+memberzone.profile_member_videos = %1% - ビデオ (%2%)
+memberzone.profile_member_videos_public = %1% - 公開のビデオ (%2%)
+memberzone.profile_member_videos_private = %1% - 非公開のビデオ (%2%)
+memberzone.profile_member_videos_premium = %1% - プレミアムビデオ (%2%)
+memberzone.profile_member_albums = %1% - アルバム (%2%)
+memberzone.profile_member_albums_public = %1% - 公開のアルバム (%2%)
+memberzone.profile_member_albums_private = %1% - 非公開のアルバム (%2%)
+memberzone.profile_member_albums_premium = %1% - プレミアムアルバム (%2%)
+memberzone.profile_member_friends = %1% - 友達 (%2%)
+memberzone.profile_member_playlists = %1% - プレイリスト (%2%)
+memberzone.profile_member_channels = %1% - チャンネル (%2%)
+
+memberzone.profile_member_label_unknown = 情報無し
+memberzone.profile_member_label_country = 国
+memberzone.profile_member_label_city = 都市
+memberzone.profile_member_label_age = 年齢
+memberzone.profile_member_label_gender = 性別
+memberzone.profile_member_label_gender_values.0 = 情報無し
+memberzone.profile_member_label_gender_values.1 = 男性のみ
+memberzone.profile_member_label_gender_values.2 = 女性のみ
+memberzone.profile_member_label_relationship_status = 家格ステータス
+memberzone.profile_member_label_relationship_status_values.0 = 情報無し
+memberzone.profile_member_label_relationship_status_values.1 = 未婚
+memberzone.profile_member_label_relationship_status_values.2 = 既婚
+memberzone.profile_member_label_relationship_status_values.3 = 愛人募集中
+memberzone.profile_member_label_relationship_status_values.4 = 離婚
+memberzone.profile_member_label_relationship_status_values.5 = 寡男 / 寡婦
+memberzone.profile_member_label_orientation = 方向性
+memberzone.profile_member_label_orientation_values.0 = 情報無し
+memberzone.profile_member_label_orientation_values.1 = 自信無し
+memberzone.profile_member_label_orientation_values.2 = ストレート
+memberzone.profile_member_label_orientation_values.3 = オカマ
+memberzone.profile_member_label_orientation_values.4 = レズ
+memberzone.profile_member_label_orientation_values.5 = 両性愛
+memberzone.profile_member_label_joined = 参加しました
+memberzone.profile_member_label_content = 追加した
+memberzone.profile_member_label_favourites = お気に入り
+memberzone.profile_member_label_n_videos = %1%件のビデオ
+memberzone.profile_member_label_n_albums = %1%冊のアルバム
+memberzone.profile_member_label_n_channels = %1%チャンネル数
+memberzone.profile_member_label_n_playlists = %1%プレイリスト数
+memberzone.profile_member_label_n_nothing = 無
+memberzone.profile_member_label_about_me = 自己紹介
+
+memberzone.profile_member_action_subscribe = フォロー
+memberzone.profile_member_action_unsubscribe = 退会
+memberzone.profile_member_action_send_message = メッセージ通信...
+memberzone.profile_member_action_add_to_friends = 友達に追加...
+memberzone.profile_member_action_edit = 編集...
+memberzone.profile_member_action_edit_personal = プロフィール
+memberzone.profile_member_action_edit_password = パスワード
+memberzone.profile_member_action_edit_email = メール
+memberzone.profile_member_action_delete_profile = プロフィールを削除する
+
+memberzone.profile_my_title = 私のプロフィール
+memberzone.profile_my_fav_videos.0 = 私のお気に入りビデオ (%2%)
+memberzone.profile_my_fav_videos.1 = 私の後で見るビデオ (%2%)
+memberzone.profile_my_playlist_videos = 私のプレイリスト　<a href="%PLAYLIST%">%3%</a> (%2%)
+memberzone.profile_my_fav_albums.0 = 私のお気に入りアルバム (%2%)
+memberzone.profile_my_fav_albums.1 = 私の後で見るアルバム (%2%)
+memberzone.profile_my_videos = 私のビデオ (%2%)
+memberzone.profile_my_videos_public = 私の公開ビデオ (%2%)
+memberzone.profile_my_videos_private = 私の非公開のビデオ (%2%)
+memberzone.profile_my_videos_premium = 私のプレミアムビデオ (%2%)
+memberzone.profile_my_albums = 私のアルバム (%2%)
+memberzone.profile_my_albums_public = 私の公開アルバム (%2%)
+memberzone.profile_my_albums_private = 私の非公開のアルバム (%2%)
+memberzone.profile_my_albums_premium = 私のプレミアムアルバム (%2%)
+memberzone.profile_my_friends = 私の友達 (%2%)
+memberzone.profile_my_playlists = 私のプレイリスト (%2%)
+memberzone.profile_my_playlists_public = 私の公開プレイリスト (%2%)
+memberzone.profile_my_playlists_private = 私の非公開プレイリスト (%2%)
+memberzone.profile_my_channels = 私のチャンネル (%2%)
+memberzone.profile_my_channel_videos = <a href="%CHANNELS%">私のチャンネル</a> / チャンネル編集名 - <a href="%CHANNEL%">%3%</a> (%2%)
+memberzone.profile_my_subscriptions = 私の登録チャンネル (%2%)
+memberzone.profile_my_videos_from_subscriptions = 私の登録チャンネルビデオ (%2%)
+memberzone.profile_my_albums_from_subscriptions = 私の登録チャンネルアルバム (%2%)
+memberzone.profile_my_purchased_videos = 私の購入したビデオ (%2%)
+memberzone.profile_my_purchased_albums = 私の購入したアルバム (%2%)
+memberzone.profile_my_messages = 私のメッセージ (%2%)
+memberzone.profile_my_conversation = <a href="%PROFILE%">%3%</a>　とダイアログ
+
+memberzone.access_packages.free = すみません、無料アクセスがほしい
+
+memberzone.messages_deleted = このメッセージが削除されました。
+memberzone.messages_unread = (未読)
+memberzone.messages_no_data = メッセージがありません。
+memberzone.messages_system_types_received.1 = %1%　ユーザがあなたに友達招待をしました。
+memberzone.messages_system_types_received.2 = %1%　ユーザがあなたの招待を拒否しました。
+memberzone.messages_system_types_received.3 = %1%　ユーザはもうあなたの友達ではありません。
+memberzone.messages_system_types_received.4 = %1%　ユーザがあなたの招待状を確認し、今あなたの友達です。
+memberzone.messages_system_types_sent.1 = あなたは　%2%　ユーザに友達招待をしました。
+memberzone.messages_system_types_sent.2 = あなたは　%2%　ユーザの招待を拒否しました。
+memberzone.messages_system_types_sent.3 = %2%　ユーザはもうあなたの友達ではありません。
+memberzone.messages_system_types_sent.4 = あなたは　%2%　ユーザの招待を確認し、今あなたの友達です。
+memberzone.messages_action_edit = オプション...
+memberzone.messages_action_edit_delete = このチャットでのすべてのログを削除する
+memberzone.messages_action_edit_delete_confirm = %1%　ユーザとチャットを削除する確認してください。
+memberzone.messages_action_edit_ignore = ブロックする
+memberzone.messages_action_edit_ignore_confirm = %1%　ユーザをブロックする確認してください。これからこのユーザからメッセージを受けることが出来ません。
+
+memberzone.send_message_popup_title = %1%　ユーザへメッセージを通信する
+memberzone.add_to_friends_popup_title = %2%　ユーザに友達招待をします
+memberzone.field_message = メッセージ
+memberzone.field_invitation = メッセージ
+memberzone.field_invitation_hint = 招待メッセージ　(随意)
+memberzone.btn_send = 通信する
+memberzone.btn_invite = 招待する
+memberzone.btn_confirm = 確認する
+memberzone.btn_reject = 拒否する
+memberzone.btn_delete = 削除する
+memberzone.btn_delete_confirm = %1%　ユーザを友達から削除する確認してください。
+
+memberzone.info_friend = %1%　ユーザはあなたの友達です。
+memberzone.info_friend_invitation_sent = %1%　ユーザに友達招待をしました。
+memberzone.info_friend_invitation_received = %1%　ユーザがあなたに友達招待をしました。
+
+# ======================================================================================================================
+# Forms
+# ======================================================================================================================
+
+signup.title = 新規登録
+signup.sub_title_account = プロフィール情報
+signup.sub_title_premium = プレミアムアクセスパッケージを選択してください
+signup.sub_title_personal = 個人情報
+signup.field_username = ユーザー名
+signup.field_username_hint = ログイン名、ここにメールを使用することができます
+signup.field_password = パスワード
+signup.field_password_hint = 少なくとも5文字下さい
+signup.field_password2 = パスワード確認
+signup.field_password2_hint = パスワードを再入力
+signup.field_email = メール
+signup.field_email_hint = 必要に応じてパスワードを復元するために使用されます
+signup.field_email_hint2 = ログインとして使用されます
+signup.field_access_code = アクセスコード
+signup.field_display_name = ニックネーム
+signup.field_display_name_hint = 他の人が自分の名前が表示されます
+signup.field_avatar = 写真
+signup.field_avatar_hint = 最小サイズ　%1%
+signup.field_country = 国
+signup.field_city = 都市
+signup.field_gender = 年齢
+signup.field_gender_values.1 = 男性
+signup.field_gender_values.2 = 女性
+signup.field_relationship_status = 家格ステータス
+signup.field_relationship_status_values.1 = 未婚
+signup.field_relationship_status_values.2 = 既婚
+signup.field_relationship_status_values.3 = 愛人募集中
+signup.field_relationship_status_values.4 = 離婚
+signup.field_relationship_status_values.5 = 寡男 / 寡婦
+signup.field_birth_date = 誕生日
+signup.btn_signup = 登録
+signup.success_message_active_member = ありがとう！これで、%1%　コミュニティの活発なユーザです。
+signup.success_message_premium_member = ありがとう！これで、我々のサイトのプレミアムユーザです。
+signup.success_message_not_confirmed_member = ありがとう！あなたは我々のサイトの活発なメンバーであるために約一歩です。確認リンクを含むメッセージは、メールアドレスに送信されました。アカウントを有効にするために登録を確認してください。メッセージが届いていない場合、連絡してください。
+
+login.title = ログイン
+login.field_username = ユーザー名
+login.field_username_hint = ログイン入力してください
+login.field_password = パスワード
+login.field_remember_me = 私を覚えてください
+login.btn_log_in = ログイン
+login.link_join_now = まだメンバーじゃありませんの？今すぐ無料でサインアップ！
+login.link_reset_password = パスワードをお忘れですか？
+login.link_resend_confirmation = 確認メールが届いていないせんか？
+login.error_message_only_for_members = このアクションがユーザのみ使用可能ですので、ログインするか、アカウントを作成してください。
+
+reset_password.title = パスワードを再設定する
+reset_password.field_email = メール
+reset_password.field_email_hint = アカウントの設定で使用されるメールアドレスを入力してください
+reset_password.btn_reset_password = リセット
+reset_password.success_message = ありがとう！新しい生成されたパスワードは、お使いのメールアドレスに送信されました。メッセージ内容指導通りして下さい。メッセージが届いていない場合、連絡してください。
+
+resend_confirmation.title = メールでプロファイルをアクティベーションする
+resend_confirmation.field_email = メール
+resend_confirmation.field_email_hint = アカウントの設定で使用されるメールアドレスを入力してください
+resend_confirmation.btn_resend_confirmation = 再通信
+resend_confirmation.success_message = 確認リンクを含むメッセージは、メールアドレスに送信されました。アカウントを有効にするために登録を確認してください。メッセージが届いていない場合、連絡してください。
+
+upgrade.title = プレミアムアクセスパッケージを選択
+upgrade.success_message_active_member = ありがとう！お支払いは正常に処理されています。
+upgrade.success_message_premium_member = ありがとう！お支払いは、正常に処理されています。これで、我々のサイトのプレミアムメンバーです。
+upgrade.btn_purchase = 購入
+
+feedback.title = 連絡先情報
+feedback.field_message = あなたのメッセージ
+feedback.field_message_hint = 私たちのウェブサイトについての感想、バグ報告、新しい機能を提案してください
+feedback.field_email = メール
+feedback.field_email_hint_optional = 我々から返事希望場合、メールを入力して下さい
+feedback.field_email_hint_required = メールを入力して下さい
+feedback.field_custom1 = 追フィールド 1
+feedback.field_custom1_hint = ヒント
+feedback.field_custom2 = 追フィールド 2
+feedback.field_custom2_hint = ヒント
+feedback.field_custom3 = 追フィールド 3
+feedback.field_custom3_hint = ヒント
+feedback.field_custom4 = 追フィールド 4
+feedback.field_custom4_hint = ヒント
+feedback.field_custom5 = 追フィールド 5
+feedback.field_custom5_hint = ヒント
+feedback.btn_send = 通信
+feedback.success_message = ありがとう！私たちはあなたのフィードバックを感謝し、すぐに対応させていただきます。
+
+edit_playlist.title_create_playlist = 新しいプレイリスト
+edit_playlist.title_edit_playlist = プレイリスト編集
+edit_playlist.field_title = 名前
+edit_playlist.field_description = 解説
+edit_playlist.field_category = ジャンル
+edit_playlist.field_categories = ジャンル
+edit_playlist.field_categories_hint = %1%のジャンル数を超えない数を選択してください
+edit_playlist.field_tags = タグ
+edit_playlist.field_tags_hint = タグがあるべきではカンマで区切られる
+edit_playlist.field_is_private = 可視性
+edit_playlist.field_is_private_values.0 = 公開のというのは他の人見ることが出来ます
+edit_playlist.field_is_private_values.1 = 非公開のというのはあなたしか見ることが出来ません
+edit_playlist.btn_create_playlist = 作り出し
+edit_playlist.btn_edit_playlist = セーブ
+edit_playlist.success_message = %1%　プレイリストが編集されました。
+edit_playlist.success_message_create = %1%　プレイリストが作り出しました。
+
+select_playlist.title = プレイリストを選択
+select_playlist.label_new_playlist = 新しいプレイリスト...
+select_playlist.label_private = 非公開の
+select_playlist.label_public = 公開の
+select_playlist.label_videos = %1%件のビデオ
+select_playlist.btn_select = 選択
+
+edit_channel.title_create_channel = 新しいチャネル
+edit_channel.title_edit_channel = チャネル編集
+edit_channel.field_title = 名前
+edit_channel.field_description = 解説
+edit_channel.field_cover1_front = スナップショット 1
+edit_channel.field_cover1_front_hint = リスト用最小　%1%
+edit_channel.field_cover2_front = スナップショット 2
+edit_channel.field_cover2_front_hint = ページ用最小　%1%
+edit_channel.field_category = ジャンル
+edit_channel.field_categories = ジャンル
+edit_channel.field_categories_hint = %1%のジャンル数を超えない数を選択してください
+edit_channel.field_tags = タグ
+edit_channel.field_tags_hint = タグがあるべきではカンマで区切られる
+edit_channel.field_website = チャネルページ
+edit_channel.field_website_hint = チャネルページのリンク
+edit_channel.field_is_video_upload_allowed = のチャンネルにビデオを追加できる人
+edit_channel.field_is_video_upload_allowed_values.0 = 誰も
+edit_channel.field_is_video_upload_allowed_values.1 = 友達のみ
+edit_channel.field_is_video_upload_allowed_values.2 = あなたのみ
+edit_channel.btn_create_channel = 作り出し
+edit_channel.btn_edit_channel = セーブ
+edit_channel.success_message = %1%　チャンネルが編集されました。
+edit_channel.success_message_create = %1%　チャンネルが作り出しました。
+
+edit_profile.title_edit_profile = プロファイル編集
+edit_profile.title_edit_password = パスワード変更
+edit_profile.title_edit_email = メール変更
+edit_profile.sub_title_display = プロフィールの表示
+edit_profile.sub_title_more = あなたに関する詳細
+edit_profile.field_old_password = 現在のパスワード
+edit_profile.field_old_email = 現在のメール
+edit_profile.field_email = 新しいメール
+edit_profile.field_password = 新しいパスワード
+edit_profile.field_password_hint = 少なくとも5文字下さい
+edit_profile.field_password2 = 新しいパスワードの確認
+edit_profile.field_password2_hint = パスワードを再入力
+edit_profile.field_display_name = ニックネーム
+edit_profile.field_display_name_hint = 他の人が自分の名前が表示されます
+edit_profile.field_avatar = 写真
+edit_profile.field_avatar_hint = 最小　%1%
+edit_profile.field_country = 国
+edit_profile.field_city = 都市
+edit_profile.field_gender = 年齢
+edit_profile.field_gender_values.1 = 男性
+edit_profile.field_gender_values.2 = 女性
+edit_profile.field_relationship_status = 家格ステータス
+edit_profile.field_relationship_status_values.1 = 未婚
+edit_profile.field_relationship_status_values.2 = 既婚
+edit_profile.field_relationship_status_values.3 = 愛人募集中
+edit_profile.field_relationship_status_values.4 = 離婚
+edit_profile.field_relationship_status_values.5 = 寡男 / 寡婦
+edit_profile.field_orientation = 方向性
+edit_profile.field_orientation_values.1 = 自信無し
+edit_profile.field_orientation_values.2 = ストレート
+edit_profile.field_orientation_values.3 = オカマ
+edit_profile.field_orientation_values.4 = レズ
+edit_profile.field_orientation_values.5 = 両性愛
+edit_profile.field_birth_date = 参加しました
+edit_profile.field_about_me = 自分について
+edit_profile.btn_change = 変更
+edit_profile.success_message_changed_profile = あなたの個人情報が変更されました。
+edit_profile.success_message_changed_password = あなたのパスワードは変更されました。
+edit_profile.success_message_changed_email = あなたのメールアドレスが変更されました。
+edit_profile.success_message_changed_email_confirm = 確認リンクを含むメッセージは、メールアドレスに送信されました。メールの変更を確認してください。メッセージが届いていない場合、連絡してください。
+
+delete_profile.title = プロファイルの削除要求
+delete_profile.field_reason = 理由
+delete_profile.field_reason_hint = プロファイルを削除したい理由書いてください
+delete_profile.btn_request = 要求通信
+delete_profile.success_message_submitted_request = プロファイル削除リクエストが送信されました。あなたのプロファイルは管理者が手動で削除されますのでご注意ください。
+
+email_links.title_confirm_signup = アカウント確認
+email_links.title_confirm_reset_password = パスワードリセットの確認
+email_links.title_confirm_unblock = アカウントのブロックを解除アカウント
+email_links.title_confirm_change_email = メール変更の確認
+email_links.message_confirm_signup_successful = ありがとう！これで、我々のサイトの活発ユーザです。
+email_links.message_confirm_reset_password_successful = ありがとう！あなたのパスワード変更が出来ました。これで新しいパスワード使用が出来ます。
+email_links.message_confirm_unblock_successful = ありがとう！あなたのアカウントがブロック解除されました。
+email_links.message_confirm_email_change_successful = ありがとう！あなたのメールアドレスが変更されました。
+email_links.message_confirm_error = あなたが使用しているリンクが無効であるように見えます。サポートに連絡してください。
+
+billing_links.title_payment_successful = 支払い完了
+billing_links.title_payment_failed = 支払い出来なかった
+billing_links.message_payment_successful = ありがとう！お支払いは正常に処理されています。
+billing_links.message_payment_failed = 残念ながら、我々の支払プロセッサは、お支払いを受け入れることができませんでした。サポートに連絡してください。
+
+edit_video.title_upload_step1 = <a href="%VIDEOS%">私のビデオ</a> / ビデオのアップロード
+edit_video.title_upload_channel_step1 = <a href="%CHANNEL%">%1%</a> / ビデオのアップロード
+edit_video.title_edit = <a href="%VIDEOS%">私のビデオ</a> / ビデオの編集 - <a href="%VIDEO%">%1%</a>
+edit_video.sub_title_upload = ビデオのアップロード
+edit_video.sub_title_info = ビデオ解説
+edit_video.sub_title_screenshots = ビデオのスナップショット
+edit_video.sub_title_preview = ビデオプレビュー
+edit_video.sub_title_rules = アップロードルール
+edit_video.field_upload_option_file = ローカルディスクからファイルをアップロード
+edit_video.field_upload_option_file_hint = ファイルを選択又は移動する
+edit_video.field_upload_option_url = インターネットページからファイルをアップロード
+edit_video.field_upload_option_url_hint = ここでは、ビデオファイルのインターネットページを指定します
+edit_video.field_upload_option_embed = 別のサイトから動画のコードを入力ください
+edit_video.field_embed_code = Embed　埋め込みコード
+edit_video.field_embed_code_hint = ビデオのiframeコードを明示ください
+edit_video.field_embed_duration = 期間
+edit_video.field_embed_duration_hint = 期間を秒単位または分：秒及び時間：分：秒のフォーマットで指定してください
+edit_video.field_embed_screenshot = スクリーンショット
+edit_video.field_embed_screenshot_hint = JPG、最小サイズ　%1%
+edit_video.field_file_info = %1%、%2%、%3%
+edit_video.field_title = タイトル
+edit_video.field_description = 解説
+edit_video.field_category = ジャンル
+edit_video.field_categories = ジャンル
+edit_video.field_categories_hint = %1%のジャンルを超えない数を選択してください
+edit_video.field_tags = タグ
+edit_video.field_tags_hint = タグがあるべきではカンマで区切られる
+edit_video.field_models = モデル
+edit_video.field_models_hint = このビデオのモデルを選択下さい
+edit_video.field_sponsor = ・・・によって後援
+edit_video.field_channel = チャネル
+edit_video.field_screenshot = メインのスクリーンショットを変更
+edit_video.field_screenshot_hint = JPG、最小　%1%
+edit_video.field_is_private = 可視性
+edit_video.field_is_private_values.0 = 公開のというのは他の人見ることが出来ます
+edit_video.field_is_private_values.1 = 非公開のというのはあなたしか見ることが出来ません
+edit_video.field.upload_rules.1 = あなたが作成し、使用を許可されているビデオだけをアップロードしてください。
+edit_video.field.upload_rules.2 = すべてのビデオは、予告なしにサイト管理者による除去の対象となります。
+edit_video.label_disabled = 非アクティブ
+edit_video.label_main = メイン
+edit_video.btn_continue = 持続する  >>
+edit_video.btn_upload = アップロード
+edit_video.btn_edit = セーブ
+edit_video.success_message_upload = ありがとう！ビデオが正常に作成されました。それが処理するので少し時間がかかります。
+edit_video.success_message_edit = ビデオデータは変更されています。
+
+edit_album.title_upload_step1 = <a href="%ALBUMS%">私のアルバム</a> / 写真アップロード
+edit_album.title_edit = <a href="%ALBUMS%">私のアルバム</a> / アルバムの編集 - <a href="%ALBUM%">%1%</a>
+edit_album.sub_title_upload = ファイルのアップロード
+edit_album.sub_title_info = アルバム情報
+edit_album.sub_title_images = アルバムの写真
+edit_album.sub_title_preview = アルバムのプレビュー
+edit_album.sub_title_rules = アップロードルール
+edit_album.field_file_info = %1%ファイル数、%2%、%3%ファイル数スキップ
+edit_album.field_file_info2 = %1%ファイル数、%2%
+edit_album.field_upload_files = ローカルディスクからファイルをアップロード
+edit_album.field_upload_files_hint = ファイルを選択又は移動する、最小サイズ　%1%
+edit_album.field_title = タイトル
+edit_album.field_description = 解説
+edit_album.field_category = ジャンル
+edit_album.field_categories = ジャンル
+edit_album.field_categories_hint = %1%のジャンルを超えない数を選択してください
+edit_album.field_tags = タグ
+edit_album.field_tags_hint = タグがあるべきではカンマで区切られる
+edit_album.field_models = モデル
+edit_album.field_models_hint = このアルバムのモデルを選択下さい
+edit_album.field_sponsor = ・・・によって後援
+edit_album.field_is_private = 可視性
+edit_album.field_is_private_values.0 = 公開のというのは他の人見ることが出来ます
+edit_album.field_is_private_values.1 = 非公開のというのはこのサイト登録されたユーザが見ることが出来ません
+edit_album.field.upload_rules.1 = あなたが作成し、使用を許可されている写真だけをアップロードしてください。
+edit_album.field.upload_rules.2 = すべての写真は、予告なしにサイト管理者による除去の対象となります。
+edit_album.label_disabled = 非アクティブ
+edit_album.label_delete = 削除
+edit_album.label_main = メイン
+edit_album.label_no_image = 新しい写真を処理中...
+edit_album.btn_continue = 持続する  >>
+edit_album.btn_upload = アップロード
+edit_album.btn_edit = セーブ
+edit_album.success_message_upload = りがとう！アルバムが正常に作成されました。それが処理するので少し時間がかかります。
+edit_album.success_message_edit = アルバムデータは変更されています。それが処理されるようにするために写真を持つ任意の操作はある程度の時間がかかりますのでご了承ください。
+edit_album.success_message_processing_new_photos = 処理中に　%1%枚の新写真　がある.
+
+# ======================================================================================================================
+# Error messages
+# ======================================================================================================================
+
+validation.common.not_logged_in = このアクションがユーザのみ使用可能ですので、ログインするか、アカウントを作成してください。
+validation.common.invalid_params = 予期しないエラーが発生しました。サポートに連絡してください。
+validation.common.unknown_error = 予期しないエラー　(%1%)　が発生しました。サポートに連絡してください。
+validation.common.required = フィールドは必須項目です
+validation.common.email_invalid = 入力されたメールは有効ではありません
+validation.common.code_invalid = 入力されたコードが有効でない、もう一度試してください
+validation.common.access_code_invalid = 入力されたアクセスコードは無効です
+validation.common.comment_minimum = コメントは、少なくとも　%1%　の文字でなければなりません
+validation.common.playlist_locked = このプレイリストは、サイトの管理によって編集からロックされています。
+validation.common.video_locked = このビデオはサイトの管理によって編集からロックされています。
+validation.common.video_screenshots_locked = このビデオのスクリーンショットはサイトの管理による編集がロックされています。
+validation.common.album_locked = このアルバムはサイトの管理によって編集からロックされています。
+validation.common.album_images_locked = このアルバムの写真はサイト管理によって編集からロックされています。
+validation.common.dvd_locked = このチャネルはサイトの管理によって編集からロックされています。
+validation.common.title_minimum = タイトルは、少なくとも　%1%　の文字が含む必要があります
+validation.common.category_ids_maximum = あなたは最大　%1%　のジャンルを選択することができます
+validation.common.tokens_required_integer = 整数を入力する必要があります
+validation.common.flagging_not_enough_tokens = あなたはこのフラグに投票するため十分なトーケン･コインを持っていません。
+validation.common.message_not_enough_tokens = あなたは内部メッセージを送信するため十分なトーケン･コインを持っていません。
+
+validation.signup.username_minimum = ユーザー名は少なくとも　%1%　の文字が含む必要があります
+validation.signup.username_characters = 以下のシンボルが使用可能：0-9、A-Z、a-z、'_'、'-'、'@'　と　'.'
+validation.signup.username_exists = このようなユーザ名がすでに登録されている
+validation.signup.pass_minimum = パスワードは少なくとも　%1%　の文字が含む必要があります
+validation.signup.pass2_invalid = パスワードが一致していません
+validation.signup.email_exists = このような電子メールはすでに登録されている
+validation.signup.email_blocked = 申し訳ありませんが、電子メールがブロックされています
+validation.signup.email_doesnt_exist = このような電子メールとはユーザーのデータベースに存在しない、再試行するか、サポートまでご連絡ください
+validation.signup.email_already_confirmed = このアカウントはすでに確認されています
+validation.signup.display_name_minimum = ニックネームは少なくとも　%1%　の文字が含まれている必要があります
+validation.signup.display_name_exists = このようなニックネームがすでに登録されている
+validation.signup.birth_date_invalid = すべてのフィールドを選択する必要があります
+validation.signup.birth_date_min_age = You must be at least %1% years old
+validation.signup.avatar_invalid_format = 画像ファイルのみが使用ができます
+validation.signup.avatar_invalid_size = 画像サイズは　%1%　以上でなければなりません
+validation.signup.cover_invalid_format = 画像ファイルのみが使用ができます
+validation.signup.cover_invalid_size = 画像サイズは　%1%　以上でなければなりません
+validation.signup.payment_option_required = あなたは、メンバーシップのタイプを選択する必要があります
+validation.signup.ip_blocked = 申し訳ありませんが、あなたのIPがブロックされています
+
+validation.logon.please_wait = 再試行する前に数分間お待ちください。
+validation.logon.not_confirmed = あなたのアカウントはまだ活性化されていません。確認リンクを含むメッセージは、メールアドレスに送信されました。アカウントを有効にするために、あなたの登録を確認してください。あなたは電子メールメッセージを受信に問題がある場合は、サポートにお問い合わせください。
+validation.logon.invalid_login = ユーザー名かパスワードが無効。ユーザー名とパスワードは大文字と小文字が区別されます。
+validation.logon.disabled_login = あなたのアカウントが無効になっています。この問題を解決するために、サポートにご連絡ください。
+validation.logon.tempbanned_login = アカウントが異なる人で使用して、疑いで禁止されています。確認リンクを含むメッセージは、お使いのメールアドレスに送信されました。アカウントまたは連絡先のサポートのブロックを解除するための確認のリンクをご利用ください。
+validation.logon.banned_login = アカウントが異なる人で使用し、疑いで禁止されています。この問題を解決するために、サポートにご連絡ください。
+
+validation.video_view.ip_already_voted = あなたは既にこのビデオに投票しています。
+validation.video_view.not_enough_tokens = あなたはこのビデオを購入するのに十分なトーケン･コインを持っていません。
+validation.album_view.ip_already_voted = あなたは既にこのアルバムのために投票しました。
+validation.album_view.not_enough_tokens = あなたはこのアルバムを購入するのに十分なトーケン･コインを持っていません。
+
+validation.member_profile_edit.old_pass_invalid = パスワードが有効ではありません
+validation.member_profile_edit.pass_minimum = パスワードは少なくとも　%1%　の文字が含まれている必要があります
+validation.member_profile_edit.pass_blocked = このパスワードはブロックされ、別のパスワードを選択してください
+validation.member_profile_edit.pass2_invalid = パスワードが一致していません
+validation.member_profile_edit.email_exists = このような電子メールはすでに登録されている
+validation.member_profile_edit.email_not_changed = あなたが現在使用されているのと同じ電子メールを入力が出来ません
+validation.member_profile_edit.display_name_minimum = ニックネームは、少なくとも　%1%　の文字が含まれている必要があります
+validation.member_profile_edit.display_name_exists = このようなニックネームがすでに登録されている
+validation.member_profile_edit.birth_date_invalid = すべてのフィールドを選択する必要があります
+validation.member_profile_edit.birth_date_min_age = You must be at least %1% years old
+validation.member_profile_edit.avatar_invalid_format = 画像ファイルのみが使用ができます
+validation.member_profile_edit.avatar_invalid_size = 画像サイズは　%1%　以上でなければなりません
+validation.member_profile_edit.cover_invalid_format = 画像ファイルのみが使用ができます
+validation.member_profile_edit.cover_invalid_size = 画像サイズは　%1%　以上でなければなりません
+
+validation.playlist_edit.title_exists = あなたはすでに同じタイトルのプレイリストを持っています
+
+validation.dvd_edit.title_exists = 同じタイトルのチャンネルがすでに存在しています
+validation.dvd_edit.cover1_front_invalid_format = 画像ファイルのみが使用ができます
+validation.dvd_edit.cover1_front_invalid_size = 画像サイズは　%1%　以上でなければなりません
+validation.dvd_edit.cover2_front_invalid_format = 画像ファイルのみが使用ができます
+validation.dvd_edit.cover2_front_invalid_size = 画像サイズは　%1%　以上でなければなりません
+
+validation.video_edit.upload_forbidden = 申し訳ありませんが、あなたのIPまたはアカウントが新しい動画をアップロードするのがブロックされています。
+validation.video_edit.invalid_file_key = アップロードされたファイルはもう存在しません、新しいファイルをアップロードしてください。
+validation.video_edit.content_filesize_limit = 許可されたよりもファイルサイズが大きくなります
+validation.video_edit.content_invalid_format = アップロードされたファイルのフォーマットがサポートされていません。私たちは、これらのフォーマットのファイルをサポート：　%1%
+validation.video_edit.content_duration_minimum = ビデオは、最小　%1%　秒でなければなりません
+validation.video_edit.content_duration_maximum = ビデオは、　%1%　秒以下にする必要があり
+validation.video_edit.content_duplicate = ビデオファイルは既にアップロードされている
+validation.video_edit.url_filesize_limit = 許可されたよりもファイルサイズが大きくなります
+validation.video_edit.url_invalid = 指定されたURLは機能していないファイルまたはビデオファイルをアップロードが出来ません。
+validation.video_edit.url_invalid_format = アップロードされたファイルのフォーマットがサポートされていません。私たちは、これらのフォーマットのファイルをサポート：　%1%
+validation.video_edit.url_duration_minimum = ビデオは、最小　%1%　秒でなければなりません
+validation.video_edit.url_duration_maximum = ビデオは、%1%　秒以下にする必要があり
+validation.video_edit.url_duplicate = ビデオファイルは既にアップロードされている
+validation.video_edit.embed_invalid = 指摘されたコードは有効なembed埋め込みコードではありません
+validation.video_edit.embed_domain_forbidden = サイト　%1%　からのembed埋め込みコードが許可されていません
+validation.video_edit.embed_duplicate = このビデオでは、我々のサイトに追加されてあります
+validation.video_edit.duration_invalid = 指摘された期間の形式が正常ではありません
+validation.video_edit.dvd_id_forbidden = あなたはこのチャンネルにアップロードする権限がありません
+validation.video_edit.screenshot_invalid_format = JPGのみ画像がサポートされています
+validation.video_edit.screenshot_invalid_size = スクリーンショットのサイズが小さすぎると、%1%　の許容最小値であります
+
+validation.album_edit.upload_forbidden = 申し訳ありませんが、あなたのIPまたはアカウントが新しい写真をアップロードするブロックされています。
+validation.album_edit.invalid_files_key = アップロードされた写真はもう存在しません、新しいファイルをアップロードしてください。
+validation.album_edit.content_filesize_limit = 許可されたよりも写真サイズが大きくなります
+validation.album_edit.content_images_empty = アップロードされたファイルはJPG画像ではないか、そのサイズが小さすぎる、%1%　は許容最小です
+validation.album_edit.content_images_minimum = 最小　%1%　写真は、アルバムを作成するために必要とされます
+
+validation.list_videos.delete_forbidden = あなたのビデオを削除するには、サポートに連絡してください。
+validation.list_albums.delete_forbidden = あなたのアルバムを削除するには、サポートに連絡してください。
+validation.list_dvds.delete_forbidden = あなたのチャネルを削除するには、サポートに連絡してください。
+
+# ======================================================================================================================
+# Custom texts added by user
+# ======================================================================================================================
+header.primary_menu_videos = ビデオ
+header.primary_menu_latest = 最新ビデオ
+header.primary_menu_top_rated = ベストビデオ
+header.primary_menu_most_popular = 人気のビデオ
+header.primary_menu_categories = てのカテゴリー
+header.primary_menu_models = ポルノスター
+header.primary_menu_sponsors = ポルノサイト
+videos.list_label_full = フルビデオ
+videos.load_more = その他のビデオ
+categories.list_title_top_categories_sidebar = トップカテゴリー
+models.list_title_top_models_sidebar = 人気のポルノスター
+sponsors.list_title_top_sponsors_sidebar = 人気のサイト
+search_box.search_hint = 検索
+search_box.search_action = 検索
+search_suggestions.similar_models = ポルノスター
+search_suggestions.similar_categories = てのカテゴリー
+search_suggestions.similar_sponsors = ポルノサイト
+btn.view_all = すべて表示
+lang.country.pt = Português
+lang.country.br = Português (BR)
+lang.country.en = English
+lang.country.bi = Bahasa Indonesia
+lang.country.ms = Bahasa Melayu
+lang.country.cs = Čeština
+lang.country.nl = Nederlands
+lang.country.ro = Română
+lang.country.sv = Svenska
+lang.country.vi = Tiếng Việt
+lang.country.hi = हिन्दी
+lang.country.th = ภาษาไทย
+lang.country.ko = 한국어
+lang.country.uk = Українська
+lang.country.ja = 日本語
+lang.country.zh = 中文
+lang.country.es = Español
+lang.country.it = Italiano
+lang.country.fr = Français
+lang.country.de = Deutsch
+lang.country.ru = Русский
+videos.list_title_by_sorting.post_date = 新しいポルノビデオ
+sponsors.list_title_index = トレンドのポルノサイト
+categories.list_title_index = トップカテゴリー
+models.list_title_index = トレンドのポルノスター
+footer.primary_menu_terms = 利用規約
+footer.primary_menu_privacy = 個人情報保護方針
+footer.primary_menu_dmca = DCMA
+footer.primary_menu_2257 = 18 USG 2257
+footer.primary_menu_support = お問い合わせ
+pagination.last_page = 最後のページ
+pagination.first_page = 一ページ
+btn.see_all = 続きを見る
+models.list_label_no_image = 絵がありません
+search.related_search_title_default = トレンド検索リクエスト
+videos.video_details_label_sponsor = チャネル
+videos.video_details_label_categories = てのカテゴリー
+videos.video_details_label_models = ポルノスター
+videos.video_details_label_added_by = ビデオ提出者
+videos.video_details_label_download = ダウンロード
+common_list.load_more_related = もっと関連動画を表示
+common_list.load_more_related_m = もっと見せる
+categories.list_title_by_sorting.title = アルファベット順に分類されたカテゴリ
+list_sorting_btn_filters = フィルター
+list_sorting_text_sort = 並び替え
+models.list_sorting.title = アルファベット順
+models.list_sorting.total_videos = 動画の総数
+models.list_title_by_sorting.model_viewed = 最も視聴されたポルノスター
+models.list_title_by_sorting.avg_videos_popularity = 最も視聴されたポルノスター
+models.list_title_by_sorting.total_videos = 最も多くのビデオを持つポルノスター
+models.list_title_by_section_sorting.total_videos = 最も多くのビデオを持つポルノスター
+models.list_title_by_sorting.title = アルファベット順にソートされたポルノスター
+models.list_title_by_section_sorting.title = アルファベット順にソートされたポルノスター
+cookies.banner.text = 当社はCookieを使用しています。詳細については、Cookieポリシーをご覧ください。
+cookies.banner.btn = もっと詳しく知る
+list_404_tex = 見つかりません！
+list_404_btn = ホームページ
+videos.list_title_by_search.relevance = %1%
+videos.list_title_by_search.post_date = %1%無料ポルノ映画 - 新しいビデオ
+videos.list_title_by_search.rating = %1%無料ポルノ映画 - 評価の高い動画
+videos.list_title_by_search.video_viewed = %1%無料ポルノ映画 - 人気の動画
+videos.list_sorting.relevance = 最適な
+videos.list_sorting.post_date = 最新
+videos.list_sorting.rating = 一番
+videos.list_sorting.video_viewed = 最も人気のある
+sponsors.list_title_by_sorting.rating = 評価の高いサイト
+sponsors.list_title_by_sorting.title = アルファベット順 Z ～ A
+sponsors.list_title_by_sorting.title2 = アルファベット順 A ～ Z
+sponsors.list_title_by_sorting.last_content_date = 最新のアップデート
+sponsors.list_title_by_sorting.total_videos = 最も多くの動画があるサイト
+sponsors.list_sorting.avg_videos_rating = 一番
+sponsors.list_sorting.last_content_date = 更新日
+sponsors.list_sorting.title = アルファベット順 Z ～ A
+sponsors.list_sorting.title2 = アルファベット順 A ～ Z
+sponsors.list_sorting.total_videos = たくさんのビデオ
+videos.list_title_by_sponsor.post_date = %1% の新しいビデオ
+videos.list_title_by_sponsor.rating = %1% の高評価ビデオ
+videos.list_title_by_sponsor.video_viewed = %1% で最も視聴されたビデオ
+videos.list_title_by_model.post_date = %1%ズの新しいビデオ
+videos.list_title_by_model.rating = %1%ズの高評価ビデオ
+videos.list_title_by_model.video_viewed = %1%ズの最も視聴されたビデオ
+sponsors.list_cs.all_videos = %1%件のビデオをすべて見る
+html.seo_title = 無料ポルノ映画。プレミアムポルノを無料で視聴！
+videos.list_sorting_post_date_all = ずっと
+videos.list_sorting_post_date.3 = 過去 3 日間
+videos.list_sorting_post_date.7 = 今週
+videos.list_sorting_post_date.30 = 今月
+videos.list_sorting_post_date.90 = 過去 3 か月
+videos.list_sorting_post_date.180 = 過去6ヶ月
+models.gender_female = 女性
+models.gender_male = 男
+memberzone.search_members_label_gender = 性別
+models.info_line1 = 国
+models.alphabet_all = 全ての国々
+models.list_sorting.model_viewed = 人気のビデオ
+models.list_sorting.rating = ベストビデオ
+videos.video_details_label_views = ビュー
+advertisement.text_after_player = 広告
+advertisement.text_right_player = 広告
+header.primary_menu_upload = アップロード
+videos.list_title_watched_right_now = 無料ポルノ映画
+videos.list_title_by_category.post_date = %1%無料ポルノ映画 - 新しいビデオ
+videos.list_title_by_category.video_viewed = %1%無料ポルノ映画 - 人気の動画
+videos.list_title_by_category.rating = %1%無料ポルノ映画 - 評価の高い動画
+html.seo_text = WOW.XXX は、最高のプレミアム ポルノ サイトの無料ポルノ動画を視聴するのに最適な場所です。 Brazzers、Blacked、Team Skeet、MYLF、Bangbros、Adult Time などのサイトから無料のフルレングスのポルノをお楽しみください。すべてのビデオは可能な限り最高の解像度で利用できます。より多くのアップデートを、より少ない広告で。 「The One」ポルノ サイトを見つけました!
+videos.list_sorting_period.rating = オールタイム
+videos.list_sorting_period.rating_month = 今月
+videos.list_sorting_period.rating_week = 今週
+videos.list_sorting_period.rating_today = 今日
+videos.list_sorting_period.video_viewed = オールタイム
+videos.list_sorting_period.video_viewed_month = 今月
+videos.list_sorting_period.video_viewed_week = 今週
+videos.list_sorting_period.video_viewed_today = 今日
+search_filtering.search_options_categories = てのカテゴリー
+models.list_sorting.avg_videos_popularity = 人気のビデオ
+models.list_sorting.avg_videos_rating = ベストビデオ
+html.latest_videos_title_3 = 過去 3 日間の新しいビデオ - 無料ポルノ映画 - WOW.XXX
+html.latest_videos_title_7 = 今週の新しいビデオ - 無料ポルノ映画 - WOW.XXX
+html.latest_videos_title_30 = 今月の新しいビデオ - 無料ポルノ映画 - WOW.XXX
+html.latest_videos_title_90 = 過去 3 か月間の新しいビデオ - 無料ポルノ映画 - WOW.XXX
+html.latest_videos_title_180 = 過去 6 か月間の新しいビデオ - 無料ポルノ映画 - WOW.XXX
+html.top_rated_videos_title.rating = トップ評価のビデオ - 無料ポルノ映画 - WOW.XXX
+html.top_rated_videos_title.rating_month = 今月のビデオ - 無料ポルノ映画 - WOW.XXX
+html.top_rated_videos_title.rating_week = 今週のビデオ - 無料ポルノ映画 - WOW.XXX
+html.top_rated_videos_title.rating_today = 今日の ビデオ - 無料ポルノ映画 - WOW.XXX
+html.most_popular_videos_title.video_viewed = トレンド動画。 無料ポルノ映画 - 全長! - WOW.XXX
+html.most_popular_videos_title.video_viewed_month = 今月のトレンド。 無料ポルノ映画 - 全長! - WOW.XXX
+html.most_popular_videos_title.video_viewed_week = 今週のトレンド。 無料ポルノ映画 - 全長! - WOW.XXX
+html.most_popular_videos_title.video_viewed_today = 今日のトレンド動画。 無料ポルノ映画 - 全長! - WOW.XXX
+html.search_title_sort.post_date = %1% - 無料ポルノ映画 - 新しい - WOW.XXX
+html.search_title_sort.video_viewed = トレンド - %1% - 無料ポルノ映画 - WOW.XXX
+html.search_title_sort.rating = トップ評価 - %1% - 無料ポルノ映画 - WOW.XXX
+html.videos_by_category_title.ctr = %1% - 無料ポルノ映画 - WOW.XXX
+html.models_videos_title.avg_videos_popularity = トレンドのポルノスター 無料ポルノ映画 - 全長! - WOW.XXX
+html.models_videos_country_title.avg_videos_popularity = トレンドのポルノスター %1% 無料ポルノ映画 - フルレングス! - WOW.XXX
+html.models_videos_title.avg_videos_rating = トップ評価のポルノスター 無料ポルノ映画 - 全長! - WOW.XXX
+html.models_videos_country_title.avg_videos_rating = トップ評価のポルノスター %1%。 無料ポルノ映画 - WOW.XXX
+html.models_videos_title.title = A ～ Z のポルノスター 無料ポルノ映画 - WOW.XXX
+html.models_videos_country_title.title = A ～ Z のポルノスター %1%。無料ポルノ映画 - WOW.XXX
+html.models_videos_title.total_videos = 人気のポルノスター  無料ポルノ映画 - 全長! 😜 - WOW.XXX
+html.models_videos_country_title.total_videos = 人気のポルノスター %1%。無料ポルノ映画 - WOW.XXX
+html.videos_by_model_title.post_date = %1% - 無料ポルノ映画 - WOW.XXX
+html.videos_by_model_title.rating = %1% - 無料ポルノ映画 - フルレングス! - WOW.XXX
+html.videos_by_model_title.video_viewed = %1% - 無料ポルノ映画 - フルレングス! - WOW.XXX
+html.sponsors_videos_title2 = トレンドのスタジオ。 無料ポルノ映画 - 全長! - WOW.XXX
+html.sponsors_videos_title3.az = A-Zポルノスタジオ。 無料ポルノ映画 - WOW.XXX
+html.sponsors_videos_title3.za = Z-Aポルノスタジオ。 無料ポルノ映画 - WOW.XXX
+html.sponsors_videos_title.last_content_date = 最近更新されたポルノスタジオ。 無料ポルノ映画 - WOW.XXX
+html.sponsors_videos_title.total_videos = 最大のポルノスタジオ。 無料ポルノ映画 - WOW.XXX
+html.videos_by_sponsor_title.post_date = %1% - 無料ポルノ映画 - WOW.XXX
+html.videos_by_sponsor_title.video_viewed = トレンド - %1% - 無料ポルノ映画 - フルレングス! - WOW.XXX
+html.videos_by_sponsor_title.rating = 最高 - %1% - 無料ポルノ映画 - WOW.XXX
+html.static_html_title.privacy = プライバシーポリシー - WOW.XXX
+html.static_html_title.support = サポート問い合わせ先 - WOW.XXX
+html.videos_by_model_category_title.post_date = 無料 %1% %2% ポルノビデオ - フルレングス! - WOW.XXX
+html.videos_by_sponsor_groups_title.post_date = %1% 無料ポルノ映画 - WOW.XXX
+html.index_description = WOW.XXX - 最大のプレミアムポルノサイトからの無料ポルノ映画全編コレクションを毎日更新：MYLF、Brazzers、BLACKED、TeamSkeet など多数！
+html.latest_videos_description = 最大のプレミアムポルノサイトから、毎日更新される全編の無料ポルノ映画をご覧ください: MYLF、Brazzers、Blacked、Team Skeet など多数!
+html.latest_videos_description_3 = 最大のプレミアムポルノサイトから、毎日更新される全編の無料ポルノ映画をご覧ください: MYLF、Private、TUSHY、KINK、RK など多数!
+html.latest_videos_description_7 = 今週の最新情報！最大手のプレミアムポルノサイトから全編無料のポルノ映画を視聴：Brazzers、MYLF、Private、TUSHY、KINK、RKなど多数！
+html.latest_videos_description_30 = 今月の最新情報！最大手のプレミアムポルノサイトから全編無料のポルノ映画を視聴：Brazzers、MYLF、Private、TUSHY、KINK、RKなど多数！
+html.latest_videos_description_90 = 過去 3 か月間の最新情報! 最大のプレミアム ポルノ サイトから全編の無料ポルノ映画を視聴: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.latest_videos_description_180 = 過去 6 か月間の最新情報! 最大のプレミアム ポルノ サイトから全編の無料ポルノ映画を視聴: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.top_rated_videos_description.rating = 最高評価のポルノ映画！最大手のプレミアムポルノサイトから全編の無料セックスビデオを視聴：Brazzers、MYLF、Private、TUSHY、KINK、RKなど多数！
+html.top_rated_videos_description.rating_month = 今月のトップ評価ポルノ映画！最大手のプレミアムポルノサイトから全編の無料セックスビデオを視聴：Brazzers、MYLF、Private、TUSHY、KINK、RKなど多数！
+html.top_rated_videos_description.rating_week = 今週のトップ評価ポルノ映画！最大手のプレミアムポルノサイトから全編の無料セックスビデオを視聴：Brazzers、MYLF、Private、TUSHY、KINK、RKなど多数！
+html.top_rated_videos_description.rating_today = 今日のトップ評価ポルノ映画！最大のプレミアムポルノサイトから全編の無料セックスビデオをご覧ください：Brazzers、MYLF、Private、TUSHY、KINK、RKなど！
+html.most_popular_videos_description.video_viewed = 最も人気のあるポルノ映画 - 最大のプレミアムポルノサイトから全編の無料セックスビデオを視聴: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.most_popular_videos_description.video_viewed_today = 今日最も人気のあるポルノ映画 - 最大のプレミアムポルノサイトから全編の無料セックスビデオを視聴: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.most_popular_videos_description.video_viewed_week = 今週の最も人気のあるポルノ映画 - 最大のプレミアムポルノサイトから全編の無料セックスビデオを視聴: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.most_popular_videos_description.video_viewed_month = 今月の最も人気のあるポルノ映画 - 最大のプレミアムポルノサイトから全編の無料セックスビデオを視聴: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.search_description = 最大のプレミアムポルノサイトから全編無料の %1% ポルノ映画を視聴: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.categories_videos_description = 人気のポルノカテゴリーのリスト！最大手のプレミアムポルノサイトからセックスムービーを全編視聴：Brazzers、MYLF、Private、TUSHY、KINK、RKなど多数！
+html.videos_by_category_description.ctr = 最大のプレミアムポルノサイトから全編無料の %1% ポルノ映画を視聴: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.models_videos_description.avg_videos_popularity = 人気順に並べられた最もホットなポルノスターのリスト。最大のプレミアムポルノサイトからのフルレングスのセックスムービー：Brazzers、MYLF、Private、TUSHY、KINK、RKなど！
+html.models_videos_country_description.avg_videos_popularity = %1% の最もホットなポルノスターのリストを人気順に並べました。最大のプレミアム ポルノ サイトのフルレングスのセックス ムービー: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.models_videos_description.avg_videos_rating = 最もホットなポルノスターのリストをビデオ評価順に並べました。最大のプレミアムポルノサイトからのフルレングスのセックスムービー：Brazzers、MYLF、Private、TUSHY、KINK、RKなど！
+html.models_videos_country_description.avg_videos_rating = %1% の最もホットなポルノスターのリスト。ビデオ評価順に並べられています。最大手のプレミアム ポルノ サイトのフルレングスのセックス ムービー: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.models_videos_description.title = 最もホットなポルノスターのリストを A-Z 順に並べました。最大のプレミアム ポルノ サイトのフルレングスのセックス ムービー: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.models_videos_country_description.title =
+html.models_videos_description.total_videos = 最もホットなポルノスターのリストを動画数順に並べました。最大のプレミアムポルノサイトからのフルレングスのセックスムービー：Brazzers、MYLF、Private、TUSHY、KINK、RKなど多数！
+html.models_videos_country_description.total_videos = %1% の最もホットなポルノスターのリスト。動画数で並べ替え。最大手のプレミアム ポルノ サイトのフルレングスのセックス ムービー: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.videos_by_model_description.post_date =
+html.videos_by_model_description.rating = 動画評価順に並べられた %1% ポルノ映画のベスト コレクション。最大手のプレミアム ポルノ サイトからのフルレングスのセックス映画: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.videos_by_model_description.video_viewed = 人気順に並べられた %1% ポルノ映画のベストコレクション。最大手のプレミアムポルノサイトからのフルレングスのセックス映画: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.sponsors_videos_description2 = 最大手のプレミアムポルノサイトからのフルレングスのセックスムービー：Brazzers、MYLF、Private、TUSHY、KINK、RKなど多数！
+html.sponsors_videos_description3.az = 最大規模のプレミアムポルノサイトの A-Z リスト。全編のセックスムービーを視聴しましょう!
+html.sponsors_videos_description3.za = 最大規模のプレミアムポルノサイトのZ-Aリスト。全編セックスムービーを視聴しましょう！
+html.sponsors_videos_description.last_content_date = 最大手のプレミアムポルノサイトからのフルレングスのセックスムービーを日付順に並べました。フルレングスのセックスムービーをご覧ください!
+html.sponsors_videos_description.total_videos = 最大手のプレミアムポルノサイトからのフルレングスのセックスムービーを動画数順に並べています。フルレングスのセックスムービーをご覧ください!
+html.videos_by_sponsor_description.post_date = 完全版 %1% ポルノのコレクションが完成しました! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴しましょう!
+html.videos_by_sponsor_description.video_viewed = 人気順に並べられた、%1% の完全版ポルノのコレクション! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴しましょう!
+html.videos_by_sponsor_description.rating = 動画評価順に並べられた、%1% ポルノの完全版コレクション! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴!
+html.error_404_description = WOW.XXX - 最大のプレミアムポルノサイトからの無料ポルノ映画全編コレクションを毎日更新：MYLF、Brazzers、BLACKED、TeamSkeet など多数！
+html.static_html_description.terms = WOW.XXX - 最大のプレミアムポルノサイトからの無料ポルノ映画全編コレクションを毎日更新：MYLF、Brazzers、BLACKED、TeamSkeet など多数！
+html.static_html_description.privacy = WOW.XXX - 最大のプレミアムポルノサイトからの無料ポルノ映画全編コレクションを毎日更新：MYLF、Brazzers、BLACKED、TeamSkeet など多数！
+html.static_html_description.dmca = WOW.XXX - 最大のプレミアムポルノサイトからの無料ポルノ映画全編コレクションを毎日更新：MYLF、Brazzers、BLACKED、TeamSkeet など多数！
+html.static_html_description.2257 = WOW.XXX - 最大のプレミアムポルノサイトからの無料ポルノ映画全編コレクションを毎日更新：MYLF、Brazzers、BLACKED、TeamSkeet など多数！
+html.static_html_description.support = WOW.XXX - 最大のプレミアムポルノサイトからの無料ポルノ映画全編コレクションを毎日更新：MYLF、Brazzers、BLACKED、TeamSkeet など多数！
+html.memberzone_my_video_upload_description = WOW.XXX - 最大のプレミアムポルノサイトからの無料ポルノ映画全編コレクションを毎日更新：MYLF、Brazzers、BLACKED、TeamSkeet など多数！
+html.videos_by_model_category_description.post_date = 日付順に並べられた、%1% %2% ポルノの完全版コレクション! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴!
+html.videos_by_sponsor_groups_description.post_date = 日付順に並べられたフルレングスの %1% ポルノの完全なコレクション! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴!
+html.video_details_description2 = フルポルノ映画、主演: %1%、%2%。解像度: 4K HD。リリース日: %m% %d%、%y%。
+html.video_details_description3 = フルポルノ映画、主演: %1%、%2%。解像度: 4K HD。リリース日: %m% %d%、%y%。
+html.search_description_sort.post_date = 日付順に並べられた無料の %1% ポルノ映画をご覧ください。最大手のプレミアム ポルノ サイトのフルレングスのセックス映画: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.search_description_sort.video_viewed = 人気順に並べられた無料の %1% ポルノ映画をご覧ください。最大手のプレミアム ポルノ サイトのフルレングスのセックス映画: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.search_description_sort.rating = 評価順に並べられた無料の %1% ポルノ映画をご覧ください。最大手のプレミアム ポルノ サイトのフルレングスのセックス映画: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.videos_by_category_title.post_date = %1% - 無料ポルノ映画 - 新しい  - WOW.XXX
+html.videos_by_category_title.rating = %1% - 無料ポルノ映画 - トップレート - WOW.XXX
+html.videos_by_category_title.video_viewed = %1% - 無料ポルノ映画 - 最も人気のある - WOW.XXX
+html.sponsors_videos_title.avg_videos_rating = %1% - 無料ポルノ映画 - トップレート - WOW.XXX
+html.videos_by_sponsor_groups_title.video_viewed = %1% 無料ポルノ映画 - 最も人気のある - WOW.XXX
+html.videos_by_sponsor_groups_title.rating = %1% 無料ポルノ映画 - トップレート - WOW.XXX
+html.videos_by_category_description.post_date = 日付順に並べられたフルレングスの %1% ポルノの完全なコレクション! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴!
+html.videos_by_category_description.rating = 動画評価順に並べられた、完全版 %1% ポルノのコレクションが完成しました! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴しましょう!
+html.videos_by_category_description.video_viewed = 人気順に並べられたフルレングスの %1% ポルノの完全なコレクション! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴!
+html.sponsors_videos_description.avg_videos_rating = 動画評価順に並べられた、完全版 %1% ポルノのコレクションが完成しました! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴しましょう!
+html.videos_by_sponsor_groups_description.video_viewed = 人気順に並べられた、%1% の完全版ポルノのコレクション! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴しましょう!
+html.videos_by_sponsor_groups_description.rating = 動画評価順に並べられた、%1% ポルノの完全版コレクション! 最大のプレミアム ポルノ サイトから無料のセックス ムービーを視聴!
+html.videos_by_sponsor_groups_keywords = %categories_as_string%
+html.videos_by_model_category_keywords = %alias%, %categories_as_string%
+html.models_videos_country_description.title = %1% の最もホットなポルノスターのリスト。A-Z 順に並べられています。最大手のプレミアム ポルノ サイトのフルレングスのセックス ムービー: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+html.videos_by_model_description.post_date = 日付順に並べられた %1% ポルノ映画のベスト コレクション。最大手のプレミアム ポルノ サイトからのフルレングスのセックス映画: Brazzers、MYLF、Private、TUSHY、KINK、RK など多数!
+search_suggestions.similar_sponsors_groups =
+btn.videos_by_sponsor_groups = すべてのビデオ
+videos.list_title_by_sponsor_groups_all = %1% Network
+videos.list_title_by_sponsor_groups.post_date = %1% のビデオ
+videos.list_title_by_sponsor_groups.rating = %1% の人気動画
+videos.list_title_by_sponsor_groups.video_viewed = %1% の人気動画
+search_suggestions.similar_sponsors_groups =
+videos.list_title_by_sponsor_groups_all = %1% Network

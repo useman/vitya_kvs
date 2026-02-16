@@ -1,0 +1,20 @@
+a:4:{s:5:"title";s:12:"Player Popup";s:11:"external_id";s:12:"player_popup";s:8:"template";s:730:"<div class="modal modal_banner" id="download-modal">
+	<div class="modal-container">
+		<div class="modal-wrapper">
+			<div class="modal-close js-open-block"> 
+				<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path d="M15.8333 5.3415L14.6583 4.1665L9.99996 8.82484L5.34163 4.1665L4.16663 5.3415L8.82496 9.99984L4.16663 14.6582L5.34163 15.8332L9.99996 11.1748L14.6583 15.8332L15.8333 14.6582L11.175 9.99984L15.8333 5.3415Z" fill="white" fill-opacity="0.3"></path>
+				</svg> 
+			</div>
+			<div class="modal-content">
+				<div class="right-advertisement" id="ntv_a1">
+					%ADV%
+				</div>
+				<button class="js-open-block close_play"></button>
+			</div>
+		</div>
+	</div>
+</div>";s:3:"ads";a:2:{i:887377;a:16:{s:16:"advertisement_id";i:887377;s:5:"title";s:5:"Popup";s:9:"is_active";i:0;s:14:"show_from_date";s:10:"0000-00-00";s:12:"show_to_date";s:10:"0000-00-00";s:14:"show_from_time";i:0;s:12:"show_to_time";i:0;s:7:"devices";a:1:{i:0;s:5:"phone";}s:8:"browsers";a:0:{}s:5:"users";a:0:{}s:9:"countries";s:0:"";s:12:"category_ids";a:0:{}s:20:"exclude_category_ids";a:0:{}s:4:"code";s:327:"<!-- Ads Managed by AdSpyglass.com -->
+<script async src="//cdn.tapioni.com/asg-iframe.js"></script>
+<iframe class="na" frameborder="0" scrolling="no" width="300" height="250" sandbox="allow-scripts allow-popups allow-forms allow-same-origin" loading="lazy" src="//a.labadena.com/api/spots/458739?p=1&s1=%subid1%&kw="></iframe>";s:3:"url";s:0:"";s:4:"v5.2";i:1;}i:346168;a:16:{s:16:"advertisement_id";i:346168;s:5:"title";s:20:"Popup close and play";s:9:"is_active";i:1;s:14:"show_from_date";s:10:"0000-00-00";s:12:"show_to_date";s:10:"0000-00-00";s:14:"show_from_time";i:0;s:12:"show_to_time";i:0;s:7:"devices";a:1:{i:0;s:5:"phone";}s:8:"browsers";a:0:{}s:5:"users";a:0:{}s:9:"countries";s:0:"";s:12:"category_ids";a:0:{}s:20:"exclude_category_ids";a:0:{}s:4:"code";s:288:"<script async src="//cdn.tapioni.com/asg-iframe.js"></script>
+<iframe class="na" frameborder="0" scrolling="no" width="300" height="250" sandbox="allow-scripts allow-popups allow-forms allow-same-origin" loading="lazy" src="//a.labadena.com/api/spots/477045?p=1&s1=%subid1%&kw="></iframe>";s:3:"url";s:0:"";s:4:"v5.2";i:1;}}}

@@ -1,0 +1,25 @@
+a:5:{s:5:"title";s:19:"Video View 3 images";s:11:"external_id";s:14:"spot_view_page";s:6:"geo_ip";i:0;s:3:"ads";a:2:{i:21;a:16:{s:16:"advertisement_id";i:21;s:5:"title";s:35:"View page advertising Right desktop";s:9:"is_active";i:0;s:14:"show_from_date";s:10:"0000-00-00";s:12:"show_to_date";s:10:"0000-00-00";s:14:"show_from_time";i:0;s:12:"show_to_time";i:0;s:7:"devices";a:1:{i:0;s:2:"pc";}s:8:"browsers";a:0:{}s:5:"users";a:0:{}s:9:"countries";s:0:"";s:12:"category_ids";a:0:{}s:20:"exclude_category_ids";a:0:{}s:4:"code";s:1166:"<div class="right-advertisement" id="ntv_a">
+	<!-- Ads Managed by AdSpyglass.com -->
+    <script async src="//cdn.tapioni.com/asg-iframe.js"></script>
+    <iframe class="na" frameborder="0" scrolling="no" width="300" height="250" sandbox="allow-scripts allow-popups allow-forms allow-same-origin" loading="lazy" src="//a.labadena.com/api/spots/453306?p=1&s1=%subid1%&kw="></iframe>
+</div>
+<div class="right-advertisement" id="ntv_b">
+	<!-- Ads Managed by AdSpyglass.com -->
+    <script async src="//cdn.tapioni.com/asg-iframe.js"></script>
+    <iframe class="na" frameborder="0" scrolling="no" width="300" height="250" sandbox="allow-scripts allow-popups allow-forms allow-same-origin" loading="lazy" src="//a.labadena.com/api/spots/453307?p=1&s1=%subid1%&kw="></iframe>
+</div>
+<div class="right-advertisement" id="ntv_c">
+	<!-- Ads Managed by AdSpyglass.com -->
+    <script async src="//cdn.tapioni.com/asg-iframe.js"></script>
+    <iframe class="na" frameborder="0" scrolling="no" width="300" height="250" sandbox="allow-scripts allow-popups allow-forms allow-same-origin" loading="lazy" src="//a.labadena.com/api/spots/453308?p=1&s1=%subid1%&kw="></iframe>
+</div>";s:3:"url";s:0:"";s:4:"v5.2";i:1;}i:739326;a:16:{s:16:"advertisement_id";i:739326;s:5:"title";s:39:"View page advertising After Info mobile";s:9:"is_active";i:0;s:14:"show_from_date";s:10:"0000-00-00";s:12:"show_to_date";s:10:"0000-00-00";s:14:"show_from_time";i:0;s:12:"show_to_time";i:0;s:7:"devices";a:2:{i:0;s:5:"phone";i:1;s:6:"tablet";}s:8:"browsers";a:0:{}s:5:"users";a:0:{}s:9:"countries";s:0:"";s:12:"category_ids";a:0:{}s:20:"exclude_category_ids";a:0:{}s:4:"code";s:834:"<div class="right-advertisement" id="ntv_a">
+    <!-- Ads Managed by AdSpyglass.com -->
+    <script async src="//cdn.tapioni.com/asg-iframe.js"></script>
+    <iframe class="na" frameborder="0" scrolling="no" width="300" height="250" sandbox="allow-scripts allow-popups allow-forms allow-same-origin" loading="lazy" src="//a.labadena.com/api/spots/453312?p=1&s1=%subid1%&kw="></iframe>
+</div>
+<div class="right-advertisement" id="ntv_b">
+    <!-- Ads Managed by AdSpyglass.com -->
+    <script async src="//cdn.tapioni.com/asg-iframe.js"></script>
+    <iframe class="na" frameborder="0" scrolling="no" width="300" height="250" sandbox="allow-scripts allow-popups allow-forms allow-same-origin" loading="lazy" src="//a.labadena.com/api/spots/453311?p=1&s1=%subid1%&kw="></iframe>
+</div>
+<div class="right-advertisement" id="ntv_c"></div>";s:3:"url";s:0:"";s:4:"v5.2";i:1;}}s:8:"template";s:5:"%ADV%";}

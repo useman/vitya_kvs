@@ -1,0 +1,1835 @@
+# syntax rules:
+# #comment
+# key = value
+# key = array(value1, value2, ..., valueN)
+
+# ======================================================================================================================
+# common & global
+# ======================================================================================================================
+
+php.default_lang = de_DE.UTF8
+header.default_lang = de
+
+header.greeting_member = Hallo, %1%
+
+header.action_signup = Registrierung
+header.action_login = Einloggen
+header.action_logout = Abmelden
+header.action_profile = Profil
+header.action_playlists = Playlists (%1%)
+header.action_fav_videos = Lieblingsvideos (%1%)
+header.action_fav_albums = Lieblingsalben (%1%)
+header.action_subscriptions = Abos (%1%)
+header.action_messages = Nachrichten (%1%)
+
+header.primary_menu_home = Hauptseite
+header.primary_menu_albums = Alben
+header.primary_menu_channels = Kanäle
+header.primary_menu_playlists = Playlists
+header.primary_menu_community = Community
+header.secondary_menu_tokens = [count]%1% Tokens || 1: 1 Token[/count]
+
+
+footer.primary_menu_home = Hauptseite
+footer.primary_menu_profile = Profil
+footer.primary_menu_fav_videos = Lieblingsvideos (%1%)
+footer.primary_menu_fav_albums = Lieblingsalben (%1%)
+footer.primary_menu_signup = Registrierung
+footer.primary_menu_login = Einloggen
+
+footer.copyright_year = 2005
+footer.copyright_text = Alle Rechte vorbehalten.
+footer.site_text = Copyright ©
+
+common_list.link_more_items = Mehr (%1%)
+common_list.no_data = Diese Liste is leer.
+common_list.paginated_postfix = , Seite %1%
+common_list.load_more = Mehr anzeigen...
+
+common_forms.file_upload_btn_browse = Wählen...
+common_forms.file_upload_btn_change = Ändern...
+common_forms.field_select_day = Tag...
+common_forms.field_select_month = Monat...
+common_forms.field_select_month_values.1 = Januar
+common_forms.field_select_month_values.2 = Februar
+common_forms.field_select_month_values.3 = Marsch
+common_forms.field_select_month_values.4 = April
+common_forms.field_select_month_values.5 = Mai
+common_forms.field_select_month_values.6 = Juni
+common_forms.field_select_month_values.7 = Juli
+common_forms.field_select_month_values.8 = August
+common_forms.field_select_month_values.9 = September
+common_forms.field_select_month_values.10 = Oktober
+common_forms.field_select_month_values.11 = November
+common_forms.field_select_month_values.12 = Dezember
+common_forms.field_select_year = Jahr...
+common_forms.field_select_default = Wählen...
+common_forms.field_captcha = Sicherheitscode
+common_forms.field_captcha_image = Captcha-Bild
+common_forms.field_captcha_hint = Bitte geben Sie den Sicherheitscode aus dem unteren Bild ein, um zu bestätigen, dass Sie ein menschlicher Besucher sind.
+common_forms.field_filter_hint = Beginnen Sie den Namen einzugeben, um die Liste zu reduzieren
+
+date_format.right_now = jetzt
+date_format.unknown = unbekannt
+
+date_format.long.seconds = vor [count]%1% Sekunden || 1: 1 Sekunde[/count]
+date_format.long.minutes = vor [count]%1% Minuten || 1: 1 Minute[/count]
+date_format.long.hours = vor [count]%1% Stunden || 1: 1 Stunde[/count]
+date_format.long.days = vor [count]%1% Tagen || 1: 1 Tag[/count]
+date_format.long.weeks = vor [count]%1% Wochen || 1: 1 Woche[/count]
+date_format.long.months = vor [count]%1% Monaten || 1: 1 Monat[/count]
+date_format.long.years = vor [count]%1% Jahren || 1: 1 Jahr[/count]
+
+date_format.short.seconds = [count]%1% Sekunden || 1: 1 Sekunde[/count]
+date_format.short.minutes = [count]%1% Minuten || 1: 1 Minute[/count]
+date_format.short.hours = [count]%1% Stunden || 1: 1 Stunde[/count]
+date_format.short.days = [count]%1% Tagen || 1: 1 Tag[/count]
+date_format.short.weeks = [count]%1% Wochen || 1: 1 Woche[/count]
+date_format.short.months = [count]%1% Monaten || 1: 1 Monat[/count]
+date_format.short.years = [count]%1% Jahren || 1: 1 Jahr[/count]
+
+search_filtering.title = Suchoptionen
+search_filtering.search_options_text = Suche nach Text
+
+search_suggestions.similar_videos = Videos
+search_suggestions.similar_albums = Alben
+
+error_404.title = 404 / Seite nicht gefunden
+
+# ======================================================================================================================
+# HTML page titles, descs and keywords, SE optimization
+# ======================================================================================================================
+
+html.default_title = Standard-Seitentitel
+html.default_description = Standard-Seitenbeschreibung.
+html.default_keywords = Standard-Schlüsselwörter
+
+# %1% - original page title, %2% - page number
+html.default_paginated_title = %1% #%2%
+html.default_paginated_description = %1% Seite %2%.
+
+html.index_title = Kostenlose Sexvideos. Pornos in Voller Länge - WOW.XXX
+html.index_description =
+html.index_keywords =
+html.index_seo_text = Sample SEO text for showing on index page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.error_404_title = Entschuldigung, Seite nicht gefunden - WOW.XXX
+html.error_404_description =
+html.error_404_keywords =
+html.error_404_seo_text =
+
+html.email_links_title = E-Mail-Bestätigung
+html.email_links_description =
+html.email_links_keywords =
+
+html.payment_links_title = Zahlungsabwicklung
+html.payment_links_description =
+html.payment_links_keywords =
+
+html.advanced_search_title = Erweiterte Suche
+html.advanced_search_description =
+html.advanced_search_keywords =
+
+# %search_keyword%
+html.search_title = Kostenlose %1%-Sexvideos - WOW.XXX
+html.search_description =
+html.search_keywords =
+html.search_seo_text = Sample SEO text for showing on %search_keyword% search page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+html.latest_videos_title = Neue Videos. Kostenlose Sexvideos - WOW.XXX
+html.latest_videos_description =
+html.latest_videos_keywords =
+html.latest_videos_seo_text =
+
+html.top_rated_videos_keywords =
+html.top_rated_videos_seo_text =
+
+html.most_popular_videos_keywords =
+html.most_popular_videos_seo_text =
+
+html.private_videos_title = Private Videos
+html.private_videos_description =
+html.private_videos_keywords =
+html.private_videos_seo_text =
+
+html.premium_videos_title = Premium-Videos
+html.premium_videos_description =
+html.premium_videos_keywords =
+html.premium_videos_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.videos_by_tag_title = Videos mit dem Tag %tag%
+html.videos_by_tag_description =
+html.videos_by_tag_keywords = %synonyms%
+html.videos_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_category_keywords = %synonyms%
+html.videos_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_model_keywords = %alias%, %categories_as_string%
+html.videos_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %group_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_sponsor_keywords = %categories_as_string%
+html.videos_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %today_videos%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.videos_by_channel_title = Videos das Kanals %title%
+html.videos_by_channel_description = %description%
+html.videos_by_channel_keywords = %categories_as_string%
+html.videos_by_channel_seo_text = Sample SEO text for showing on %title% channel page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %duration%, %rating%, %rating_amount%, %video_viewed%, %post_date%, %username%, %release_year%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%, %dvd_as_string%
+html.video_details_title = [%1%] - %2%. Kostenlose Sexvideos - WOW.XXX
+html.video_details_description = Vollständiger Pornofilm mit %1% in der Hauptrolle. Auflösung: 4K HD. Erscheinungsdatum: %m% %d%, %y%.
+html.video_details_keywords = %categories_as_string%, %models_as_string%
+
+html.albums_title = Alben
+html.albums_description =
+html.albums_keywords =
+html.albums_seo_text =
+
+html.top_rated_albums_title = Bestbewertete Alben
+html.top_rated_albums_description =
+html.top_rated_albums_keywords =
+html.top_rated_albums_seo_text =
+
+html.most_popular_albums_title = Meistgesehene Alben
+html.most_popular_albums_description =
+html.most_popular_albums_keywords =
+html.most_popular_albums_seo_text =
+
+html.private_albums_title = Private Alben
+html.private_albums_description =
+html.private_albums_keywords =
+html.private_albums_seo_text =
+
+html.premium_albums_title = Premium-Alben
+html.premium_albums_description =
+html.premium_albums_keywords =
+html.premium_albums_seo_text =
+
+# %tag%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%
+# %first_object_title%, %first_object_description%
+html.albums_by_tag_title = Alben mit dem Tag %tag%
+html.albums_by_tag_description =
+html.albums_by_tag_keywords = %synonyms%
+html.albums_by_tag_seo_text = Sample SEO text for showing on %tag% tag page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %synonyms%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_category_title = Alben in der Kategorie %title%
+html.albums_by_category_description = %description%
+html.albums_by_category_keywords = %synonyms%
+html.albums_by_category_seo_text = Sample SEO text for showing on %title% category page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %alias%, %country%, %city%, %height%, %weight%, %birth_date%, %age%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_model_title = Alben des Models %title%
+html.albums_by_model_description = %description%
+html.albums_by_model_keywords = %alias%, %categories_as_string%
+html.albums_by_model_seo_text = Sample SEO text for showing on %title% model page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %total_videos%, %total_albums%, %total_photos%, %today_videos%, %today_albums%, %categories_as_string%, %custom1% - %custom10%
+# %first_object_title%, %first_object_description%
+html.albums_by_sponsor_title = Alben von %title%
+html.albums_by_sponsor_description = %description%
+html.albums_by_sponsor_keywords = %categories_as_string%
+html.albums_by_sponsor_seo_text = Sample SEO text for showing on %title% site page. Here you can use <strong>HTML tags</strong>. Here you can show random [rand]cool || best || HQ[/rand] words.
+
+# %title%, %description%, %photos_amount%, %rating%, %rating_amount%, %album_viewed%, %post_date%, %username%, %custom1% - %custom3%
+# %tags_as_string%, %categories_as_string%, %models_as_string%, %content_source_as_string%
+html.album_details_title = %title%
+html.album_details_description = %description%
+html.album_details_keywords = %categories_as_string%, %models_as_string%
+
+html.categories_videos_title = Porno Kategorien. Kostenlose Sexvideos - WOW.XXX
+html.categories_videos_description =
+html.categories_videos_keywords =
+html.categories_videos_seo_text =
+
+html.categories_albums_title = Kategorien von Alben
+html.categories_albums_description =
+html.categories_albums_keywords =
+html.categories_albums_seo_text =
+
+html.sponsors_videos_keywords =
+html.sponsors_videos_seo_text =
+
+html.sponsors_albums_title = Seiten mit Alben
+html.sponsors_albums_description =
+html.sponsors_albums_keywords =
+html.sponsors_albums_seo_text =
+
+html.models_videos_keywords =
+html.models_videos_seo_text =
+
+html.models_albums_title = Models für Alben
+html.models_albums_description =
+html.models_albums_keywords =
+html.models_albums_seo_text =
+
+html.tags_videos_title = Tags für Videos
+html.tags_videos_description =
+html.tags_videos_keywords =
+html.tags_videos_seo_text =
+
+html.tags_albums_title = Tags für Alben
+html.tags_albums_description =
+html.tags_albums_keywords =
+html.tags_albums_seo_text =
+
+html.channels_title = Videokanäle
+html.channels_description =
+html.channels_keywords =
+html.channels_seo_text =
+
+html.playlists_title = Playlists
+html.playlists_description =
+html.playlists_keywords =
+html.playlists_seo_text =
+
+# %title%, %description%, %total_videos%, %rating%, %rating_amount%, %playlist_viewed%, %added_date%, %username%
+# %tags_as_string%, %categories_as_string%
+html.playlist_details_title = %title%
+html.playlist_details_description = %description%
+html.playlist_details_keywords = %categories_as_string%
+
+html.community_title = Community
+html.community_description =
+html.community_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_profile_title = Profil des Benutzers %display_name%
+html.memberzone_member_profile_description =
+html.memberzone_member_profile_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_videos_title = Video des Benutzers %display_name%
+html.memberzone_member_videos_description =
+html.memberzone_member_videos_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_albums_title = Alben des Benutzers %display_name%
+html.memberzone_member_albums_description =
+html.memberzone_member_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_friends_title = Freunde des Benutzers %display_name%
+html.memberzone_member_friends_description =
+html.memberzone_member_friends_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_videos_title = Lieblingsvideos des Benutzers %display_name%
+html.memberzone_member_fav_videos_description =
+html.memberzone_member_fav_videos_keywords =
+
+# %username%, %display_name%, %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_member_fav_videos_playlist_title = Playlist des Benutzers %display_name%: %title%
+html.memberzone_member_fav_videos_playlist_description =
+html.memberzone_member_fav_videos_playlist_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_fav_albums_title = Lieblingsalben des Benutzers %display_name%
+html.memberzone_member_fav_albums_description =
+html.memberzone_member_fav_albums_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_playlists_title = Playlists des Benutzers %display_name%
+html.memberzone_member_playlists_description =
+html.memberzone_member_playlists_keywords =
+
+# %username%, %display_name%
+html.memberzone_member_channels_title = Kanäle des Benutzers %display_name%
+html.memberzone_member_channels_description =
+html.memberzone_member_channels_keywords =
+
+html.memberzone_my_profile_title = Mein Profil
+html.memberzone_my_profile_description =
+html.memberzone_my_profile_keywords =
+
+html.memberzone_my_videos_title = Meine Videos
+html.memberzone_my_videos_description =
+html.memberzone_my_videos_keywords =
+
+html.memberzone_my_albums_title = Meine Alben
+html.memberzone_my_albums_description =
+html.memberzone_my_albums_keywords =
+
+html.memberzone_my_friends_title = Meine Freunde
+html.memberzone_my_friends_description =
+html.memberzone_my_friends_keywords =
+
+html.memberzone_my_fav_videos_title = Meine Lieblingsvideos
+html.memberzone_my_fav_videos_description =
+html.memberzone_my_fav_videos_keywords =
+
+# %title%, %description%, %total_videos%, %categories_as_string%
+html.memberzone_my_fav_videos_playlist_title = Meine Playlist: %title%
+html.memberzone_my_fav_videos_playlist_description =
+html.memberzone_my_fav_videos_playlist_keywords =
+
+html.memberzone_my_fav_albums_title = Meine Lieblingsalben
+html.memberzone_my_fav_albums_description =
+html.memberzone_my_fav_albums_keywords =
+
+html.memberzone_my_playlists_title = Meine Playlists
+html.memberzone_my_playlists_description =
+html.memberzone_my_playlists_keywords =
+
+html.memberzone_my_channels_title = Meine Kanäle
+html.memberzone_my_channels_description =
+html.memberzone_my_channels_keywords =
+
+html.memberzone_my_channel_title = Kanäle verwalten
+html.memberzone_my_channel_description =
+html.memberzone_my_channel_keywords =
+
+html.memberzone_my_subscriptions_title = Meine Abos
+html.memberzone_my_subscriptions_description =
+html.memberzone_my_subscriptions_keywords =
+
+html.memberzone_my_purchases_title = Meine Käufe
+html.memberzone_my_purchases_description =
+html.memberzone_my_purchases_keywords =
+
+html.memberzone_my_video_upload_title = Senden Sie Videos. Kostenlose Pornofilme - WOW.XXX
+html.memberzone_my_video_upload_description =
+html.memberzone_my_video_upload_keywords =
+
+html.memberzone_my_album_upload_title = Fotos verwalten
+html.memberzone_my_album_upload_description =
+html.memberzone_my_album_upload_keywords =
+
+html.memberzone_my_messages_title = Meine Nachrichten
+html.memberzone_my_messages_description =
+html.memberzone_my_messages_keywords =
+
+# %display_name%
+html.memberzone_my_conversation_title = Konversation mit %display_name%
+html.memberzone_my_conversation_description =
+html.memberzone_my_conversation_keywords =
+
+html.static_html_title.terms = Nutzungsbedingungen - WOW.XXX
+html.static_html_description.terms =
+html.static_html_keywords.terms =
+
+html.static_html_title.dmca = DMCA. Kostenlose Pornofilme - WOW.XXX
+html.static_html_description.dmca =
+html.static_html_keywords.dmca =
+
+html.static_html_title.2257 = 18 USC 2257 Erklärung zu kostenlosen Pornofilmen - WOW.XXX
+html.static_html_description.2257 =
+html.static_html_keywords.2257 =
+
+# ======================================================================================================================
+# Pagination
+# ======================================================================================================================
+
+pagination.prev_page = Zurück
+pagination.next_page = Weiter
+pagination.jump_left = ...
+pagination.jump_right = ...
+
+# ======================================================================================================================
+# Videos
+# ======================================================================================================================
+
+videos.list_title_error_404 = Bestbewertete Videos des Tages
+
+videos.list_title_by_sorting.rating = Bestbewertete Videos
+videos.list_title_by_sorting.rating_month = Bestbewertete Videos des Monats
+videos.list_title_by_sorting.rating_week = Bestbewertete Videos der Woche
+videos.list_title_by_sorting.rating_today = Bestbewertete Videos des Tages
+videos.list_title_by_sorting.video_viewed = Meistgesehene Videos
+videos.list_title_by_sorting.video_viewed_month = Meistgesehene Videos des Monats
+videos.list_title_by_sorting.video_viewed_week = Meistgesehene Videos der Woche
+videos.list_title_by_sorting.video_viewed_today = Meistgesehene Videos des Tages
+videos.list_title_by_sorting.duration = Lange Videos
+videos.list_title_by_sorting.most_commented = Meistkommentierte Videos
+videos.list_title_by_sorting.most_favourited = Meistfavorisierte Videos
+
+videos.list_title_by_tag.post_date = Neue Videos mit dem Tag %1%
+videos.list_title_by_tag.rating = Bestbewertete Videos mit dem Tag %1%
+videos.list_title_by_tag.video_viewed = Meistgesehene Videos mit dem Tag %1%
+videos.list_title_by_tag.duration = Lange Videos mit dem Tag %1%
+videos.list_title_by_tag.most_commented = Meistkommentierte Videos mit dem Tag %1%
+videos.list_title_by_tag.most_favourited = Meistfavorisierte Videos mit dem Tag %1%
+
+videos.list_title_by_category.duration = Lange Videos in der Kategorie %1%
+videos.list_title_by_category.most_commented = Meistkommentierte Videos in der Kategorie %1%
+videos.list_title_by_category.most_favourited = Meistfavorisierte Videos in der Kategorie %1%
+
+videos.list_title_by_categories.post_date = Neue Videos in den Kategorien %1%
+videos.list_title_by_categories.rating = Bestbewertete Videos in den Kategorien %1%
+videos.list_title_by_categories.video_viewed = Meistgesehene Videos in den Kategorien %1%
+videos.list_title_by_categories.duration = Lange Videos in den Kategorien %1%
+videos.list_title_by_categories.most_commented = Meistkommentierte Videos in den Kategorien %1%
+videos.list_title_by_categories.most_favourited = Meistfavorisierte Videos in den Kategorien %1%
+
+videos.list_title_by_model.duration = Lange Videos des Models %1%
+videos.list_title_by_model.most_commented = Meistkommentierte Videos des Models %1%
+videos.list_title_by_model.most_favourited = Meistfavorisierte Videos des Models %1%
+
+videos.list_title_by_sponsor.duration = Lange Videos von %1%
+videos.list_title_by_sponsor.most_commented = Meistkommentierte Videos von %1%
+videos.list_title_by_sponsor.most_favourited = Meistfavorisierte Videos von %1%
+
+videos.list_title_by_channel.post_date = Neue Videos auf dem Kanal %1%
+videos.list_title_by_channel.rating = Bestbewertete Videos auf dem Kanal %1%
+videos.list_title_by_channel.video_viewed = Meistgesehene Videos auf dem Kanal %1%
+videos.list_title_by_channel.duration = Lange Videos auf dem Kanal %1%
+videos.list_title_by_channel.most_commented = Meistkommentierte Videos auf dem Kanal %1%
+videos.list_title_by_channel.most_favourited = Meistfavorisierte Videos auf dem Kanal %1%
+
+videos.list_title_private.post_date = Neue private Videos
+videos.list_title_private.rating = Bestbewertete private Videos
+videos.list_title_private.video_viewed = Meistgesehene private Videos
+videos.list_title_private.duration = Lange private Videos
+videos.list_title_private.most_commented = Meistkommentierte private Videos
+videos.list_title_private.most_favourited = Private meistfavorisierte Videos
+
+videos.list_title_premium.post_date = Neue Premium-Videos
+videos.list_title_premium.rating = Bestbewertete Premium-Videos
+videos.list_title_premium.video_viewed = Meistgesehene Premium-Videos
+videos.list_title_premium.duration = Lange Premium-Video
+videos.list_title_premium.most_commented = Meistkommentierte Premium-Videos
+videos.list_title_premium.most_favourited = Meistfavorisierte Premium-Videos
+
+videos.list_title_by_search.duration = Lange Videos für: %1%
+videos.list_title_by_search.most_commented = Meistkommentierte Videos für: %1%
+videos.list_title_by_search.most_favourited = Meistfavorisierte Videos für: %1%
+
+videos.list_sorting.duration = Lange
+videos.list_sorting.most_commented = Meistkommentierte
+videos.list_sorting.most_favourited = Meistfavorisierte
+
+
+videos.list_sorting_private. = Alle Videos
+videos.list_sorting_private.all = Alle Videos
+videos.list_sorting_private.0 = Öffentliche
+videos.list_sorting_private.1 = Private
+videos.list_sorting_private.2 = Premium
+
+videos.list_label_disabled = Inaktiv
+videos.list_label_error = Fehler
+videos.list_label_processing = Verarbeitung...
+videos.list_label_private = Privat
+videos.list_label_premium = Premium
+videos.list_label_see_more_favourites = Diese Liste ist leer. Wechseln Sie die Favoritengruppe, um die Videos aus einer anderen Favoritenliste anzusehen.
+
+videos.list_action_add_to_favourites.0 = Zu Favoriten hinzufügen
+videos.list_action_add_to_favourites.1 = Später ansehen
+videos.list_action_delete = Löschen
+videos.list_action_edit = Bearb.
+videos.list_action_delete_confirm_favourites = Bitte bestätigen Sie das Löschen des Videos "%1%" aus Ihren Favoriten.
+videos.list_action_delete_confirm_channel = Bitte bestätigen Sie das Löschen des Videos "%1%" aus Ihrem Kanal.
+videos.list_action_delete_confirm_uploaded = Bitte bestätigen Sie das Löschen des Videos "%1%" von unserer Webseite.
+videos.list_action_select_all = Alle auswählen
+videos.list_action_delete_selected = Ausgewählte löschen
+videos.list_action_delete_selected_confirm_favourites = Bitte bestätigen Sie das Löschen von [count]%1% Videos || 1: 1 Video[/count] aus Ihren Favoriten.
+videos.list_action_delete_selected_confirm_channel = Bitte bestätigen Sie das Löschen von [count]%1% Videos || 1: 1 Video[/count] aus Ihrem Kanal.
+videos.list_action_delete_selected_confirm_uploaded = Bitte bestätigen Sie das Löschen von [count]%1% Videos || 1: 1 Video[/count] von unserer Webseite.
+videos.list_action_move_to_playlist = Zur Playlist hinzufügen...
+videos.list_action_edit_playlist = Playlist ändern...
+videos.list_action_delete_playlist = Playlist löschen
+videos.list_action_delete_playlist_confirm = Bitte bestätigen Sie das Löschen der Playlist "%1%".
+videos.list_action_upload_channel = Video hochladen...
+videos.list_action_edit_channel = Kanal bearbeiten...
+videos.list_action_delete_channel = Kanal löschen
+videos.list_action_delete_channel_confirm = Bitte bestätigen Sie das Löschen des Kanals "%1%".
+
+videos.list_switch_videos = Videos
+videos.list_switch_albums = Alben
+videos.list_switch_favourites.0 = Favoriten
+videos.list_switch_favourites.1 = Später ansehen
+
+videos.video_player_limit_over_member = Sie haben die maximal zulässige Anzahl der Videoansichten überschritten.
+videos.video_player_limit_over_guest = Sie haben die maximal zulässige Anzahl der Videoansichten überschritten. Registrierte Benutzer haben keine Limits. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Loggen Sie sich ein</a> oder <a href="%SIGNUP%" data-fancybox="ajax">registrieren Sie</a> sich kostenlos.
+videos.video_player_not_allowed = Sie haben keinen Zugang zu diesem Video.
+videos.video_player_guest.private = Das ist ein privates Video des Benutzers %MEMBER%. Zugang zu den privaten Videos haben nur registrierte Benutzer. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Loggen Sie sich ein</a> oder <a href="%SIGNUP%" data-fancybox="ajax">registrieren Sie</a> sich kostenlos.
+videos.video_player_guest.premium = Das ist ein Premium-Video des Benutzers %MEMBER%. Zugang zu den Premium-Videos haben nur registrierte Benutzer. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Loggen Sie sich ein</a> oder <a href="%SIGNUP%" data-fancybox="ajax">registrieren Sie</a> sich kostenlos.
+videos.video_player_tokens_not_enough.private = Das ist ein privates Video des Benutzers %MEMBER%. Den Zugang zu diesem Video können Sie für <em>%TOKENS_COST%</em> Tokens kaufen. <br/><br/> Sie haben jetzt <em>%TOKENS_AVAILABLE%</em> Tokens zur Verfügung. <br/> Sie brauchen noch <em>%TOKENS_LEFT%</em> Tokens.
+videos.video_player_tokens_not_enough.premium = Das ist ein Premium-Video des Benutzers %MEMBER%. Den Zugang zu diesem Video können Sie für <em>%TOKENS_COST%</em> Tokens kaufen. <br/><br/> Sie haben jetzt <em>%TOKENS_AVAILABLE%</em> Tokens zur Verfügung. <br/> Sie brauchen noch <em>%TOKENS_LEFT%</em> Tokens.
+videos.video_player_tokens_purchase.private = Das ist ein privates Video des Benutzers %MEMBER%. Den Zugang zu diesem Video können Sie für <em>%TOKENS_COST%</em> Tokens kaufen. <br/><br/> Sie haben jetzt <em>%TOKENS_AVAILABLE%</em> Tokens zur Verfügung. <br/> Bitte bestätigen Sie Ihren Wunsch, <em>%TOKENS_COST%</em> Tokens für dieses Video zu zahlen.
+videos.video_player_tokens_purchase.premium = Das ist ein Premium-Video des Benutzers %MEMBER%. Den Zugang zu diesem Video können Sie für <em>%TOKENS_COST%</em> Tokens kaufen. <br/><br/> Sie haben jetzt <em>%TOKENS_AVAILABLE%</em> Tokens zur Verfügung. <br/> Bitte bestätigen Sie Ihren Wunsch, <em>%TOKENS_COST%</em> Tokens für dieses Video zu zahlen.
+videos.video_player_premium_required.private = Das ist ein privates Video des Benutzers %MEMBER%. Zugang zu den privaten Videos haben nur <a href="%UPGRADE%" data-fancybox="ajax">Premium-Benutzer</a>.
+videos.video_player_premium_required.premium = Das ist ein Premium-Video des Benutzers %MEMBER%. Zugang zu den Premium-Videos haben nur <a href="%UPGRADE%" data-fancybox="ajax">Premium-Benutzer</a>.
+videos.video_player_friend_required = Das ist ein privates Video des Benutzers %MEMBER%. Zugang zu den privaten Videos haben nur die Freunde des Benutzers <a href="%PROFILE%">%MEMBER%</a>.
+videos.video_player_tokens_btn_spend = %TOKENS_COST% Tokens für dieses Video zahlen
+videos.video_player_tokens_btn_buy = Mehr Tokens kaufen
+videos.video_player_premium_btn_buy = Zum Premium-Benutzer upgraden
+videos.video_player_flash_required = Diese Seite benötigt den Adobe Flash Player
+
+videos.video_details_rate_like = Mag ich
+videos.video_details_rate_dislike = Mag ich nicht
+videos.video_details_rate_not_allowed = Sie können für dieses Video nicht stimmen
+videos.video_details_rating_votes = ([count]%1% Stimmen || 1: 1 Stimme[/count])
+videos.video_details_rating_message_success = Vielen Dank!
+videos.video_details_rating_message_error = IP hat bereits abgestimmt
+videos.video_details_tab_video_info = Videodetails
+videos.video_details_tab_report_error = Video melden
+videos.video_details_tab_screenshots = Screenshots
+videos.video_details_tab_share = Teilen
+videos.video_details_tab_comments = Kommentare (%1%)
+videos.video_details_action_add_to_favourites.0 = Zu den Favoriten hinzufügen
+videos.video_details_action_add_to_favourites.1 = Später ansehen
+videos.video_details_action_add_to_playlist = Zur "%1%" hinzufügen
+videos.video_details_action_add_to_new_playlist = Zur neuen Playlist hinzufügen...
+videos.video_details_action_delete_from_favourites = [x]
+videos.video_details_label_description = Beschreibung
+videos.video_details_label_duration = Dauer
+videos.video_details_label_added_date = Veröffentlicht
+videos.video_details_label_tags = Tags
+videos.video_details_label_channel = Kanäle
+videos.video_details_field_flag_action = Video melden
+videos.video_details_field_flag_action_flags.flag_inappropriate_video = Ungeeignetes
+videos.video_details_field_flag_action_flags.flag_error_video = Fehler (kein Bild oder Ton)
+videos.video_details_field_flag_action_flags.flag_copyrighted_video = Urheberrechtsverletzung
+videos.video_details_field_flag_action_flags.flag_other_video = Anders
+videos.video_details_field_flag_reason = Ursache (optional)
+videos.video_details_btn_send_flag = Absenden
+videos.video_details_field_link = Link zu diesem Video
+videos.video_details_field_bbcode = BB-Code
+videos.video_details_field_embed = Embed-Code
+videos.video_details_field_embed_private = Keine Embed-Codes sind für private Videos oder Premium-Videos verfügbar
+videos.video_details_field_embed_size = Embed-Größe
+videos.video_details_label_embed_size_custom = Benutzerdefinierte Größe
+videos.video_details_label_embed_size_size = Größe
+videos.video_details_success_message_flag = Vielen Dank! Wir schätzen Ihre Hilfe sehr.
+
+videos.related_videos_title_default = Ähnliche Videos
+videos.related_videos_title_by_model = Weitere Videos mit %1%
+videos.related_videos_title_by_models = Weitere Videos mit %1% und %2%
+videos.related_videos_title_by_sponsor = Mehr Videos von %1%
+
+# ======================================================================================================================
+# Albums
+# ======================================================================================================================
+
+albums.list_title_error_404 = Bestbewertete Alben des Tages
+
+albums.list_title_by_sorting.post_date = Neue Alben
+albums.list_title_by_sorting.rating = Bestbewertete Alben
+albums.list_title_by_sorting.rating_month = Bestbewertete Alben des Monats
+albums.list_title_by_sorting.rating_week = Bestbewertete Alben der Woche
+albums.list_title_by_sorting.rating_today = Bestbewertete Alben des Tages
+albums.list_title_by_sorting.album_viewed = Meistgesehene Alben
+albums.list_title_by_sorting.album_viewed_month = Meistgesehene Alben des Monats
+albums.list_title_by_sorting.album_viewed_week = Meistgesehene Alben der Woche
+albums.list_title_by_sorting.album_viewed_today = Meistgesehene Alben des Tages
+albums.list_title_by_sorting.most_commented = Meistkommentierte Alben
+albums.list_title_by_sorting.most_favourited = Meistfavorisierte Alben
+
+albums.list_title_by_tag.post_date = Neue Alben mit dem Tag %1%
+albums.list_title_by_tag.rating = Bestbewertete Alben mit dem Tag %1%
+albums.list_title_by_tag.album_viewed = Meistgesehene Alben mit dem Tag %1%
+albums.list_title_by_tag.most_commented = Meistkommentierte Alben mit dem Tag %1%
+albums.list_title_by_tag.most_favourited = Meistfavorisierte Alben mit dem Tag %1%
+
+albums.list_title_by_category.post_date = Neue Alben in der Kategorie %1%
+albums.list_title_by_category.rating = Bestbewertete Alben in der Kategorie %1%
+albums.list_title_by_category.album_viewed = Meistgesehene Alben in der Kategorie %1%
+albums.list_title_by_category.most_commented = Meistkommentierte Alben in der Kategorie %1%
+albums.list_title_by_category.most_favourited = Meistfavorisierte Alben in der Kategorie %1%
+
+albums.list_title_by_categories.post_date = Neue Alben in den Kategorien %1%
+albums.list_title_by_categories.rating = Bestbewertete Alben in den Kategorien %1%
+albums.list_title_by_categories.album_viewed = Meistgesehene Alben in den Kategorien %1%
+albums.list_title_by_categories.most_commented = Meistkommentierte Alben in den Kategorien %1%
+albums.list_title_by_categories.most_favourited = Meistfavorisierte Alben in den Kategorien %1%
+
+albums.list_title_by_model.post_date = Neue Alben des Models %1%
+albums.list_title_by_model.rating = Bestbewertete Alben des Models %1%
+albums.list_title_by_model.album_viewed = Meistgesehene Alben des Models %1%
+albums.list_title_by_model.most_commented = Meistkommentierte Alben des Models %1%
+albums.list_title_by_model.most_favourited = Meistfavorisierte Alben des Models %1%
+
+albums.list_title_by_sponsor.post_date = Neue Alben von %1%
+albums.list_title_by_sponsor.rating = Bestbewertete Alben von %1%
+albums.list_title_by_sponsor.album_viewed = Meistgesehene Alben von %1%
+albums.list_title_by_sponsor.most_commented = Meistkommentierte Alben von %1%
+albums.list_title_by_sponsor.most_favourited = Meistfavorisierte Alben von %1%
+
+albums.list_title_private.post_date = Neue private Alben
+albums.list_title_private.rating = Bestbewertete private Alben
+albums.list_title_private.album_viewed = Meistgesehene private Alben
+albums.list_title_private.most_commented = Meistkommentierte private Alben
+albums.list_title_private.most_favourited = Meistfavorisierte private Alben
+
+albums.list_title_premium.post_date = Neue Premium-Alben
+albums.list_title_premium.rating = Bestbewertete Premium-Alben
+albums.list_title_premium.album_viewed = Meistgesehene Premium-Alben
+albums.list_title_premium.most_commented = Meistkommentierte Premium-Alben
+albums.list_title_premium.most_favourited = Meistfavorisierte Premium-Alben
+
+albums.list_title_by_search.relevance = Suche nach Alben für: %1%
+albums.list_title_by_search.post_date = Neue Alben für: %1%
+albums.list_title_by_search.rating = Bestbewertete Alben für: %1%
+albums.list_title_by_search.album_viewed = Meistgesehene Alben für: %1%
+albums.list_title_by_search.most_commented = Meistkommentierte Alben für: %1%
+albums.list_title_by_search.most_favourited = Alben in der Favoritenliste für: %1%
+
+albums.list_sorting.post_date = Neue
+albums.list_sorting.rating = Bestbewertete
+albums.list_sorting.rating_month = Bestbewertete
+albums.list_sorting.rating_week = Bestbewertete
+albums.list_sorting.rating_today = Bestbewertete
+albums.list_sorting.album_viewed = Meistgesehene
+albums.list_sorting.album_viewed_month = Meistgesehene
+albums.list_sorting.album_viewed_week = Meistgesehene
+albums.list_sorting.album_viewed_today = Meistgesehene
+albums.list_sorting.most_commented = Meistkommentierte
+albums.list_sorting.most_favourited = Meistfavorisierte
+albums.list_sorting.relevance = Relevanteste
+
+albums.list_sorting_period.rating = Aller Zeiten
+albums.list_sorting_period.rating_month = Letzer Monat
+albums.list_sorting_period.rating_week = Letze Woche
+albums.list_sorting_period.rating_today = Heute
+albums.list_sorting_period.album_viewed = Aller Zeiten
+albums.list_sorting_period.album_viewed_month = Letzer Monat
+albums.list_sorting_period.album_viewed_week = Letze Woche
+albums.list_sorting_period.album_viewed_today = Heute
+
+albums.list_sorting_private. = Alle Alben
+albums.list_sorting_private.all = Alle Alben
+albums.list_sorting_private.0 = Öffentliche
+albums.list_sorting_private.1 = Private
+albums.list_sorting_private.2 = Premium
+
+albums.list_label_disabled = Inaktiv
+albums.list_label_error = Fehler
+albums.list_label_processing = Verarbeitung...
+albums.list_label_photos = [count]%1% Fotos || 1: 1 Foto[/count]
+albums.list_label_private = Privat
+albums.list_label_premium = Premium
+albums.list_label_see_more_favourites = Diese Liste ist leer. Wechseln Sie die Favoritengruppe, um die Alben aus einer anderen Favoritenliste anzusehen.
+
+albums.list_action_add_to_favourites.0 = Zu den Favoriten hinzufügen
+albums.list_action_add_to_favourites.1 = Später ansehen
+albums.list_action_delete = Löschen
+albums.list_action_edit = Bearb.
+albums.list_action_delete_confirm_favourites = Bitte bestätigen Sie das Löschen des Albens "%1%" aus Ihren Favoriten.
+albums.list_action_delete_confirm_uploaded = Bitte bestätigen Sie das Löschen des Albens "%1%" von unserer Website.
+albums.list_action_select_all = Alle auswählen
+albums.list_action_delete_selected = Ausgewählte löschen
+albums.list_action_delete_selected_confirm_favourites = Bitte bestätigen Sie das Löschen von [count]%1% Alben || 1: 1 Album[/count] aus Ihren Favoriten.
+albums.list_action_delete_selected_confirm_uploaded = Bitte bestätigen Sie das Löschen von [count]%1% Alben || 1: 1 Album[/count] von unserer Webseite.
+
+albums.list_switch_videos = Videos
+albums.list_switch_albums = Alben
+albums.list_switch_favourites.0 = Favoriten
+albums.list_switch_favourites.1 = Später ansehen
+
+albums.album_images_limit_over_member = Sie haben die maximal zulässige Anzahl der Ansichten überschritten.
+albums.album_images_limit_over_guest = Sie haben die maximal zulässige Anzahl der Ansichten überschritten. Registrierte Benutzer haben keine Limits. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Loggen Sie sich ein</a> oder <a href="%SIGNUP%" data-fancybox="ajax">registrieren Sie</a> sich kostenlos.
+albums.album_images_not_allowed = Sie haben keinen Zugang zu diesem Album.
+albums.album_images_guest.private = Das ist ein privates Album des Benutzers %MEMBER%. Zugang zu den privaten Alben haben nur registrierte Benutzer. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Loggen Sie sich ein</a> oder <a href="%SIGNUP%" data-fancybox="ajax">registrieren Sie</a> sich kostenlos.
+albums.album_images_guest.premium = Das ist ein Premium-Album des Benutzers %MEMBER%. Zugang zu den Premium-Alben haben nur registrierte Benutzer. <br/><br/> <a href="%LOGIN%" data-fancybox="ajax">Loggen Sie sich ein</a> oder <a href="%SIGNUP%" data-fancybox="ajax">registrieren Sie</a> sich kostenlos.
+albums.album_images_tokens_not_enough.private = Das ist ein privates Album des Benutzers %MEMBER%. Den Zugang zu diesem Album können Sie für <em>%TOKENS_COST%</em> Tokens kaufen. <br/><br/> Sie haben jetzt <em>%TOKENS_AVAILABLE%</em> Tokens zur Verfügung. <br/> Sie brauchen noch <em>%TOKENS_LEFT%</em> Tokens.
+albums.album_images_tokens_not_enough.premium = Das ist ein Premium-Album des Benutzers %MEMBER%. Den Zugang zu diesem Album können Sie für <em>%TOKENS_COST%</em> Tokens kaufen. <br/><br/> Sie haben jetzt <em>%TOKENS_AVAILABLE%</em> Tokens zur Verfügung. <br/> Sie brauchen noch <em>%TOKENS_LEFT%</em> Tokens.
+albums.album_images_tokens_purchase.private = Das ist ein privates Album des Benutzers %MEMBER%. Den Zugang zu diesem Album können Sie für <em>%TOKENS_COST%</em> Tokens kaufen. <br/><br/> Sie haben jetzt <em>%TOKENS_AVAILABLE%</em> Tokens zur Verfügung. <br/> Bitte bestätigen Sie Ihren Wunsch, <em>%TOKENS_COST%</em> Tokens für dieses Album zu zahlen.
+albums.album_images_tokens_purchase.premium = Das ist ein Premium-Album des Benutzers %MEMBER%. Den Zugang zu diesem Album können Sie für <em>%TOKENS_COST%</em> Tokens kaufen. <br/><br/> Sie haben jetzt <em>%TOKENS_AVAILABLE%</em> Tokens zur Verfügung. <br/> Bitte bestätigen Sie Ihren Wunsch, <em>%TOKENS_COST%</em> Tokens für dieses Album zu zahlen.
+albums.album_images_premium_required.private = Das ist ein privates Album des Benutzers %MEMBER%. Zugang zu den privaten Alben haben nur <a href="%UPGRADE%" data-fancybox="ajax">Premium-Benutzer</a>.
+albums.album_images_premium_required.premium = Das ist ein Premium-Album des Benutzers %MEMBER%. Zugang zu den Premium-Alben haben nur <a href="%UPGRADE%" data-fancybox="ajax">Premium-Benutzer</a>.
+albums.album_images_friend_required = Das ist ein privates Album des Benutzers %MEMBER%. Zugang zu den privaten Videos haben nur die Freunde des Benutzers <a href="%PROFILE%">%MEMBER%</a>.
+albums.album_images_tokens_btn_spend = %TOKENS_COST% Tokens für dieses Album zahlen
+albums.album_images_tokens_btn_buy = Mehr Tokens kaufen
+albums.album_images_premium_btn_buy = Zum Premium-Benutzer upgraden
+
+albums.album_details_rate_like = Mag ich
+albums.album_details_rate_dislike = Mag ich nicht
+albums.album_details_rate_not_allowed = Sie können für dieses Album nicht stimmen
+albums.album_details_rating_votes = ([count]%1% Stimmen || 1: 1 Stimme[/count])
+albums.album_details_rating_message_success = Vielen Dank!
+albums.album_details_rating_message_error = IP hat bereits abgestimmt
+albums.album_details_tab_album_info = Albumdetails
+albums.album_details_tab_report_error = Album melden
+albums.album_details_tab_share = Teilen
+albums.album_details_tab_comments = Kommentare (%1%)
+albums.album_details_action_add_to_favourites.0 = Zu den Favoriten hinzufügen
+albums.album_details_action_add_to_favourites.1 = Später ansehen
+albums.album_details_action_delete_from_favourites = [x]
+albums.album_details_label_description = Beschreibung
+albums.album_details_label_images = Fotos
+albums.album_details_label_views = Aufrufe
+albums.album_details_label_added_date = Veröffentlicht
+albums.album_details_label_added_by = Benutzer
+albums.album_details_label_sponsor = Sponsor
+albums.album_details_label_categories = Kategorien
+albums.album_details_label_tags = Tags
+albums.album_details_label_models = Models
+albums.album_details_field_flag_action = Album melden
+albums.album_details_field_flag_action_flags.flag_inappropriate_album = Ungeeignetes
+albums.album_details_field_flag_action_flags.flag_error_album = Fehler
+albums.album_details_field_flag_action_flags.flag_copyrighted_album = Urheberrechtsverletzung
+albums.album_details_field_flag_action_flags.flag_other_album = Anders
+albums.album_details_field_flag_reason = Ursache (optional)
+albums.album_details_btn_send_flag = Absenden
+albums.album_details_field_link = Link zu diesem Album
+albums.album_details_field_bbcode = BB-Code
+albums.album_details_success_message_flag = Vielen Dank! Wir schätzen Ihre Hilfe sehr.
+
+albums.related_albums_title_default = Ähnliche Alben
+albums.related_albums_title_by_model = Weitere Alben mit %1%
+albums.related_albums_title_by_models = Weitere Alben mit %1% und %2%
+albums.related_albums_title_by_sponsor = Mehr Alben von %1%
+
+# ======================================================================================================================
+# Categories
+# ======================================================================================================================
+
+categories.list_title_by_sorting.avg_videos_popularity = Meistgesehene Kategorien
+categories.list_title_by_sorting.avg_albums_popularity = Meistgesehene Kategorien
+categories.list_title_by_sorting.avg_videos_rating = Bestbewertete Kategorien
+categories.list_title_by_sorting.avg_albums_rating = Bestbewertete Kategorien
+categories.list_title_by_sorting.total_videos = Kategorien mit mehr Videos
+categories.list_title_by_sorting.total_albums = Kategorien mit mehr Alben
+
+categories.list_sorting.title = Alphabetisch
+categories.list_sorting.avg_videos_popularity = Meistgesehene
+categories.list_sorting.avg_albums_popularity = Meistgesehene
+categories.list_sorting.avg_videos_rating = Bestbewertete
+categories.list_sorting.avg_albums_rating = Bestbewertete
+categories.list_sorting.total_videos = Mehr Videos
+categories.list_sorting.total_albums = Mehr Alben
+
+categories.list_switch_videos = Videos
+categories.list_switch_albums = Alben
+categories.list_label_videos = [count]%1% Videos || 1: 1 Video[/count]
+categories.list_label_albums = [count]%1% Alben || 1: 1 Album[/count]
+categories.list_label_no_image = keinen Avatar
+
+
+# ======================================================================================================================
+# Sponsors
+# ======================================================================================================================
+
+sponsors.list_title_by_sorting.cs_viewed = Meistgesehene Seiten
+sponsors.list_title_by_sorting.avg_videos_popularity = Meistgesehene Seiten
+sponsors.list_title_by_sorting.avg_albums_popularity = Meistgesehene Seiten
+sponsors.list_title_by_sorting.avg_videos_rating = Bestbewertete Seiten
+sponsors.list_title_by_sorting.avg_albums_rating = Bestbewertete Seiten
+sponsors.list_title_by_sorting.total_albums = Seiten mit mehr Alben
+
+sponsors.list_sorting.cs_viewed = Meistgesehene
+sponsors.list_sorting.avg_videos_popularity = Meistgesehene
+sponsors.list_sorting.avg_albums_popularity = Meistgesehene
+sponsors.list_sorting.rating = Bestbewertete
+sponsors.list_sorting.avg_albums_rating = Bestbewertete
+sponsors.list_sorting.total_albums = Mehr Alben
+
+sponsors.list_switch_videos = Videos
+sponsors.list_switch_albums = Alben
+sponsors.list_label_videos = [count]%1% Videos || 1: 1 Video[/count]
+sponsors.list_label_albums = [count]%1% Alben || 1: 1 Album[/count]
+sponsors.list_label_no_image = keinen Avatar
+
+
+sponsors.info_title = %1%
+sponsors.info_criteria1 = Inhaltsqualität
+sponsors.info_criteria2 = Inhaltsmenge
+sponsors.info_criteria3 = Originalität
+sponsors.info_criteria4 = Review-Rating
+sponsors.info_link = Webseite des Sponsors
+sponsors.info_no_description = Keine Beschreibung
+sponsors.info_no_image = Keinen Avatar
+sponsors.info_action_subscribe = Abonnieren
+sponsors.info_action_unsubscribe = Abo beenden
+
+# ======================================================================================================================
+# Channels
+# ======================================================================================================================
+
+channels.list_title_by_sorting.title = Kanäle alphabetisch
+channels.list_title_by_sorting.dvd_viewed = Meistgesehene Kanäle
+channels.list_title_by_sorting.avg_videos_popularity = Meistgesehene Kanäle
+channels.list_title_by_sorting.rating = Bestbewertete Kanäle
+channels.list_title_by_sorting.avg_videos_rating = Bestbewertete Kanäle
+channels.list_title_by_sorting.total_videos = Kanäle mit mehr Videos
+
+channels.list_sorting.title = Alphabetisch
+channels.list_sorting.dvd_viewed = Meistgesehene
+channels.list_sorting.avg_videos_popularity = Meistgesehene
+channels.list_sorting.rating = Bestbewertete
+channels.list_sorting.avg_videos_rating = Bestbewertete
+channels.list_sorting.total_videos = Mehr Videos
+
+channels.list_label_videos = [count]%1% Videos || 1: 1 Video[/count]
+channels.list_label_no_image = keinen Avatar
+channels.list_action_edit = Bearb.
+channels.list_action_delete = Löschen
+channels.list_action_delete_confirm = Bitte bestätigen Sie das Löschen des Kanals "%1%" von unserer Webseite.
+channels.list_action_select_all = Alle auswählen
+channels.list_action_delete_selected = Ausgewählte löschen
+channels.list_action_delete_selected_confirm = Bitte bestätigen Sie das Löschen von [count]%1% Kanälen || 1: 1 Kanal[/count] von unserer Webseite.
+channels.list_action_create_channel = Neuer Kanal...
+
+channels.info_title = %1%
+channels.info_no_description = Keine Beschreibung
+channels.info_no_image = Keinen Avatar
+channels.info_owner = %1%
+channels.info_website = Webseite des Kanals
+channels.info_action_subscribe = Abonnieren
+channels.info_action_unsubscribe = Abbestellen
+channels.info_action_upload = ein Video in den Kanal hochladen
+channels.info_action_upload_friends = Nur die Freunde des Benutzers %1% können Videos in diesen Kanal hochladen
+
+# ======================================================================================================================
+# Models
+# ======================================================================================================================
+
+models.list_title_by_sorting.avg_albums_popularity = Meistgesehene Models
+models.list_title_by_sorting.rating = Bestbewertete Models
+models.list_title_by_sorting.avg_videos_rating = Bestbewertete Models
+models.list_title_by_sorting.avg_albums_rating = Bestbewertete Models
+models.list_title_by_sorting.total_albums = Models mit mehr Alben
+
+models.list_title_by_section_sorting.model_viewed = Meistgesehene Models mit "%1%"
+models.list_title_by_section_sorting.avg_videos_popularity = Meistgesehene Models mit "%1%"
+models.list_title_by_section_sorting.avg_albums_popularity = Meistgesehene Models mit "%1%"
+models.list_title_by_section_sorting.rating = Bestbewertete Models mit "%1%"
+models.list_title_by_section_sorting.avg_videos_rating = Bestbewertete Models mit "%1%"
+models.list_title_by_section_sorting.avg_albums_rating = Bestbewertete Models mit "%1%"
+models.list_title_by_section_sorting.total_albums = Models mit "%1%" mit mehr Alben
+
+models.list_sorting.avg_albums_popularity = Meistgesehene
+models.list_sorting.avg_albums_rating = Bestbewertete
+models.list_sorting.total_albums = Mehr Alben
+
+models.list_switch_videos = Videos
+models.list_switch_albums = Alben
+models.list_label_videos = [count]%1% Videos || 1: 1 Video[/count]
+models.list_label_albums = [count]%1% Alben || 1: 1 Album[/count]
+
+
+models.alphabet_title = Models A-Z
+models.alphabet_letters = array(A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z)
+
+models.info_title = %1%
+models.info_line2 = Stadt
+models.info_line3 = Alter
+models.info_line4 = Höhe
+models.info_line5 = Gewicht
+models.info_website = Webseite des Models
+models.info_na = Keine Angaben
+models.info_no_description = Keine Beschreibung
+models.info_no_image = Keinen Avatar
+models.info_action_subscribe = Abonnieren
+models.info_action_unsubscribe = Abo beenden
+
+# ======================================================================================================================
+# Tags
+# ======================================================================================================================
+
+tags.list_switch_videos = Videos
+tags.list_switch_albums = Alben
+tags.list_title = Tags
+tags.alphabet_letters = array(#,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z)
+tags.label_all_tags = Alle Tags anzeigen
+
+# ======================================================================================================================
+# Comments
+# ======================================================================================================================
+
+comments.action_edit = Bearbeiten
+comments.label_anonymous_user = Anonymus
+comments.label_comment_deleted = Dieser Kommentar wurde gelöscht.
+
+comments.edit_popup_title = Kommentare bearbeiten
+comments.btn_add_comment = Kommentar hinzufügen
+comments.btn_send = Absenden
+comments.field_comments = Kommentare
+comments.field_comments_hint_count = [count]%1% Kommentare || 1: 1 Kommentar[/count]
+comments.field_comments_hint_not_allowed = Sie dürfen keine Kommentare hinzufügen
+comments.field_anonymous_name = Ihr Name
+comments.field_anonymous_name_hint = Geben Sie Ihren Namen ein, um den persönlichen Kommentar zu erstellen
+comments.field_comment = Kommentar
+comments.success_message = Vielen Dank! Ihr Kommentar wurde zur Prüfung vorgelegt.
+
+# ======================================================================================================================
+# Playlists
+# ======================================================================================================================
+
+playlists.list_title_by_sorting.last_content_date = Kürzlich aktualisierte Playlists
+playlists.list_title_by_sorting.rating = Bestbewertete Playlists
+playlists.list_title_by_sorting.playlist_viewed = Meistgesehene Playlists
+playlists.list_title_by_sorting.total_videos = Playlists mit mehr Videos
+playlists.list_title_by_sorting.most_commented = Meistkommentierte Playlists
+
+playlists.list_sorting.last_content_date = Kürzlich aktualisierte
+playlists.list_sorting.rating = Bestbewertete
+playlists.list_sorting.playlist_viewed = Meistgesehene
+playlists.list_sorting.total_videos = Mehr Videos
+playlists.list_sorting.most_commented = Meistkommentierte
+
+playlists.list_sorting_private. = Alle Playlists
+playlists.list_sorting_private.all = Alle Playlists
+playlists.list_sorting_private.0 = Öffentliche
+playlists.list_sorting_private.1 = Private
+
+playlists.list_label_private = Privat
+playlists.list_label_disabled = Inaktive
+playlists.list_label_no_videos = Keine Videos
+playlists.list_label_videos = [count]%1% Videos || 1: 1 Video[/count]
+playlists.list_action_edit = Bearb.
+playlists.list_action_delete = Löschen
+playlists.list_action_delete_confirm = Bitte bestätigen Sie das Löschen der Playlist "%1%" von unserer Webseite.
+playlists.list_action_select_all = Alle auswählen
+playlists.list_action_delete_selected = Ausgewählte löschen
+playlists.list_action_delete_selected_confirm = Bitte bestätigen Sie das Löschen von [count]%1% Playlists || 1: 1 Playlist[/count] von unserer Webseite.
+playlists.list_action_create_playlist = Neue Playlist...
+
+playlists.playlist_details_rate_like = Mag ich
+playlists.playlist_details_rate_dislike = Mag ich nicht
+playlists.playlist_details_rating_votes = ([count]%1% Stimmen || 1: 1 Stimme[/count])
+playlists.playlist_details_rating_message_success = Vielen Dank!
+playlists.playlist_details_rating_message_error = IP hat bereits abgestimmt
+playlists.playlist_details_tab_playlist_info = Playlist-Details
+playlists.playlist_details_tab_share = Teilen
+playlists.playlist_details_tab_comments = Kommentare (%1%)
+playlists.playlist_details_action_subscribe = Abonnieren
+playlists.playlist_details_action_unsubscribe = Abo beenden
+playlists.playlist_details_label_no_videos = Es gibt keine Videos in dieser Playlist.
+playlists.playlist_details_label_loading = Laden des Videos...
+playlists.playlist_details_label_description = Beschreibung
+playlists.playlist_details_label_videos = Videos
+playlists.playlist_details_label_views = Aufrufe
+playlists.playlist_details_label_content_date = Aktualisiert
+playlists.playlist_details_label_added_by = Benutzer
+playlists.playlist_details_label_categories = Kategorien
+playlists.playlist_details_label_tags = Tags
+playlists.playlist_details_field_link = Link zu dieser Playlist
+playlists.playlist_details_field_bbcode = BB-Code
+
+# ======================================================================================================================
+# Subscriptions
+# ======================================================================================================================
+
+subscriptions.list_action_delete = Abo beenden
+subscriptions.list_action_delete_confirm = Bitte bestätigen Sie das Löschen des Abos für "%1%".
+subscriptions.list_action_select_all = Alle auswählen
+subscriptions.list_action_delete_selected = Ausgewählte beenden
+subscriptions.list_action_delete_selected_confirm = Bitte bestätigen Sie das Löschen der Abos für [count]%1% Objekte || 1: 1 Objekt[/count].
+
+# ======================================================================================================================
+# Memberzone
+# ======================================================================================================================
+
+memberzone.no_avatar = kein Foto
+memberzone.search_members_title = Freunde finden
+memberzone.search_members_label_country = Land
+memberzone.search_members_label_city = Stadt
+memberzone.search_members_age = Alter
+memberzone.search_members_age_interval = -
+memberzone.search_members_label_only_with_avatar = Nur mit Foto
+memberzone.search_members_btn_search = Suchen
+memberzone.latest_comments_title = Letzte Kommentare
+
+memberzone.list_title_by_sorting.added_date = Neue Benutzer
+memberzone.list_title_by_sorting.display_name = Benutzer alphabetisch
+memberzone.list_title_by_sorting.profile_viewed = Meistgesehene Benutzerprofile
+memberzone.list_title_by_sorting.video_viewed = Benutzer mit den populärsten Inhalten
+memberzone.list_title_by_sorting.activity = Die aktivsten Benutzer
+
+memberzone.list_sorting.added_date = Neue
+memberzone.list_sorting.display_name = Alphabetisch
+memberzone.list_sorting.profile_viewed = Meistgesehene
+memberzone.list_sorting.video_viewed = Populäre Inhalte
+memberzone.list_sorting.activity = Aktive
+
+memberzone.list_label_new_messages = Neue Nachrichten
+memberzone.list_action_delete = Löschen
+memberzone.list_action_delete_confirm = Bitte bestätigen Sie das Löschen des Benutzers %1% aus Ihrem Freundeskreis.
+memberzone.list_action_select_all = Alle auswählen
+memberzone.list_action_delete_selected = Ausgewählte löschen
+memberzone.list_action_delete_selected_confirm = Bitte bestätigen Sie das Löschen von [count]%1% Benutzern || 1: 1 Benutzer[/count] aus Ihrem Freundeskreis.
+
+memberzone.member_menu_title = Benutzermenü
+memberzone.member_menu_title_own = Mein Menü
+memberzone.member_menu_profile = Profil-Übersicht
+memberzone.member_menu_purchases = Käufe
+memberzone.member_menu_videos = Videos
+memberzone.member_menu_albums = Alben
+memberzone.member_menu_friends = Freunde
+memberzone.member_menu_fav_videos.0 = Lieblingsvideos
+memberzone.member_menu_fav_videos.1 = Videos zum späteren Ansehen
+memberzone.member_menu_fav_albums.0 = Lieblingsalben
+memberzone.member_menu_fav_albums.1 = Alben zum späteren Ansehen
+memberzone.member_menu_playlists = Playlists
+memberzone.member_menu_channels = Kanäle
+memberzone.member_menu_subscriptions = Abos
+memberzone.member_menu_messages = Nachrichten
+memberzone.member_menu_many_items = 99+
+
+memberzone.profile_member_title = %1%'s Profil
+memberzone.profile_member_fav_videos.0 = %1%'s Lieblingsvideos (%2%)
+memberzone.profile_member_fav_videos.1 = %1%'s Videos zum späteren Ansehen (%2%)
+memberzone.profile_member_playlist_videos = %1%'s Playlist <a href="%PLAYLIST%">%3%</a> (%2%)
+memberzone.profile_member_fav_albums.0 = %1%'s Lieblingsalben (%2%)
+memberzone.profile_member_fav_albums.1 = %1%'s Alben zum späteren Ansehen (%2%)
+memberzone.profile_member_videos = %1%'s Videos (%2%)
+memberzone.profile_member_videos_public = %1%'s öffentliche Videos (%2%)
+memberzone.profile_member_videos_private = %1%'s private Videos (%2%)
+memberzone.profile_member_videos_premium = %1%'s Premium-Video (%2%)
+memberzone.profile_member_albums = %1%'s Alben (%2%)
+memberzone.profile_member_albums_public = %1%'s öffentliche Alben (%2%)
+memberzone.profile_member_albums_private = %1%'s private Alben (%2%)
+memberzone.profile_member_albums_premium = %1%'s Premium-Alben (%2%)
+memberzone.profile_member_friends = %1%'s Freunde (%2%)
+memberzone.profile_member_playlists = %1%'s Playlists (%2%)
+memberzone.profile_member_channels = %1%'s Kanäle (%2%)
+
+memberzone.profile_member_label_unknown = Keine Info
+memberzone.profile_member_label_country = Land
+memberzone.profile_member_label_city = Stadt
+memberzone.profile_member_label_age = Alter
+memberzone.profile_member_label_gender = Geschlecht
+memberzone.profile_member_label_gender_values.0 = Keine Info
+memberzone.profile_member_label_gender_values.1 = Männlich
+memberzone.profile_member_label_gender_values.2 = Weiblich
+memberzone.profile_member_label_relationship_status = Familienstand
+memberzone.profile_member_label_relationship_status_values.0 = Keine Info
+memberzone.profile_member_label_relationship_status_values.1 = Single
+memberzone.profile_member_label_relationship_status_values.2 = Verheiratet
+memberzone.profile_member_label_relationship_status_values.3 = Offen
+memberzone.profile_member_label_relationship_status_values.4 = Geschieden
+memberzone.profile_member_label_relationship_status_values.5 = Verwitwet
+memberzone.profile_member_label_orientation = Sexuelle Ausrichtung
+memberzone.profile_member_label_orientation_values.0 = Keine Info
+memberzone.profile_member_label_orientation_values.1 = Nicht sicher
+memberzone.profile_member_label_orientation_values.2 = Heterosexuell
+memberzone.profile_member_label_orientation_values.3 = Schwul
+memberzone.profile_member_label_orientation_values.4 = Lesbisch
+memberzone.profile_member_label_orientation_values.5 = Bisexuell
+memberzone.profile_member_label_joined = ist beigetreten
+memberzone.profile_member_label_content = hat gepostet
+memberzone.profile_member_label_favourites = Favoriten
+memberzone.profile_member_label_n_videos = [count]%1% Videos || 1: 1 Video[/count]
+memberzone.profile_member_label_n_albums = [count]%1% Alben || 1: 1 Album[/count]
+memberzone.profile_member_label_n_channels = [count]%1% Kanäle || 1: 1 Kanal[/count]
+memberzone.profile_member_label_n_playlists = [count]%1% Playlists || 1: 1 Playlist[/count]
+memberzone.profile_member_label_n_nothing = nichts
+memberzone.profile_member_label_about_me = Über mich
+
+memberzone.profile_member_action_subscribe = Abonnieren
+memberzone.profile_member_action_unsubscribe = Abo beenden
+memberzone.profile_member_action_send_message = Nachricht absenden...
+memberzone.profile_member_action_add_to_friends = Als Freund hinzufügen...
+memberzone.profile_member_action_edit = Bearbeiten...
+memberzone.profile_member_action_edit_personal = Profil
+memberzone.profile_member_action_edit_password = Passwort
+memberzone.profile_member_action_edit_email = E-Mail
+memberzone.profile_member_action_delete_profile = Profil löschen
+
+memberzone.profile_my_title = Mein Profil
+memberzone.profile_my_fav_videos.0 = Meine Lieblingsvideos (%2%)
+memberzone.profile_my_fav_videos.1 = Meine Lieblingsvideos zum späteren Ansehen (%2%)
+memberzone.profile_my_playlist_videos = Meine Playlist <a href="%PLAYLIST%">%3%</a> (%2%)
+memberzone.profile_my_fav_albums.0 = Meine Lieblingsalben (%2%)
+memberzone.profile_my_fav_albums.1 = Meine Lieblingsalben zum späteren Ansehen (%2%)
+memberzone.profile_my_videos = Meine Videos (%2%)
+memberzone.profile_my_videos_public = Meine öffentliche Videos (%2%)
+memberzone.profile_my_videos_private = Meine private Videos (%2%)
+memberzone.profile_my_videos_premium = Meine Premium-Videos (%2%)
+memberzone.profile_my_albums = Meine Alben (%2%)
+memberzone.profile_my_albums_public = Meine öffentliche Alben (%2%)
+memberzone.profile_my_albums_private = Meine private Alben (%2%)
+memberzone.profile_my_albums_premium = Meine Premium-Alben (%2%)
+memberzone.profile_my_friends = Meine Freunde (%2%)
+memberzone.profile_my_playlists = Meine Playlists (%2%)
+memberzone.profile_my_playlists_public = Meine öffentliche Playlists (%2%)
+memberzone.profile_my_playlists_private = Meine private Playlists (%2%)
+memberzone.profile_my_channels = Meine Kanäle (%2%)
+memberzone.profile_my_channel_videos = <a href="%CHANNELS%">Meine Kanäle</a> / Kanal <a href="%CHANNEL%">%3%</a> bearbeiten (%2%)
+memberzone.profile_my_subscriptions = Meine Abos (%2%)
+memberzone.profile_my_videos_from_subscriptions = Videos aus meinen Abos (%2%)
+memberzone.profile_my_albums_from_subscriptions = Alben aus meinen Abos (%2%)
+memberzone.profile_my_purchased_videos = Meine gekauften Videos (%2%)
+memberzone.profile_my_purchased_albums = Meine gekauften Alben (%2%)
+memberzone.profile_my_messages = Meine Nachrichten (%2%)
+memberzone.profile_my_conversation = Konversation mit <a href="%PROFILE%">%3%</a>
+
+memberzone.access_packages.free = Vielen Dank, ich möchte den kostenlosen Zugriff haben
+
+memberzone.messages_deleted = Diese Nachricht wurde gelöscht.
+memberzone.messages_unread = (ungelesen)
+memberzone.messages_no_data = Keine Nachrichten.
+memberzone.messages_system_types_received.1 = Benutzer %1% lädt Sie zum Freundeskreis ein.
+memberzone.messages_system_types_received.2 = Benutzer %1% hat Ihre Einladung abgelehnt.
+memberzone.messages_system_types_received.3 = Benutzer %1% hat Sie aus dem Freundeskreis entfernt.
+memberzone.messages_system_types_received.4 = Benutzer %1% hat Ihre Einladung angenommen und wurde zu Ihrem Freundeskreis hinzugefügt.
+memberzone.messages_system_types_sent.1 = Sie haben den Benutzer %2% zu Ihrem Freundeskreis eingeladen.
+memberzone.messages_system_types_sent.2 = Sie haben die Einladung des Benutzers %2% abgelehnt.
+memberzone.messages_system_types_sent.3 = Sie haben den Benutzer %2% aus Ihrem Freundeskreis entfernt.
+memberzone.messages_system_types_sent.4 = Sie haben die Einladung des Benutzers %2% angenommen und wurden zum seinem/ihrem Freundeskreis hinzugefügt.
+memberzone.messages_action_edit = Optionen...
+memberzone.messages_action_edit_delete = Nachrichtenverlauf löschen
+memberzone.messages_action_edit_delete_confirm = Bitte bestätigen Sie das Löschen des ganzen Nachrichtenverlaufs mit %1%.
+memberzone.messages_action_edit_ignore = Ignorieren
+memberzone.messages_action_edit_ignore_confirm = Bitte bestätigen Sie, dass Sie %1% ignorieren möchten. Sie werden mehr keine Nachrichten von diesem Benutzer erhalten.
+
+memberzone.send_message_popup_title = Nachricht an %1% senden
+memberzone.add_to_friends_popup_title = %1% zu Ihrem Freundeskreis einladen
+memberzone.field_message = Nachricht
+memberzone.field_invitation = Nachricht
+memberzone.field_invitation_hint = Text der Einladung (optional)
+memberzone.btn_send = Absenden
+memberzone.btn_invite = Einladen
+memberzone.btn_confirm = Annehmen
+memberzone.btn_reject = Ablehnen
+memberzone.btn_delete = Löschen
+memberzone.btn_delete_confirm = Bitte bestätigen Sie die Entfernung des Benutzers %1% aus Ihrem Freundeskreis.
+
+memberzone.info_friend = Benutzer %1% ist in Ihrem Freundeskreis.
+memberzone.info_friend_invitation_sent = Die Einladung zu Ihrem Freundeskreis wurde an %1% gesendet.
+memberzone.info_friend_invitation_received = Benutzer %1% lädt Sie zum Freundeskreis ein.
+
+# ======================================================================================================================
+# Forms
+# ======================================================================================================================
+
+signup.title = Registrierung
+signup.sub_title_account = Profildaten
+signup.sub_title_premium = Wählen Sie das Premium-Paket aus
+signup.sub_title_personal = Persönliche Daten
+signup.field_username = Benutzername
+signup.field_username_hint = Ihr Login, Sie können Ihre E-Mail als Login verwenden
+signup.field_password = Passwort
+signup.field_password_hint = mindestens 5 Zeichen
+signup.field_password2 = Passwortbestätigung
+signup.field_password2_hint = Passwort wiederholen
+signup.field_email = E-Mail
+signup.field_email_hint = wird zur Wiederherstellung Ihres Passworts genutzt
+signup.field_email_hint2 = wird als Login genutzt
+signup.field_access_code = Zugangscode
+signup.field_display_name = Nickname
+signup.field_display_name_hint = andere Benutzer werden nur ihn sehen
+signup.field_avatar = Foto
+signup.field_avatar_hint = Min. Größe: %1%
+signup.field_country = Land
+signup.field_city = Stadt
+signup.field_gender = Geschlecht
+signup.field_gender_values.1 = Männlich
+signup.field_gender_values.2 = Weiblich
+signup.field_relationship_status = Familienstand
+signup.field_relationship_status_values.1 = Single
+signup.field_relationship_status_values.2 = Verheiratet
+signup.field_relationship_status_values.3 = Offen
+signup.field_relationship_status_values.4 = Geschieden
+signup.field_relationship_status_values.5 = Verwitwet
+signup.field_birth_date = Geburtstag
+signup.btn_signup = Registrierung
+signup.success_message_active_member = Vielen Dank! Sie sind aktiver Benutzer unserer Seite geworden.
+signup.success_message_premium_member = Vielen Dank! Sie sind Premium-Benutzer unserer Seite geworden.
+signup.success_message_not_confirmed_member = Vielen Dank! Sie sind nur einen Schritt davon entfernt, zum aktiven Benutzer unserer Webseite zu werden. Die Nachricht mit allen zur Aktivierung Ihres Profils erforderlichen Informationen wurde an Ihre E-Mail-Adresse gesendet. Bitte folgen Sie den Anweisungen in dieser Nachricht. Wenn Sie keine E-Mail erhalten haben, kontaktieren Sie uns bitte.
+
+login.title = Einloggen
+login.field_username = Benutzername
+login.field_username_hint = geben Sie Ihr Login ein
+login.field_password = Passwort
+login.field_remember_me = An mich erinnern
+login.btn_log_in = Einloggen
+login.link_join_now = Noch nicht angemeldet? Jetzt kostenlos registrieren!
+login.link_reset_password = Haben Sie Ihr Passwort vergessen?
+login.link_resend_confirmation = Haben Sie keine Bestätigungsemail erhalten?
+login.error_message_only_for_members = Diese Funktion ist leider nur für registrierte Benutzer verfügbar.
+
+reset_password.title = Passwort zurücksetzen
+reset_password.field_email = E-Mail
+reset_password.field_email_hint = Bitte geben Sie die E-Mail ein, die Sie bei der Registrierung angegeben haben
+reset_password.btn_reset_password = Zurücksetzen
+reset_password.success_message = Vielen Dank! Das neue Passwort wurde an Ihre E-Mail-Adresse gesendet. Bitte folgen Sie den Anweisungen in dieser Nachricht. Wenn Sie keine Nachricht erhalten haben, kontaktieren Sie uns bitte.
+
+resend_confirmation.title = Bestätigungsemail erneut schicken
+resend_confirmation.field_email = E-Mail
+resend_confirmation.field_email_hint = geben Sie die E-Mail ein, die Sie bei der Registrierung angegeben haben
+resend_confirmation.btn_resend_confirmation = E-Mail-Nachricht mit Anweisungen versenden
+resend_confirmation.success_message = Vielen Dank! Die zur Aktivierung Ihres Profils erforderlichen Informationen wurden an Ihre E-Mail-Adresse gesendet. Bitte folgen Sie den Anweisungen in dieser Nachricht. Haben Sie keine Bestätigungsemail erhalten, kontaktieren Sie uns bitte.
+
+upgrade.title = Premium-Paket
+upgrade.success_message_active_member = Vielen Dank! Ihre Zahlung wurde erfolgreich abegschlossen.
+upgrade.success_message_premium_member = Vielen Dank! Ihre Zahlung wurde erfolgreich abegschlossen. Sie sind Premium-Benutzer unserer Webseite geworden.
+upgrade.btn_purchase = Kaufen
+
+feedback.title = Feedback
+feedback.field_message = Ihre Nachricht
+feedback.field_message_hint = Sie können Ihre Meinung über unsere Webseite äußern oder Fehler melden
+feedback.field_email = E-Mail
+feedback.field_email_hint_optional = Geben Sie Ihre E-Mail ein, wenn Sie eine Antwort von uns erhalten wollen
+feedback.field_email_hint_required = Geben Sie Ihre E-Mail ein
+feedback.field_custom1 = Zusatzfeld 1
+feedback.field_custom1_hint = Hinweis
+feedback.field_custom2 = Zusatzfeld 2
+feedback.field_custom2_hint = Hinweis
+feedback.field_custom3 = Zusatzfeld 3
+feedback.field_custom3_hint = Hinweis
+feedback.field_custom4 = Zusatzfeld 4
+feedback.field_custom4_hint = Hinweis
+feedback.field_custom5 = Zusatzfeld 5
+feedback.field_custom5_hint = Hinweis
+feedback.btn_send = Absenden
+feedback.success_message = Vielen Dank! Wir schätzen Ihre Meinung hoch und werden in kurzer Zeit antworten.
+
+edit_playlist.title_create_playlist = Neue Playlist
+edit_playlist.title_edit_playlist = Playlist bearbeiten
+edit_playlist.field_title = Name
+edit_playlist.field_description = Beschreibung
+edit_playlist.field_category = Kategorie
+edit_playlist.field_categories = Kategorien
+edit_playlist.field_categories_hint = Sie können max. %1% Kategorien wählen
+edit_playlist.field_tags = Tags
+edit_playlist.field_tags_hint = Tags sind mit Kommas getrennt zu sein
+edit_playlist.field_is_private = Sichtbarkeitsbereich
+edit_playlist.field_is_private_values.0 = Öffentlich, für alle Benutzer sichtbar
+edit_playlist.field_is_private_values.1 = Privat, nur für Sie
+edit_playlist.btn_create_playlist = Erstellen
+edit_playlist.btn_edit_playlist = Speichern
+edit_playlist.success_message = Die Daten der Playlist "%1%" wurden geändert.
+edit_playlist.success_message_create = Die Playlist "%1%" ist erstellt.
+
+select_playlist.title = Auswahl der Playlist
+select_playlist.label_new_playlist = Neue Playlist...
+select_playlist.label_private = Privat
+select_playlist.label_public = Öffentliche
+select_playlist.label_videos = [count]%1% Videos || 1: 1 Video[/count]
+select_playlist.btn_select = Auswählen
+
+edit_channel.title_create_channel = Neuer Kanal
+edit_channel.title_edit_channel = Kanal bearbeiten
+edit_channel.field_title = Name
+edit_channel.field_description = Beschreibung
+edit_channel.field_cover1_front = Screenshot 1
+edit_channel.field_cover1_front_hint = für die Liste, min. %1%
+edit_channel.field_cover2_front = Screenshot 2
+edit_channel.field_cover2_front_hint = für die Ansichtsseite, min. %1%
+edit_channel.field_category = Kategorie
+edit_channel.field_categories = Kategorien
+edit_channel.field_categories_hint = Sie können max. %1% Kategorien wählen
+edit_channel.field_tags = Tags
+edit_channel.field_tags_hint = Tags sind mit Kommas getrennt zu sein
+edit_channel.field_website = Webseite des Kanals
+edit_channel.field_website_hint = Link zum Kanal
+edit_channel.field_is_video_upload_allowed = Wer darf Videos auf dieses Kanal hinzufügen
+edit_channel.field_is_video_upload_allowed_values.0 = Alle Benutzer
+edit_channel.field_is_video_upload_allowed_values.1 = nur Ihre Freunde
+edit_channel.field_is_video_upload_allowed_values.2 = nur Sie
+edit_channel.btn_create_channel = Erstellen
+edit_channel.btn_edit_channel = Speichern
+edit_channel.success_message = Angaben des Kanals "%1%" wurden geändert.
+edit_channel.success_message_create = Kanal "%1%" wurde erstellt.
+
+edit_profile.title_edit_profile = Profil bearbeiten
+edit_profile.title_edit_password = Passwort ändern
+edit_profile.title_edit_email = E-Mail ändern
+edit_profile.sub_title_display = Profildarstellung
+edit_profile.sub_title_more = Mehr über Sie
+edit_profile.field_old_password = Aktuelles Passwort
+edit_profile.field_old_email = Aktuelle E-Mail
+edit_profile.field_email = Neue E-Mail
+edit_profile.field_password = Neues Passwort
+edit_profile.field_password_hint = mindestens 5 Zeichen
+edit_profile.field_password2 = Bestätigung des neuen Passworts
+edit_profile.field_password2_hint = Passwort wiederholen
+edit_profile.field_display_name = Nickname
+edit_profile.field_display_name_hint = wie andere Benutzer Ihren Namen sehen werden
+edit_profile.field_avatar = Foto
+edit_profile.field_avatar_hint = min. Größe: %1%
+edit_profile.field_country = Land
+edit_profile.field_city = Stadt
+edit_profile.field_gender = Geschlecht
+edit_profile.field_gender_values.1 = Männlich
+edit_profile.field_gender_values.2 = Weiblich
+edit_profile.field_relationship_status = Familienstand
+edit_profile.field_relationship_status_values.1 = Single
+edit_profile.field_relationship_status_values.2 = Verheiratet
+edit_profile.field_relationship_status_values.3 = Offen
+edit_profile.field_relationship_status_values.4 = Geschieden
+edit_profile.field_relationship_status_values.5 = Verwitwet
+edit_profile.field_orientation = Sexuelle Ausrichtung
+edit_profile.field_orientation_values.1 = Nicht sicher
+edit_profile.field_orientation_values.2 = Heterosexuell
+edit_profile.field_orientation_values.3 = Schwul
+edit_profile.field_orientation_values.4 = Lesbisch
+edit_profile.field_orientation_values.5 = Bisexuell
+edit_profile.field_birth_date = Geburtsdatum
+edit_profile.field_about_me = Erzählen Sie uns mehr über sich
+edit_profile.btn_change = Ändern
+edit_profile.success_message_changed_profile = Ihre Profildaten wurden geändert.
+edit_profile.success_message_changed_password = Ihr Passwort wurde geändert.
+edit_profile.success_message_changed_email = Ihre E-Mail wurde geändert.
+edit_profile.success_message_changed_email_confirm = Die zur Aktivierung der Änderung des Passworts erforderlichen Informationen wurden an Ihre neue E-Mail-Adresse gesendet. Bitte folgen Sie den Anweisungen in dieser Nachricht. Wenn Sie keine E-Mail erhalten haben, kontaktieren Sie uns bitte.
+
+delete_profile.title = Profil löschen
+delete_profile.field_reason = Ursache
+delete_profile.field_reason_hint = Bitte teilen Sie uns mit, warum Sie Ihr Profil löschen wollen
+delete_profile.btn_request = Antrag absenden
+delete_profile.success_message_submitted_request = Ein Antrag auf Profil-Löschung wurde abgesendet. Bitte beachten Sie, dass die Benutzerprofile von der Administration der Webseite manuell gelöscht werden.
+
+email_links.title_confirm_signup = Profil bestätigen
+email_links.title_confirm_reset_password = Passwort ändern
+email_links.title_confirm_unblock = Profil freigeben
+email_links.title_confirm_change_email = E-Mail ändern
+email_links.message_confirm_signup_successful = Vielen Dank! Ihr Profil wurde bestätigt. Sie sind aktiver Benutzer unserer Webseite geworden.
+email_links.message_confirm_reset_password_successful = Vielen Dank! Ihr Passwort wurde verändert. Nun können Sie ein neues Passwort verwenden.
+email_links.message_confirm_unblock_successful = Vielen Dank! Ihr Profil wurde freigegeben.
+email_links.message_confirm_email_change_successful = Vielen Dank! Ihre E-Mail wurde geändert.
+email_links.message_confirm_error = Ungültiger Bestätigungs-Link. Vielleicht versuchen Sie ihn erneut verwenden? Kontaktieren Sie uns bitte.
+
+billing_links.title_payment_successful = Erfolgreiche Zahlung
+billing_links.title_payment_failed = Abgelehnte Zahlung
+billing_links.message_payment_successful = Vielen Dank! Ihre Zahlung wurde erfolgreich abgeschlossen.
+billing_links.message_payment_failed = Leider wurde Ihre Zahlung vom unserem Zahlungsprozessor abgelehnt. Kontaktieren Sie uns bitte.
+
+edit_video.title_upload_step1 = <a href="%VIDEOS%">Meine Videos</a> / Video-Upload
+edit_video.title_upload_channel_step1 = <a href="%CHANNEL%">%1%</a> / Video-Upload
+edit_video.title_edit = <a href="%VIDEOS%">Meine Videos</a> / Video <a href="%VIDEO%">%1%</a> bearbeiten
+edit_video.sub_title_upload = Videodatei-Upload
+edit_video.sub_title_info = Info über Video
+edit_video.sub_title_screenshots = Video-Screenshots
+edit_video.sub_title_preview = Video-Übersicht
+edit_video.sub_title_rules = Uploadregeln
+edit_video.field_upload_option_file = Datei von der lokalen Festplatte hochladen
+edit_video.field_upload_option_file_hint = Wählen oder ziehen Sie die Datei
+edit_video.field_upload_option_url = Datei aus dem Internet hochladen
+edit_video.field_upload_option_url_hint = Geben Sie die URL der Videodatei an
+edit_video.field_upload_option_embed = Video von anderer Website einbetten
+edit_video.field_embed_code = Einbettungscode
+edit_video.field_embed_code_hint = Geben Sie iFrame-Einbettungscode ein
+edit_video.field_embed_duration = Dauer
+edit_video.field_embed_duration_hint = Geben Sie die Dauer in Sekunden oder im Format MM:SS oder HH:MM:SS ein
+edit_video.field_embed_screenshot = Screenshot
+edit_video.field_embed_screenshot_hint = JPG, Min. Dateigröße: %1%
+edit_video.field_file_info = %1%, %2%, %3%
+edit_video.field_title = Name
+edit_video.field_description = Beschreibung
+edit_video.field_category = Kategorie
+edit_video.field_categories = Kategorien
+edit_video.field_categories_hint = Sie können max. %1% Kategorien wählen
+edit_video.field_tags = Tags
+edit_video.field_tags_hint = Tags sind mit Kommas getrennt zu sein
+edit_video.field_models = Models
+edit_video.field_models_hint = Wählen Sie die Models für dieses Video aus
+edit_video.field_sponsor = Sponsor des Videos
+edit_video.field_channel = Kanal
+edit_video.field_screenshot = Haupt-Screenshot ändern
+edit_video.field_screenshot_hint = JPG, min. Größe: %1%
+edit_video.field_is_private = Sichtbarkeitsbereich
+edit_video.field_is_private_values.0 = Öffentlich, für alle Benutzer sichtbar
+edit_video.field_is_private_values.1 = Privat, nur für registrierte Benutzer verfügbar
+edit_video.field.upload_rules.1 = Bitte laden Sie nur Videos hoch, die Sie selber gemacht haben oder zu deren Verwendung Sie berechtigt sind.
+edit_video.field.upload_rules.2 = Alle Videos können von der Administration der Webseite ohne vorherige Ankündigung gelöscht werden.
+edit_video.label_disabled = Inaktiv
+edit_video.label_main = Haupt
+edit_video.btn_continue = Fortsetzen  >>
+edit_video.btn_upload = Hochladen
+edit_video.btn_edit = Speichern
+edit_video.success_message_upload = Vielen Dank! Das Video wurde erfolgreich hochgeladen. Seine Verarbeitung kann noch einige Zeit dauern.
+edit_video.success_message_edit = Die Videoangaben wurden geändert.
+
+edit_album.title_upload_step1 = <a href="%ALBUMS%">Meine Alben</a> / Fotos hochladen
+edit_album.title_edit = <a href="%ALBUMS%">Meine Alben</a> / Album <a href="%ALBUM%">%1%</a> bearbeiten
+edit_album.sub_title_upload = Datei-Upload
+edit_album.sub_title_info = Info über Album
+edit_album.sub_title_images = Fotos in dem Album
+edit_album.sub_title_preview = Album-Übersicht
+edit_album.sub_title_rules = Uploadregeln
+edit_album.field_file_info = [count]%1% Dateien || 1: 1 Datei[/count], %2%, [count]%3% Dateien wurden || 1: 1 Datei wurde[/count] übersprungen
+edit_album.field_file_info2 = [count]%1% Dateien || 1: 1 Datei[/count], %2%
+edit_album.field_upload_files = Dateien von der lokalen Festplatte hochladen
+edit_album.field_upload_files_hint = Wählen oder ziehen Sie die Dateien, min. Größe: %1%
+edit_album.field_title = Name
+edit_album.field_description = Beschreibung
+edit_album.field_category = Kategorie
+edit_album.field_categories = Kategorien
+edit_album.field_categories_hint = Sie können max. %1% Kategorien wählen
+edit_album.field_tags = Tags
+edit_album.field_tags_hint = Tags sind mit Kommas getrennt zu sein
+edit_album.field_models = Models
+edit_album.field_models_hint = wählen Sie die Models für dieses Album aus
+edit_album.field_sponsor = Sponsor des Albums
+edit_album.field_is_private = Sichtbarkeitsbereich
+edit_album.field_is_private_values.0 = Öffentlich, für alle Benutzer sichtbar
+edit_album.field_is_private_values.1 = Privat, nur für registrierte Benutzer verfügbar
+edit_album.field.upload_rules.1 = Bitte laden Sie nur Bilder hoch, die Sie selber gemacht haben oder zu deren Verwendung Sie berechtigt sind.
+edit_album.field.upload_rules.2 = Alle Bilder können von der Administration der Webseite ohne vorherige Ankündigung gelöscht werden.
+edit_album.label_disabled = Inaktiv
+edit_album.label_delete = Löschen
+edit_album.label_main = Haupt
+edit_album.label_no_image = Verarbeitung...
+edit_album.btn_continue = Fortsetzen  >>
+edit_album.btn_upload = Hochladen
+edit_album.btn_edit = Speichern
+edit_album.success_message_upload = Vielen Dank! Das Album wurde erfolgreich hochgeladen. Seine Verarbeitung kann noch einige Zeit dauern.
+edit_album.success_message_edit = Daten des Albums wurden geändert. Alle Änderungen von Fotos werden erst nach ihrer Berabeitung, die eine bestimmte Zeit erfordert, sichtbar.
+edit_album.success_message_processing_new_photos = [count]%1% neue Fotos werden || 1: 1 neue Foto wird[/count] bearbeitet.
+
+# ======================================================================================================================
+# Error messages
+# ======================================================================================================================
+
+validation.common.not_logged_in = Diese Option ist nur für registrierte Benutzer unserer Webseite verfügbar.
+validation.common.invalid_params = Ein unerwarteter Fehler ist aufgetreten. Kontaktieren Sie uns bitte.
+validation.common.unknown_error = Ein unerwarteter Fehler ist aufgetreten (%1%). Kontaktieren Sie uns bitte.
+validation.common.required = Das Feld muss ausgefüllt werden
+validation.common.email_invalid = Die eingegebene E-Mail-Adresse ist nicht gültig
+validation.common.code_invalid = Der eingegebene Code ist nicht gültig, versuchen Sie es bitte erneut einzugeben
+validation.common.access_code_invalid = Der eingegebene Zugangscode ist nicht gültig
+validation.common.comment_minimum = Ein Kommentar sollte mindestens %1% Zeichen lang sein
+validation.common.playlist_locked = Diese Playlist ist von der Administration der Webseite für die Bearbeitung gesperrt.
+validation.common.video_locked = Dieses Video ist von der Administration der Webseite für die Bearbeitung gesperrt. .
+validation.common.video_screenshots_locked = Die Screenshots dieses Videos sind von der Administration der Webseite für die Bearbeitung gesperrt.
+validation.common.album_locked = Dieses Album ist von der Administration der Webseite für die Bearbeitung gesperrt.
+validation.common.album_images_locked = Die Fotos aus diesem Album sind von der Administration der Webseite für die Bearbeitung gesperrt.
+validation.common.dvd_locked = Dieser Kanal ist von der Administration der Webseite für die Bearbeitung gesperrt.
+validation.common.title_minimum = Der Name sollte mindestens %1% Zeichen lang sein
+validation.common.category_ids_maximum = Sie können max. %1% Kategorien auswählen
+validation.common.tokens_required_integer = Integer-Nummer sollte eingegeben werden
+validation.common.flagging_not_enough_tokens = Sie haben nicht genügend Tokens, um für diesen Flag stimmen zu können.
+validation.common.message_not_enough_tokens = Sie haben nicht genügend Tokens, um Nachrichten an andere Benutzer zu senden.
+
+validation.signup.username_minimum = Der Benutzername sollte mindestens %1% Zeichen lang sein
+validation.signup.username_characters = Sie können nur lateinische Schriftzeichen verwenden: 0-9, A-Z, a-z, '_', '-', '@' und '.'
+validation.signup.username_exists = Dieser Benutzername ist bereits in Verwendung
+validation.signup.pass_minimum = Das Passwort sollte mindestens %1% Zeichen lang sein
+validation.signup.pass2_invalid = Die Passwörter stimmen nicht überein
+validation.signup.email_exists = Diese E-Mail ist bereits in Verwendung
+validation.signup.email_blocked = Diese E-Mail ist leider gesperrt
+validation.signup.email_doesnt_exist = Kein Benutzer mit der eingegebenen Mailadresse ist vorhanden, stellen Sie sich sicher, dass diese richtig geschrieben ist
+validation.signup.email_already_confirmed = Dises Profil wurde schon bestätigt
+validation.signup.display_name_minimum = Der Nickname sollte mindestens %1% Zeichen lang sein
+validation.signup.display_name_exists = Dieser Nickname ist bereits in Verwendung
+validation.signup.birth_date_invalid = Wählen Sie in allen Feldern die gewünschten Werte
+validation.signup.birth_date_min_age = You must be at least %1% years old
+validation.signup.avatar_invalid_format = Nur Bilddateien werden unterstützt
+validation.signup.avatar_invalid_size = Die Bildgröße sollte mindestens %1% sein
+validation.signup.cover_invalid_format = Nur Bilddateien werden unterstützt
+validation.signup.cover_invalid_size = Die Bildgröße sollte mindestens %1% sein
+validation.signup.payment_option_required = Sie müssen einen Zugriffstyp wählen
+validation.signup.ip_blocked = Ihre IP-Adresse ist leider gesperrt
+
+validation.logon.please_wait = Der Schutz ist aktiviert. Sie müssten einige Minuten warten bis Sie es erneut versuchen können.
+validation.logon.not_confirmed = Ihr Profil wurde noch nicht bestätigt. Die Nachricht mit allen zur Aktivierung erforderlichen Informationen wurde an Ihre bei der Registrierung angegebene E-Mail-Adresse gesendet. Bitte folgen Sie den Anweisungen in dieser Nachricht. Haben Sie keine Bestätigungsemail erhalten, kontaktieren Sie uns bitte.
+validation.logon.invalid_login = Ungültiger Benutzername oder Passwort. Benutzername und Kennwort sind groß-/kleinschreibungsabhängig.
+validation.logon.disabled_login = Ihr Profil wurde von der Administration der Webseite gesperrt. Zum Freischalten Ihres Kontos wenden Sie sich bitte an unsere Kundenbetreuung an.
+validation.logon.tempbanned_login = Ihr Profil wurde aufgrund des Verdachts auf seine Nutzung von unterschiedlichen Personen gesperrt. Die Nachricht mit allen zum Freischalten erforderlichen Informationen wurde an Ihre E-Mail-Adresse gesendet. Bitte folgen Sie den Anweisungen in dieser Nachricht. Haben Sie keine Bestätigungsemail erhalten, kontaktieren Sie uns bitte.
+validation.logon.banned_login = Ihr Profil wurde aufgrund des Verdachts auf seine Nutzung von unterschiedlichen Personen gesperrt. Zum Freischalten Ihres Kontos wenden Sie sich bitte an unsere Kundenbetreuung an.
+
+validation.video_view.ip_already_voted = Sie haben für dieses Video schon abgestimmt.
+validation.video_view.not_enough_tokens = Sie haben nicht genügend Tokens, um den Zugang zu diesem Video zu kaufen.
+validation.album_view.ip_already_voted = Sie haben für dieses Album schon abgestimmt.
+validation.album_view.not_enough_tokens = Sie haben nicht genügend Tokens, um den Zugang zu diesem Album zu kaufen.
+
+validation.member_profile_edit.old_pass_invalid = Ungültiges Passwort
+validation.member_profile_edit.pass_minimum = Das Passwort sollte mindestens %1% Zeichen lang sein
+validation.member_profile_edit.pass_blocked = Dieses Passwort wurde gesperrt, geben Sie bitte ein anderes Passwort ein
+validation.member_profile_edit.pass2_invalid = Die Passwörter stimmen nicht überein
+validation.member_profile_edit.email_exists = Diese E-Mail ist bereits in Verwendung
+validation.member_profile_edit.email_not_changed = Es ist nicht möglich, die derzeit verwendete E-Mail-Adresse als neue E-Mail-Adresse anzugeben
+validation.member_profile_edit.display_name_minimum = Der Nickname sollte mindestens %1% Zeichen lang sein
+validation.member_profile_edit.display_name_exists = Dieser Nickname ist bereits in Verwendung
+validation.member_profile_edit.birth_date_invalid = Wählen Sie in allen Feldern die gewünschten Werte
+validation.member_profile_edit.birth_date_min_age = You must be at least %1% years old
+validation.member_profile_edit.avatar_invalid_format = Nur Bilddateien werden unterstützt
+validation.member_profile_edit.avatar_invalid_size = Die Bildgröße sollte mindestens %1% sein
+validation.member_profile_edit.cover_invalid_format = Nur Bilddateien werden unterstützt
+validation.member_profile_edit.cover_invalid_size = Die Bildgröße sollte mindestens %1% sein
+
+validation.playlist_edit.title_exists = Sie haben schon eine Playlist mit diesem Namen
+
+validation.dvd_edit.title_exists = Es existiert bereits ein Kanal mit demselben Namen
+validation.dvd_edit.cover1_front_invalid_format = Nur Bilddateien werden unterstützt
+validation.dvd_edit.cover1_front_invalid_size = Die Bildgröße sollte mindestens %1% sein
+validation.dvd_edit.cover2_front_invalid_format = Nur Bilddateien werden unterstützt
+validation.dvd_edit.cover2_front_invalid_size = Die Bildgröße sollte mindestens %1% sein
+
+validation.video_edit.upload_forbidden = Ihr Profil oder IP wurde für das Hochalden von Videos gesperrt.
+validation.video_edit.invalid_file_key = Die hochgeladene Videodatei ist mehr nicht vorhanden, laden Sie sie bitte erneut.
+validation.video_edit.content_filesize_limit = Die Videodatei ist größer als zulässig
+validation.video_edit.content_invalid_format = Das Format der hochgeladenen Datei wird nicht unterstützt. Unterstützte Formate: %1%
+validation.video_edit.content_duration_minimum = Video sollte mindestens %1% Sekunden lang sein
+validation.video_edit.content_duration_maximum = Video sollte max. %1% Sekunden lang sein
+validation.video_edit.content_duplicate = Diese Videodatei ist bereits auf unsere Webseite hochgeladen
+validation.video_edit.url_filesize_limit = Die Videodatei ist größer als zulässig
+validation.video_edit.url_invalid = Der angegebene Link funktioniert nicht, oder die Datei unter diesem Link kann nicht heruntergeladen werden
+validation.video_edit.url_invalid_format = Das Format der hochgeladenen Datei wird nicht unterstützt. Unterstützte Formate: %1%
+validation.video_edit.url_duration_minimum = Video sollte mindestens %1% Sekunden lang sein
+validation.video_edit.url_duration_maximum = Video sollte max. %1% Sekunden lang sein
+validation.video_edit.url_duplicate = Diese Videodatei ist bereits auf unsere Webseite hochgeladen
+validation.video_edit.embed_invalid = Der angegebene Einbettungscode ist nicht gültig
+validation.video_edit.embed_domain_forbidden = Die Einbettungscodes von %1% sind nicht zulässig
+validation.video_edit.embed_duplicate = Dieses Video ist bereits eingebettet
+validation.video_edit.duration_invalid = Das angegebene Dauerformat ist nicht gültig
+validation.video_edit.dvd_id_forbidden = Sie sind nicht berechtigt, Video auf diesen Kanal hochzuladen
+validation.video_edit.screenshot_invalid_format = Nur Dateien im JPG-Format werden unterstützt
+validation.video_edit.screenshot_invalid_size = Die Screenshot-Größe sollte mindestens %1% sein
+
+validation.album_edit.upload_forbidden = Ihr Profil oder IP wurde für das Hochalden von Alben gesperrt.
+validation.album_edit.invalid_files_key = Die hochgeladenen Fotos sind mehr nicht vorhanden, laden Sie sie bitte erneut.
+validation.album_edit.content_filesize_limit = Die Fotos ist größer als zulässig
+validation.album_edit.content_images_empty = Die hochgeladenen Dateien sind nicht im JPG-Format, oder ihre Größe ist weniger als %1%
+validation.album_edit.content_images_minimum = Mindestens %1% Fotos sind erforderlich, um ein Album zu erstellen
+
+validation.list_videos.delete_forbidden = Zur Löschung Ihrer Videos wenden Sie sich bitte an unsere Kundenbetreuung an.
+validation.list_albums.delete_forbidden = Zur Löschung Ihrer Fotos wenden Sie sich bitte an unsere Kundenbetreuung an.
+validation.list_dvds.delete_forbidden = Zur Löschung Ihrer Kanäle wenden Sie sich bitte an unsere Kundenbetreuung an.
+
+# ======================================================================================================================
+# Custom texts added by user
+# ======================================================================================================================
+header.primary_menu_videos = Videos
+header.primary_menu_latest = Dernières vidéos
+header.primary_menu_top_rated = Beste Bewertung
+header.primary_menu_most_popular = Beliebteste
+header.primary_menu_categories = Kategorien
+header.primary_menu_models = Pornostars
+header.primary_menu_sponsors = Pornoseiten
+videos.list_label_full = Ganzes Video
+videos.load_more = Mehr Videos
+categories.list_title_top_categories_sidebar = Top-Kategorien
+models.list_title_top_models_sidebar = Top-Pornostars
+sponsors.list_title_top_sponsors_sidebar = Top-Webseiten
+search_box.search_hint = Durchsuche
+search_box.search_action = Durchsuche
+search_suggestions.similar_models = Pornostars
+search_suggestions.similar_categories = Kategorien
+search_suggestions.similar_sponsors = Pornoseiten
+btn.view_all = Alle anzeigen
+lang.country.pt = Português
+lang.country.br = Português (BR)
+lang.country.en = English
+lang.country.bi = Bahasa Indonesia
+lang.country.ms = Bahasa Melayu
+lang.country.cs = Čeština
+lang.country.nl = Nederlands
+lang.country.ro = Română
+lang.country.sv = Svenska
+lang.country.vi = Tiếng Việt
+lang.country.hi = हिन्दी
+lang.country.th = ภาษาไทย
+lang.country.ko = 한국어
+lang.country.uk = Українська
+lang.country.ja = 日本語
+lang.country.zh = 中文
+lang.country.es = Español
+lang.country.it = Italiano
+lang.country.fr = Français
+lang.country.de = Deutsch
+lang.country.ru = Русский
+videos.list_title_by_sorting.post_date = Neue Sexvideos
+sponsors.list_title_index = Angesagte Pornoseiten
+categories.list_title_index = Top-Kategorien
+models.list_title_index = Die Angesagtesten Pornostars
+footer.primary_menu_terms = Nutzungsbedingungen
+footer.primary_menu_privacy = Datenschutzrichtlinie
+footer.primary_menu_dmca = DCMA
+footer.primary_menu_2257 = 18 USG 2257
+footer.primary_menu_support = Kontakt
+pagination.last_page = Letzte
+pagination.first_page = Erste
+btn.see_all = Mehr
+models.list_label_no_image = kein Bild
+search.related_search_title_default = Beliebte Suchanfragen
+videos.video_details_label_sponsor = Kanal
+videos.video_details_label_categories = Kategorien
+videos.video_details_label_models = Pornostars
+videos.video_details_label_added_by = Eingereicht von
+videos.video_details_label_download = Herunterladen
+common_list.load_more_related = Weitere verwandte Videos anzeigen
+common_list.load_more_related_m = Zeig mehr
+categories.list_title_by_sorting.title = Kategorien Alphabetisch Sortiert
+list_sorting_btn_filters = Filter
+list_sorting_text_sort = Sortiere nach
+models.list_sorting.title = Alphabetisch
+models.list_sorting.total_videos = Anzahl Videos
+models.list_title_by_sorting.model_viewed = Meistgesehene Pornostars
+models.list_title_by_sorting.avg_videos_popularity = Meistgesehene Pornostars
+models.list_title_by_sorting.total_videos = Pornostars mit den Meisten Videos
+models.list_title_by_section_sorting.total_videos = Pornostars mit den Meisten Videos
+models.list_title_by_sorting.title = Pornostars Alphabetisch
+models.list_title_by_section_sorting.title = Pornostars Alphabetisch
+cookies.banner.text = Wir verwenden Cookies. Um mehr zu erfahren, lesen Sie die Cookie-Richtlinie.
+cookies.banner.btn = Erfahren Sie mehr...
+list_404_tex = Nicht gefunden!
+list_404_btn = Zur Startseite
+videos.list_title_by_search.relevance = %1%
+videos.list_title_by_search.post_date = %1% Sexvideos - Neue
+videos.list_title_by_search.rating = %1% Sexvideos - Bestbewertete
+videos.list_title_by_search.video_viewed = %1% Sexvideos - Meistgesehene
+videos.list_sorting.relevance = Relevanteste
+videos.list_sorting.post_date = Neueste
+videos.list_sorting.rating = Beste Bewertung
+videos.list_sorting.video_viewed = Beliebteste
+sponsors.list_title_by_sorting.rating = Topbewertete Websites
+sponsors.list_title_by_sorting.title = Alphabetisch Z-A
+sponsors.list_title_by_sorting.title2 = Alphabetisch A-Z
+sponsors.list_title_by_sorting.last_content_date = Kürzlich Aktualisiert
+sponsors.list_title_by_sorting.total_videos = Seiten mit Mehreren Videos
+sponsors.list_sorting.avg_videos_rating = Beste Bewertung
+sponsors.list_sorting.last_content_date = Updatedatum
+sponsors.list_sorting.title = Alphabetisch Z-A
+sponsors.list_sorting.title2 = Alphabetisch A-Z
+sponsors.list_sorting.total_videos = Viele Videos
+videos.list_title_by_sponsor.post_date = Videos von %1%
+videos.list_title_by_sponsor.rating = Videos von %1%
+videos.list_title_by_sponsor.video_viewed = Videos von %1%
+videos.list_title_by_model.post_date = Videos von %1%
+videos.list_title_by_model.rating = Videos von %1%
+videos.list_title_by_model.video_viewed = Videos von %1%
+sponsors.list_cs.all_videos = Alle %1% Videos Ansehen
+html.seo_title = Kostenlose Sexvideos. Sieh dir kostenlos Premium-Pornos an!
+videos.list_sorting_post_date_all = Für alle Zeiten
+videos.list_sorting_post_date.3 = Letzte 3 Tage
+videos.list_sorting_post_date.7 = Diese Woche
+videos.list_sorting_post_date.30 = Diesen Monat
+videos.list_sorting_post_date.90 = Letzte 3 Monate
+videos.list_sorting_post_date.180 = Letzte 6 Monate
+models.gender_female = Weiblich
+models.gender_male = Männliches
+memberzone.search_members_label_gender = Geschlecht
+models.info_line1 = Land
+models.alphabet_all = Alle
+models.list_sorting.model_viewed = Beliebteste
+models.list_sorting.rating = Beste Bewertung
+videos.video_details_label_views = Aufrufe
+advertisement.text_after_player = Werbung
+advertisement.text_right_player = Werbung
+header.primary_menu_upload = Hochladen
+videos.list_title_watched_right_now = Kostenlose Sexvideos
+videos.list_title_by_category.post_date = %1% Sexvideos - Neue
+videos.list_title_by_category.video_viewed = %1% Sexvideos - Meistgesehene
+videos.list_title_by_category.rating = %1% Sexvideos - Bestbewertete
+html.seo_text = WOW.XXX ist der beste Ort, um kostenlose Pornofilme von den besten Premium-Pornoseiten im Internet anzusehen. Genießen Sie kostenloses Porno-Streaming von Seiten wie: Brazzers, Blacked, Team Skeet, MYLF, Bangbros, Adult Time und vielen mehr! Alle Videos sind in der höchstmöglichen Auflösung verfügbar. Mehr Updates, weniger Werbung. Sie haben gerade die richtige Pornoseite gefunden!
+videos.list_sorting_period.rating = Alle Zeit
+videos.list_sorting_period.rating_month = Diesen Monat
+videos.list_sorting_period.rating_week = Diese Woche
+videos.list_sorting_period.rating_today = Heute
+videos.list_sorting_period.video_viewed = Alle Zeit
+videos.list_sorting_period.video_viewed_month = Diesen Monat
+videos.list_sorting_period.video_viewed_week = Diese Woche
+videos.list_sorting_period.video_viewed_today = Heute
+search_filtering.search_options_categories = Kategorien
+models.list_sorting.avg_videos_popularity = Beliebteste
+models.list_sorting.avg_videos_rating = Beste Bewertung
+html.latest_videos_title_3 = Neue Videos in den Letzten 3 Tagen. Kostenlose Sexvideos - WOW.XXX
+html.latest_videos_title_7 = Neue Videos diese Woche. Kostenlose Sexvideos - WOW.XXX
+html.latest_videos_title_30 = Neue Videos diesen Monat. Kostenlose Sexvideos - WOW.XXX
+html.latest_videos_title_90 = Neue Videos in den letzten 3 Monaten. Kostenlose Sexvideos - WOW.XXX
+html.latest_videos_title_180 = Neue Videos in den Letzten 6 Monaten.Kostenlose Sexvideos - WOW.XXX
+html.top_rated_videos_title.rating = Bestbewertete Videos. Kostenlose Sexvideos - WOW.XXX
+html.top_rated_videos_title.rating_month = Video des Monats. Kostenlose Sexvideos - WOW.XXX
+html.top_rated_videos_title.rating_week = Video der Woche. Kostenlose Sexvideos - WOW.XXX
+html.top_rated_videos_title.rating_today = Das Heutige Video. Kostenlose Sexvideos - WOW.XXX
+html.most_popular_videos_title.video_viewed = Trendvideos. Kostenlose Sexvideos - WOW.XXX
+html.most_popular_videos_title.video_viewed_month = Trend diesen Monat. Kostenlose Sexvideos - WOW.XXX
+html.most_popular_videos_title.video_viewed_week = Diese Woche im Trend. Kostenlose Sexvideos - WOW.XXX
+html.most_popular_videos_title.video_viewed_today = Heutige Trendvideos. Kostenlose Sexvideos - WOW.XXX
+html.search_title_sort.post_date = Kostenlose %1%-Sexvideos - Neu - WOW.XXX
+html.search_title_sort.video_viewed = Trendige Kostenlose %1%-Sexvideos - WOW.XXX
+html.search_title_sort.rating = Bestbewertet – Kostenlose %1%-Sexvideos - WOW.XXX
+html.videos_by_category_title.ctr = Kostenlose %1%-Sexvideos in Full HD 😜 - WOW.XXX
+html.models_videos_title.avg_videos_popularity = Angesagte Pornostars. Kostenlose Sexvideos - WOW.XXX
+html.models_videos_country_title.avg_videos_popularity = Angesagte Pornostars Aus %1%. Kostenlose Sexvideos - WOW.XXX
+html.models_videos_title.avg_videos_rating = Bestbewertete Pornostars. Kostenlose Sexvideos - WOW.XXX
+html.models_videos_country_title.avg_videos_rating = Bestbewertete Pornostars Aus %1%. Kostenlose Sexvideos - WOW.XXX
+html.models_videos_title.title = Pornostars von A bis Z. Kostenlose Sexvideos - WOW.XXX
+html.models_videos_country_title.title = Pornostars von A bis Z Aus %1%. Kostenlose Sexvideos - WOW.XXX
+html.models_videos_title.total_videos = Beliebte Pornostars. Kostenlose Sexvideos - WOW.XXX
+html.models_videos_country_title.total_videos = Beliebte Pornostars Aus %1%. Kostenlose Sexvideos - WOW.XXX
+html.videos_by_model_title.post_date = %1% Kostenlose Sexvideos - WOW.XXX
+html.videos_by_model_title.rating = %1% Kostenlose Sexvideos. Beste - WOW.XXX
+html.videos_by_model_title.video_viewed = %1% Kostenlose Sexvideos. Trend - WOW.XXX
+html.sponsors_videos_title2 = Pornoseiten. Kostenlose Sexvideos - WOW.XXX
+html.sponsors_videos_title3.az = Pornoseiten von A bis Z. Kostenlose Sexvideos - WOW.XXX
+html.sponsors_videos_title3.za = Pornoseiten von Z bis A. Kostenlose Sexvideos - WOW.XXX
+html.sponsors_videos_title.last_content_date = Kürzlich Aktualisierte Pornoseiten. Kostenlose Sexvideos - WOW.XXX
+html.sponsors_videos_title.total_videos = Größte Pornoseiten. Kostenlose Sexvideos - WOW.XXX
+html.videos_by_sponsor_title.post_date = Kostenlose %1%-Porno.  Kostenlose Sexvideos - WOW.XXX
+html.videos_by_sponsor_title.video_viewed = Trending – Kostenlose %1%-Porno.  Kostenlose Sexvideos - WOW.XXX
+html.videos_by_sponsor_title.rating = Das Beste von %1%-Porno.  Kostenlose Sexvideos - WOW.XXX
+html.static_html_title.privacy = Datenschutzrichtlinie - WOW.XXX
+html.static_html_title.support = Kontaktieren Sie die Support-Seite - WOW.XXX
+html.videos_by_model_category_title.post_date = %2%-Pornovideos von %2% - WOW.XXX
+html.videos_by_sponsor_groups_title.post_date = Kostenlose %1%-Porno - WOW.XXX
+html.index_description = WOW.XXX – täglich aktualisierte Sammlung kostenloser Pornofilme in VOLLER Länge von den größten Premium-Pornoseiten: MYLF, Brazzers, BLACKED, TeamSkeet und viele, viele mehr!
+html.latest_videos_description = Sehen Sie sich täglich Updates kostenloser Pornofilme in voller Länge von den größten Premium-Pornoseiten an: MYLF, Brazzers, Blacked, Team Skeet und viele, viele mehr!
+html.latest_videos_description_3 = Sehen Sie sich täglich Updates kostenloser Pornofilme in voller Länge von den größten Premium-Pornoseiten an: MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.latest_videos_description_7 = Neueste Updates dieser Woche! Sehen Sie sich kostenlose Pornofilme in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.latest_videos_description_30 = Neueste Updates dieses Monats! Sehen Sie sich kostenlose Pornofilme in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.latest_videos_description_90 = Neueste Updates der letzten 3 Monate! Sehen Sie sich kostenlose Pornofilme in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.latest_videos_description_180 = Neueste Updates der letzten 6 Monate! Sehen Sie sich kostenlose Pornofilme in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.top_rated_videos_description.rating = Bestbewertete Pornofilme! Sehen Sie sich kostenlose Sexvideos in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.top_rated_videos_description.rating_month = Bestbewertete Pornofilme des Monats! Sehen Sie sich kostenlose Sexvideos in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.top_rated_videos_description.rating_week = Bestbewertete Pornofilme der Woche! Sehen Sie sich kostenlose Sexvideos in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.top_rated_videos_description.rating_today = Die am besten bewerteten Pornofilme von heute! Sehen Sie sich kostenlose Sexvideos in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.most_popular_videos_description.video_viewed = Beliebteste Pornofilme – Sehen Sie sich kostenlose Sexvideos in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.most_popular_videos_description.video_viewed_today = Die beliebtesten Pornofilme von heute – Sehen Sie sich kostenlose Sexvideos in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.most_popular_videos_description.video_viewed_week = Die beliebtesten Pornofilme der Woche – Sehen Sie sich kostenlose Sexvideos in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.most_popular_videos_description.video_viewed_month = Die beliebtesten Pornofilme des Monats – Sehen Sie sich kostenlose Sexvideos in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.search_description = Schauen Sie sich kostenlose %1%-Pornofilme in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.categories_videos_description = Liste beliebter Pornokategorien! Sehen Sie sich Sexfilme in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.videos_by_category_description.ctr = Schauen Sie sich kostenlose %1%-Pornofilme in voller Länge von den größten Premium-Pornoseiten an: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.models_videos_description.avg_videos_popularity = Liste der heißesten Pornostars, sortiert nach Popularität. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.models_videos_country_description.avg_videos_popularity = Liste der heißesten Pornostars aus %1%, sortiert nach Popularität. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.models_videos_description.avg_videos_rating = Liste der heißesten Pornostars, sortiert nach Videobewertung. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.models_videos_country_description.avg_videos_rating = Liste der heißesten Pornostars aus %1%, sortiert nach Videobewertung. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.models_videos_description.title = Liste der heißesten Pornostars, sortiert von A-Z. Vollständige Sexfilme von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.models_videos_country_description.title = Liste der heißesten Pornostars aus %1%, sortiert von A-Z. Vollständige Sexfilme von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.models_videos_description.total_videos = Liste der heißesten Pornostars, sortiert nach Anzahl der Videos. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.models_videos_country_description.total_videos = Liste der heißesten Pornostars aus Israel, sortiert nach Anzahl der Videos. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.videos_by_model_description.post_date = Beste Sammlung von %1% Pornofilmen, sortiert nach Datum. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.videos_by_model_description.rating = Beste Sammlung von %1% Pornofilmen, sortiert nach Videobewertung. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.videos_by_model_description.video_viewed = Beste Sammlung von %1% Pornofilmen, sortiert nach Beliebtheit. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.sponsors_videos_description2 = Vollständige Sexfilme von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.sponsors_videos_description3.az = A-Z-Liste der größten Premium-Pornoseiten. Sehen Sie sich Sexfilme in voller Länge an!
+html.sponsors_videos_description3.za = Z-A-Liste der größten Premium-Pornoseiten. Sehen Sie sich Sexfilme in voller Länge an!
+html.sponsors_videos_description.last_content_date = Komplette Sammlung voller %1% Pornos! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.sponsors_videos_description.total_videos = Sexfilme in voller Länge von den größten Premium-Pornoseiten, sortiert nach Videoanzahl. Sehen Sie sich Sexfilme in voller Länge an!
+html.videos_by_sponsor_description.post_date = Komplette Sammlung voller %1% Pornos! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.videos_by_sponsor_description.video_viewed = Vollständige Sammlung von %1% Pornos in voller Länge, sortiert nach Beliebtheit! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.videos_by_sponsor_description.rating = Vollständige Sammlung von %1% Pornos in voller Länge, sortiert nach Videobewertung! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.error_404_description = WOW.XXX – täglich aktualisierte Sammlung kostenloser Pornofilme in VOLLER Länge von den größten Premium-Pornoseiten: MYLF, Brazzers, BLACKED, TeamSkeet und viele, viele mehr!
+html.static_html_description.terms = WOW.XXX – täglich aktualisierte Sammlung kostenloser Pornofilme in VOLLER Länge von den größten Premium-Pornoseiten: MYLF, Brazzers, BLACKED, TeamSkeet und viele, viele mehr!
+html.static_html_description.privacy = WOW.XXX – täglich aktualisierte Sammlung kostenloser Pornofilme in VOLLER Länge von den größten Premium-Pornoseiten: MYLF, Brazzers, BLACKED, TeamSkeet und viele, viele mehr!
+html.static_html_description.dmca = WOW.XXX – täglich aktualisierte Sammlung kostenloser Pornofilme in VOLLER Länge von den größten Premium-Pornoseiten: MYLF, Brazzers, BLACKED, TeamSkeet und viele, viele mehr!
+html.static_html_description.2257 = WOW.XXX – täglich aktualisierte Sammlung kostenloser Pornofilme in VOLLER Länge von den größten Premium-Pornoseiten: MYLF, Brazzers, BLACKED, TeamSkeet und viele, viele mehr!
+html.static_html_description.support = WOW.XXX – täglich aktualisierte Sammlung kostenloser Pornofilme in VOLLER Länge von den größten Premium-Pornoseiten: MYLF, Brazzers, BLACKED, TeamSkeet und viele, viele mehr!
+html.memberzone_my_video_upload_description = WOW.XXX – täglich aktualisierte Sammlung kostenloser Pornofilme in VOLLER Länge von den größten Premium-Pornoseiten: MYLF, Brazzers, BLACKED, TeamSkeet und viele, viele mehr!
+html.videos_by_model_category_description.post_date = Vollständige Sammlung von %1% %2% Pornos in voller Länge, sortiert nach Datum! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.videos_by_sponsor_groups_description.post_date = Vollständige Sammlung von %1% Pornos in voller Länge, sortiert nach Datum! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.video_details_description2 = Vollständiger Pornofilm mit %1% und %2%. Auflösung: 4K HD. Erscheinungsdatum: %m% %d%, %y%.
+html.video_details_description3 = Vollständiger Pornofilm mit %1% und %2%. Auflösung: 4K HD. Erscheinungsdatum: %m% %d%, %y%.
+html.search_description_sort.post_date = Schauen Sie sich kostenlose %1%-Pornofilme nach Datum sortiert an. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.search_description_sort.video_viewed = Schauen Sie sich kostenlose %1%-Pornofilme an, sortiert nach Beliebtheit. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.search_description_sort.rating = Schauen Sie sich kostenlose %1%-Pornofilme an, sortiert nach Bewertung. Sexfilme in voller Länge von den größten Premium-Pornoseiten: Brazzers, MYLF, Private, TUSHY, KINK, RK und viele, viele mehr!
+html.videos_by_category_title.post_date = Kostenlose %1%-Porno - Neu - WOW.XXX
+html.videos_by_category_title.rating = Kostenlose %1%-Porno - Bestbewertet - WOW.XXX
+html.videos_by_category_title.video_viewed = Kostenlose %1%-Porno - Am Beliebtesten - WOW.XXX
+html.sponsors_videos_title.avg_videos_rating = Kostenlose %1%-Porno - Bestbewertet - WOW.XXX
+html.videos_by_sponsor_groups_title.video_viewed = Kostenlose %1%-Porno - Am Beliebtesten - WOW.XXX
+html.videos_by_sponsor_groups_title.rating = Kostenlose %1%-Porno - Bestbewertet - WOW.XXX
+html.videos_by_category_description.post_date = Vollständige Sammlung von %1% Pornos in voller Länge, sortiert nach Datum! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.videos_by_category_description.rating = Vollständige Sammlung von %1% Pornos in voller Länge, sortiert nach Videobewertung! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.videos_by_category_description.video_viewed = Vollständige Sammlung von %1% Pornos in voller Länge, sortiert nach Beliebtheit! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.sponsors_videos_description.avg_videos_rating = Vollständige Sammlung von %1% Pornos in voller Länge, sortiert nach Videobewertung! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.videos_by_sponsor_groups_description.video_viewed = Vollständige Sammlung von %1% Pornos in voller Länge, sortiert nach Beliebtheit! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.videos_by_sponsor_groups_description.rating = Vollständige Sammlung von %1% Pornos in voller Länge, sortiert nach Videobewertung! Sehen Sie sich kostenlose Sexfilme von den größten Premium-Pornoseiten an!
+html.videos_by_sponsor_groups_keywords = %categories_as_string%
+html.videos_by_model_category_keywords = %alias%, %categories_as_string%
+search_suggestions.similar_sponsors_groups =
+btn.videos_by_sponsor_groups = Alle Videos
+videos.list_title_by_sponsor_groups_all = %1% Network
+videos.list_title_by_sponsor_groups.post_date = Videos von %1%
+videos.list_title_by_sponsor_groups.rating = Top Videos von %1%
+videos.list_title_by_sponsor_groups.video_viewed = Beliebte Videos von %1%
+search_suggestions.similar_sponsors_groups =
+videos.list_title_by_sponsor_groups_all = %1% Network

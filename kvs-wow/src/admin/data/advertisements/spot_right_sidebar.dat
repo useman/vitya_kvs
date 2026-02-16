@@ -1,0 +1,5 @@
+a:4:{s:5:"title";s:13:"Right Sidebar";s:11:"external_id";s:13:"right_sidebar";s:8:"template";s:48:"<div class="index-ntv" id="i-ntv">
+	%ADV%
+</div>";s:3:"ads";a:1:{i:842738;a:16:{s:16:"advertisement_id";i:842738;s:5:"title";s:7:"sidebar";s:9:"is_active";i:0;s:14:"show_from_date";s:10:"0000-00-00";s:12:"show_to_date";s:10:"0000-00-00";s:14:"show_from_time";i:0;s:12:"show_to_time";i:0;s:7:"devices";a:0:{}s:8:"browsers";a:0:{}s:5:"users";a:0:{}s:9:"countries";s:0:"";s:12:"category_ids";a:0:{}s:20:"exclude_category_ids";a:0:{}s:4:"code";s:121:"<a href="javascript:void(0);">
+		<img width="300" height="250" loading="lazy" src="/img/ad.jpeg" alt="Advertising">
+	</a>";s:3:"url";s:0:"";s:4:"v5.2";i:1;}}}

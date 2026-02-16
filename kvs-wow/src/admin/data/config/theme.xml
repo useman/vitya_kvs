@@ -1,0 +1,900 @@
+<theme>
+	<name>KVS Default</name>
+	<version>8.3</version>
+	<header>include_header_general.tpl</header>
+	<footer>include_footer_general.tpl</footer>
+	<forum>kvs-default-theme</forum>
+	<developer>KVS</developer>
+	<sections>
+		<section>
+			<title>
+				<english>Display options</english>
+				<russian>Опции отображения</russian>
+			</title>
+			<fields>
+				<field id="project_name" type="text">
+					<value type="langfile"/>
+					<title>
+						<english>Site name</english>
+						<russian>Название сайта</russian>
+					</title>
+					<hint>
+						<english>site name to be used in some texts on your site (start with capital letter)</english>
+						<russian>название сайта, которое будет использоваться в различных текстовках на сайте (желательно с большой буквы)</russian>
+					</hint>
+				</field>
+				<field id="logo" type="image">
+					<value type="langfile"/>
+					<title>
+						<english>Logo image</english>
+						<russian>Логотип сайта</russian>
+					</title>
+					<hint>
+						<english>site logo image, the recommended size is 181x42; bigger size will expand header as needed to match your custom logo</english>
+						<russian>логотип сайта, рекомендуемый размер 181x42; в случае большего размера шапка сайта увеличится чтобы соотвествовать логотипу</russian>
+					</hint>
+				</field>
+				<field id="theme.style" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>CSS skin</english>
+						<russian>CSS скин</russian>
+					</title>
+					<options>
+						<option id="metal">
+							<title>
+								<english>Metal (all-responsive-metal.css)</english>
+								<russian>Металл (all-responsive-metal.css)</russian>
+							</title>
+						</option>
+						<option id="white">
+							<title>
+								<english>White (all-responsive-white.css)</english>
+								<russian>Светлый (all-responsive-white.css)</russian>
+							</title>
+						</option>
+					</options>
+				</field>
+				<field type="group">
+					<title>
+						<english>Site sections</english>
+						<russian>Секции сайта</russian>
+					</title>
+					<fields>
+						<field id="enable_watched_now" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>еnable "videos being watched" on index</english>
+								<russian>включить блок "смотрят сейчас" на индексе</russian>
+							</title>
+						</field>
+						<field id="enable_header_network" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>enable header sites</english>
+								<russian>включить список сайтов в шапке</russian>
+							</title>
+						</field>
+						<field id="enable_categories" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>enable categories section</english>
+								<russian>включить раздел категорий</russian>
+							</title>
+						</field>
+						<field id="enable_tags" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>enable tags section</english>
+								<russian>включить раздел тэгов</russian>
+							</title>
+						</field>
+						<field id="enable_models" type="checkbox" package="2">
+							<value type="langfile"/>
+							<title>
+								<english>enable models section</english>
+								<russian>включить раздел моделей</russian>
+							</title>
+						</field>
+						<field id="enable_sponsors" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>enable sites section</english>
+								<russian>включить раздел сайтов</russian>
+							</title>
+						</field>
+						<field id="enable_channels" type="checkbox" package="4">
+							<value type="langfile"/>
+							<title>
+								<english>enable channels section</english>
+								<russian>включить раздел каналов</russian>
+							</title>
+						</field>
+						<field id="enable_playlists" type="checkbox" package="2">
+							<value type="langfile"/>
+							<title>
+								<english>enable playlists section</english>
+								<russian>включить раздел плэйлистов</russian>
+							</title>
+						</field>
+						<field id="enable_albums" type="checkbox" package="4">
+							<value type="langfile"/>
+							<title>
+								<english>enable albums</english>
+								<russian>включить альбомы</russian>
+							</title>
+						</field>
+						<field id="enable_memberzone" type="checkbox" package="2">
+							<value type="langfile"/>
+							<title>
+								<english>enable ability to sign up and log in to memberzone</english>
+								<russian>включить возможность зарегистрироваться и входить в мемберзону</russian>
+							</title>
+						</field>
+						<field id="enable_profiles" type="checkbox" package="3">
+							<value type="langfile"/>
+							<title>
+								<english>enable member profile links from other site pages</english>
+								<russian>включить ссылки на профили пользователей с других страниц сайта</russian>
+							</title>
+						</field>
+						<field id="enable_community" type="checkbox" package="4">
+							<value type="langfile"/>
+							<title>
+								<english>enable community features (community section, friends, messaging)</english>
+								<russian>включить функциональность сообщества (раздел сообщества, друзья, сообщения)</russian>
+							</title>
+						</field>
+						<field id="enable_subscriptions" type="checkbox" package="4">
+							<value type="langfile"/>
+							<title>
+								<english>enable subscriptions (ability to track content updates)</english>
+								<russian>включить подписки (возможность следить за обновлениями контента)</russian>
+							</title>
+						</field>
+						<field id="enable_upload_videos" type="checkbox" package="3">
+							<value type="langfile"/>
+							<title>
+								<english>enable videos upload by members</english>
+								<russian>включить загрузку видео пользователями</russian>
+							</title>
+						</field>
+						<field id="enable_upload_albums" type="checkbox" package="4">
+							<value type="langfile"/>
+							<title>
+								<english>enable albums upload by members</english>
+								<russian>включить загрузку альбомов пользователями</russian>
+							</title>
+						</field>
+						<field id="enable_upload_channels" type="checkbox" package="4">
+							<value type="langfile"/>
+							<title>
+								<english>enable channels creation by members</english>
+								<russian>включить создание каналов пользователями</russian>
+							</title>
+						</field>
+						<field id="enable_static_terms" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>enable terms page</english>
+								<russian>включить страницу правил (по-английски)</russian>
+							</title>
+						</field>
+						<field id="enable_static_dmca" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>enable DMCA page</english>
+								<russian>включить страницу DMCA (по-английски)</russian>
+							</title>
+						</field>
+						<field id="enable_static_2257" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>enable 2257 page</english>
+								<russian>включить страницу 2257 (по-английски)</russian>
+							</title>
+						</field>
+					</fields>
+				</field>
+				<field type="group">
+					<title>
+						<english>Sidebar</english>
+						<russian>Боковая панель</russian>
+					</title>
+					<fields>
+						<field id="enable_sidebar" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>еnable sidebar</english>
+								<russian>включить боковую панель</russian>
+							</title>
+						</field>
+						<field id="enable_sidebar_categories" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>еnable sidebar categories</english>
+								<russian>включить категории сбоку</russian>
+							</title>
+						</field>
+						<field id="enable_sidebar_grouped_categories" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>show sidebar categories grouped</english>
+								<russian>группировать категории сбоку</russian>
+							</title>
+						</field>
+						<field id="enable_sidebar_models" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>еnable sidebar models</english>
+								<russian>включить моделей сбоку</russian>
+							</title>
+						</field>
+						<field id="enable_sidebar_sponsors" type="checkbox">
+							<value type="langfile"/>
+							<title>
+								<english>еnable sidebar sponsors</english>
+								<russian>включить спонсоров сбоку</russian>
+							</title>
+						</field>
+					</fields>
+				</field>
+				<field id="global.date_format" type="text">
+					<value type="langfile"/>
+					<title>
+						<english>Date format</english>
+						<russian>Формат даты</russian>
+					</title>
+					<hint>
+						<english>[kt|b]%text[/kt|b] - how long (2 days ago), [kt|b]%y[/kt|b] - two digit year (08), [kt|b]%Y[/kt|b] - four digit year (2008), [kt|b]%m[/kt|b] - month number (01-12), [kt|b]%b[/kt|b] - short localized month name (Jan), [kt|b]%B[/kt|b] - full localized month name (January), [kt|b]%d[/kt|b] - day of month (01-31), [kt|b]%e[/kt|b] - day of month (1-31)</english>
+						<russian>[kt|b]%text[/kt|b] - как давно (2 дня назад), [kt|b]%y[/kt|b] - 2-х символьный год (08), [kt|b]%Y[/kt|b] - 4-х символьный год (2008), [kt|b]%m[/kt|b] - номер месяца (01-12), [kt|b]%b[/kt|b] - краткое название месяца (Янв), [kt|b]%B[/kt|b] - полное название месяца (Январь), [kt|b]%d[/kt|b] - день месяца (01-31), [kt|b]%e[/kt|b] - день месяца (1-31)</russian>
+					</hint>
+				</field>
+				<field id="pagination.mode" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Pagination mode</english>
+						<russian>Режим пагинации</russian>
+					</title>
+					<options>
+						<option id="pages">
+							<title>
+								<english>Pages</english>
+								<russian>Страницы</russian>
+							</title>
+						</option>
+						<option id="more">
+							<title>
+								<english>Load more</english>
+								<russian>Кнопка загрузить еще</russian>
+							</title>
+						</option>
+					</options>
+				</field>
+				<field id="enable_thumb_lazyload" type="checkbox">
+					<value type="langfile"/>
+					<title>
+						<english>Thumbs lazy-load</english>
+						<russian>Ленивая загрузка тумб</russian>
+					</title>
+					<hint>
+						<english>if thumbs are loaded lazily, they will only be loaded when become visible</english>
+						<russian>при ленивой загрузке тумб они будут загружаться только в том случае, если видны</russian>
+					</hint>
+				</field>
+				<field id="enable_tokens" type="checkbox" package="2">
+					<value type="langfile"/>
+					<title>
+						<english>Tokens</english>
+						<russian>Токены</russian>
+					</title>
+					<hint>
+						<english>Enables tokens support in site theme. In order to completely configure tokens usage you should set up options in [kt|b]Settings -> Memberzone settings[/kt|b]. If you want users to buy tokens for real money you should configure payment processor in [kt|b]Memberzone -> Web payments[/kt|b].</english>
+						<russian>Включает поддержку токенов в дизайне сайта. Для полноценной работы токенов вы должны задать необходимые настройки в разделе [kt|b]Настройки -> Настройки мемберзоны[/kt|b]. Для того, чтобы пользователи могли покупать токены за деньги, вы должны настроить процессор оплаты в разделе [kt|b]Мемберзона -> Web оплата[/kt|b].</russian>
+					</hint>
+				</field>
+				<field id="enable_smileys" type="checkbox" package="2">
+					<value type="langfile"/>
+					<title>
+						<english>Smileys</english>
+						<russian>Смайлы</russian>
+					</title>
+					<hint>
+						<english>enables smileys support in comments and internal messages</english>
+						<russian>включает поддержку смайликов в комментариях и внутренней почте</russian>
+					</hint>
+				</field>
+				<field id="animation" type="text">
+					<value type="langfile"/>
+					<title>
+						<english>Animation speed</english>
+						<russian>Скорость анимации</russian>
+					</title>
+					<hint>
+						<english>effects animation speed in milliseconds; set [kt|b]0[/kt|b] to disable animation</english>
+						<russian>скорость анимации эффектов в миллисекундах; значение [kt|b]0[/kt|b] означает полное отсутствие анимации</russian>
+					</hint>
+				</field>
+				<field id="twitter_account" type="text">
+					<value type="langfile"/>
+					<title>
+						<english>Twitter account</english>
+						<russian>Аккаунт twitter</russian>
+					</title>
+					<hint>
+						<english>specify your twitter account if you want KVS videos to render twitter player card, example [kt|b]@TwitterDev[/kt|b]; this will not post anything into your twitter, it is just for player card display</english>
+						<russian>укажите ваш аккаунт twitter для отображения карточки плеера на страницах видео, например [kt|b]@TwitterDev[/kt|b]; это не будет использоваться для того чтобы делать посты в вашем twitter, это используется только для отображения карточки плеера</russian>
+					</hint>
+				</field>
+			</fields>
+		</section>
+		<section>
+			<title>
+				<english>Videos options</english>
+				<russian>Опции видео</russian>
+			</title>
+			<fields>
+				<field id="videos.thumb_size" type="select" required="true">
+					<value type="langfile"/>
+					<title>
+						<english>Video thumbs JPG format</english>
+						<russian>Формат JPG тумб видео</russian>
+					</title>
+					<hint>
+						<english>for thumbs in video list, video details and video edit pages</english>
+						<russian>для тумб на списке видео, страницах просмотра и редактирования видео</russian>
+					</hint>
+					<options source="formats_screenshots_overview"/>
+				</field>
+				<field id="videos.thumb_size_webp" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Video thumbs WebP format</english>
+						<russian>Формат WebP тумб видео</russian>
+					</title>
+					<hint>
+						<english>WebP format is advanced image format supported by major browsers that has much smaller size than standard JPG format; should be used in addition to JPG format</english>
+						<russian>формат WebP это новый формат изображений, который поддерживается многими основными браузерами, и имеет значительное преимущество по размеру файла по сравнению с JPG; может использоваться как дополнение к JPG формату</russian>
+					</hint>
+					<options source="formats_screenshots_overview_webp">
+						<option id=""/>
+					</options>
+				</field>
+				<field id="videos.preview_video_format_standard" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Video preview format (standard)</english>
+						<russian>Формат видео превью (стандартный)</russian>
+					</title>
+					<hint>
+						<english>for thumbs in video list you can enable mouse over video previews, but you should first create mp4 video format in standard group (see forum for more info)</english>
+						<russian>для тумб на списке видео можно включить видео превью при наведении мыши, но сначала необходимо создать mp4 формат видео в группе стандартных форматов (смотрите на форуме как это сделать)</russian>
+					</hint>
+					<options source="formats_videos">
+						<option id=""/>
+					</options>
+				</field>
+				<field id="videos.preview_video_format_premium" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Video preview format (premium)</english>
+						<russian>Формат видео превью (премиум)</russian>
+					</title>
+					<hint>
+						<english>for thumbs in video list you can enable mouse over video previews, but you should first create mp4 video format in premium group (see forum for more info)</english>
+						<russian>для тумб на списке видео можно включить видео превью при наведении мыши, но сначала необходимо создать mp4 формат видео в группе премиум форматов (смотрите на форуме как это сделать)</russian>
+					</hint>
+					<options source="formats_videos">
+						<option id=""/>
+					</options>
+				</field>
+				<field id="enable_thumb_scrolling" type="checkbox">
+					<value type="langfile"/>
+					<title>
+						<english>Video thumbs scrolling</english>
+						<russian>Прокрутка тумб видео</russian>
+					</title>
+					<hint>
+						<english>enables video thumbs scrolling on mouse over</english>
+						<russian>включает прокрутку тумб видео при наведении мыши</russian>
+					</hint>
+				</field>
+				<field id="videos.truncate_title_to" type="text">
+					<value type="langfile"/>
+					<title>
+						<english>Truncate video title to</english>
+						<russian>Обрезать название видео до</russian>
+					</title>
+					<hint>
+						<english>maximum number of characters for video title displayed in list; leave empty to disable title truncation</english>
+						<russian>максимальное число символов для отображения названия видео на списке; оставьте пустым, чтобы выключить обрезание названия</russian>
+					</hint>
+				</field>
+				<field id="videos.report_video_flags" type="multiselect">
+					<value type="langfile"/>
+					<title>
+						<english>Report video flags</english>
+						<russian>Флаггирование видео</russian>
+					</title>
+					<hint>
+						<english>Visitors can report problems with videos using the selected flags. You can add new flags in [kt|b]Categorization -> Flags[/kt|b]. In order new flags are fully supported you should also add new text items with their titles in [kt|b]Website UI -> Texts[/kt|b].</english>
+						<russian>Посетители могут сообщать о проблемах с видео при помощи выбранных флагов. Вы можете добавлять новые флаги в разделе [kt|b]Категоризация -> Флаги[/kt|b]. Для поддержки новых флагов вам также будет необходимо добавить текстовки с их названиями в разделе [kt|b]UI сайта -> Текстовки[/kt|b].</russian>
+					</hint>
+					<options source="flags_videos"/>
+				</field>
+				<field id="videos.report_video_default_flag" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Default flag</english>
+						<russian>Флаг по умолчанию</russian>
+					</title>
+					<hint>
+						<english>which flag should be selected by default</english>
+						<russian>какой из флагов будет выбран по умолчанию</russian>
+					</hint>
+					<options source="flags_videos"/>
+				</field>
+				<field id="videos.show_screenshots" type="checkbox">
+					<value type="langfile"/>
+					<title>
+						<english>Show screenshot list</english>
+						<russian>Показывать список скриншотов</russian>
+					</title>
+					<hint>
+						<english>enables display of screenshot section on video details page</english>
+						<russian>включает отображение секции со списком скриншотов на странице видео</russian>
+					</hint>
+				</field>
+			</fields>
+		</section>
+		<section>
+			<title>
+				<english>Video sitemap options</english>
+				<russian>Опции sitemap видео</russian>
+			</title>
+			<fields>
+				<field id="videos.sitemap_format_standard" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Expose video file (standard)</english>
+						<russian>Выдавать ссылку на файл (стандартный)</russian>
+					</title>
+					<hint>
+						<english>if you want your videos to be searchable in Google videos, your sitemap should render working links to video file of any format, select which files should be accessible to Google for standard videos</english>
+						<russian>если вы хотите, чтобы ваши видео появлялись в поиске Google по видео, то sitemap должен выдавать ссылки на видеофайлы какого-либо формата, выберите файлы какого формата будут доступны для Google для стандартных видео</russian>
+					</hint>
+					<options source="formats_videos">
+						<option id=""/>
+					</options>
+				</field>
+				<field id="videos.sitemap_format_premium" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Expose video file (premium)</english>
+						<russian>Выдавать ссылку на файл (премиум)</russian>
+					</title>
+					<hint>
+						<english>if you want your videos to be searchable in Google videos, your sitemap should render working links to video file of any format, select which files should be accessible to Google for premium videos</english>
+						<russian>если вы хотите, чтобы ваши видео появлялись в поиске Google по видео, то sitemap должен выдавать ссылки на видеофайлы какого-либо формата, выберите файлы какого формата будут доступны для Google для премиум видео</russian>
+					</hint>
+					<options source="formats_videos">
+						<option id=""/>
+					</options>
+				</field>
+			</fields>
+		</section>
+		<section>
+			<title>
+				<english>Albums options</english>
+				<russian>Опции альбомов</russian>
+			</title>
+			<fields>
+				<field id="albums.thumb_size" type="select" required="true" package="4">
+					<value type="langfile"/>
+					<title>
+						<english>Album thumbs format 1</english>
+						<russian>Формат тумб альбомов 1</russian>
+					</title>
+					<hint>
+						<english>for thumbs in album list</english>
+						<russian>для тумб на списке альбомов</russian>
+					</hint>
+					<options source="formats_albums_preview"/>
+				</field>
+				<field id="albums.image_small_size" type="select" required="true" package="4">
+					<value type="langfile"/>
+					<title>
+						<english>Album thumbs format 2</english>
+						<russian>Формат тумб альбомов 2</russian>
+					</title>
+					<hint>
+						<english>for thumbs in album details and album edit pages</english>
+						<russian>для тумб на страницах просмотра и редактирования альбома</russian>
+					</hint>
+					<options source="formats_albums_main"/>
+				</field>
+				<field id="albums.image_big_size" type="select" required="true" package="4">
+					<value type="langfile"/>
+					<title>
+						<english>Albums images format</english>
+						<russian>Формат изображений альбомов</russian>
+					</title>
+					<hint>
+						<english>for big images in album details page</english>
+						<russian>для больших фотографий на странице просмотра альбома</russian>
+					</hint>
+					<options source="formats_albums_main">
+						<option id="source">
+							<title>
+								<english>Source images</english>
+								<russian>Исходные фотографии</russian>
+							</title>
+						</option>
+					</options>
+				</field>
+				<field id="albums.truncate_title_to" type="text" package="4">
+					<value type="langfile"/>
+					<title>
+						<english>Truncate album title to</english>
+						<russian>Обрезать название альбома до</russian>
+					</title>
+					<hint>
+						<english>maximum number of characters for album title displayed in list; leave empty to disable title truncation</english>
+						<russian>максимальное число символов для отображения названия альбома на списке; оставьте пустым, чтобы выключить обрезание названия</russian>
+					</hint>
+				</field>
+				<field id="albums.report_album_flags" type="multiselect" package="4">
+					<value type="langfile"/>
+					<title>
+						<english>Report album flags</english>
+						<russian>Флаггирование альбомов</russian>
+					</title>
+					<hint>
+						<english>Visitors can report problems with albums using the selected flags. You can also add new flags in [kt|b]Categorization -> Flags[/kt|b]. In order new flags are fully supported you should also add new texts with their titles in [kt|b]Website UI -> Texts[/kt|b].</english>
+						<russian>Посетители могут сообщать о проблемах с альбомами при помощи выбранных флагов. Вы можете добавлять новые флаги в разделе [kt|b]Категоризация -> Флаги[/kt|b]. Для поддержки новых флагов вам также будет необходимо добавить текстовки с их названием в разделе [kt|b]UI сайта -> Текстовки[/kt|b].</russian>
+					</hint>
+					<options source="flags_albums"/>
+				</field>
+				<field id="albums.report_album_default_flag" type="select" package="4">
+					<value type="langfile"/>
+					<title>
+						<english>Default flag</english>
+						<russian>Флаг по умолчанию</russian>
+					</title>
+					<hint>
+						<english>which flag should be selected by default</english>
+						<russian>какой из флагов будет выбран по умолчанию</russian>
+					</hint>
+					<options source="flags_albums"/>
+				</field>
+			</fields>
+		</section>
+		<section>
+			<title>
+				<english>Playlists options</english>
+				<russian>Опции плэйлистов</russian>
+			</title>
+			<fields>
+				<field id="playlists.thumb_size" type="select" required="true" package="2">
+					<value type="langfile"/>
+					<title>
+						<english>Playlist thumbs JPG format</english>
+						<russian>Формат JPG тумб плэйлистов</russian>
+					</title>
+					<hint>
+						<english>for thumbs in playlist list</english>
+						<russian>для тумб на списке плэйлистов</russian>
+					</hint>
+					<options source="formats_screenshots_overview"/>
+				</field>
+				<field id="playlists.thumb_size_webp" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Playlist thumbs WebP format</english>
+						<russian>Формат WebP тумб плэйлистов</russian>
+					</title>
+					<hint>
+						<english>WebP format is advanced image format supported by major browsers that has much smaller size than standard JPG format; should be used in addition to JPG format</english>
+						<russian>формат WebP это новый формат изображений, который поддерживается многими основными браузерами, и имеет значительное преимущество по размеру файла по сравнению с JPG; может использоваться как дополнение к JPG формату</russian>
+					</hint>
+					<options source="formats_screenshots_overview_webp">
+						<option id=""/>
+					</options>
+				</field>
+				<field id="playlists.truncate_title_to" type="text" package="2">
+					<value type="langfile"/>
+					<title>
+						<english>Truncate playlist title to</english>
+						<russian>Обрезать название плэйлиста до</russian>
+					</title>
+					<hint>
+						<english>maximum number of characters for playlist title displayed in list; leave empty to disable title truncation</english>
+						<russian>максимальное число символов для отображения названия плэйлиста на списке; оставьте пустым, чтобы выключить обрезание названия</russian>
+					</hint>
+				</field>
+			</fields>
+		</section>
+		<section>
+			<title>
+				<english>Search options</english>
+				<russian>Опции поиска</russian>
+			</title>
+			<fields>
+				<field id="search_suggestions.type" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Search suggestions</english>
+						<russian>Поисковые подсказки</russian>
+					</title>
+					<options>
+						<option id="none">
+							<title>
+								<english>Disabled</english>
+								<russian>Выключены</russian>
+							</title>
+						</option>
+						<option id="searches">
+							<title>
+								<english>Similar search queries</english>
+								<russian>Похожие поисковые запросы</russian>
+							</title>
+						</option>
+						<option id="mixed">
+							<title>
+								<english>Videos, albums and models</english>
+								<russian>Видео, альбомы и модели</russian>
+							</title>
+						</option>
+					</options>
+					<hint>
+						<english>shows search suggestions when typing, [kt|b]heavily[/kt|b] increases database load</english>
+						<russian>показывает поисковые подсказки во время набора текста, [kt|b]значительно[/kt|b] увеличивает нагрузку на базу данных</russian>
+					</hint>
+				</field>
+				<field id="enable_similar_searches" type="checkbox">
+					<value type="langfile"/>
+					<title>
+						<english>Similar searches</english>
+						<russian>Похожие запросы</russian>
+					</title>
+					<hint>
+						<english>enables similar searches display for better SEO, but increases database load</english>
+						<russian>включает отображение похожих запросов для лучшего SEO, увеличивает нагрузку на базу данных</russian>
+					</hint>
+				</field>
+				<field id="enable_search_options" type="checkbox">
+					<value type="langfile"/>
+					<title>
+						<english>Extended search</english>
+						<russian>Расширенный поиск</russian>
+					</title>
+					<hint>
+						<english>enables ability to narrow down search by selecting categories where to search, increases database load</english>
+						<russian>включает возможность сузить поиск посредством выбора категорий, в которых искать, увеличивает нагрузку на базу данных</russian>
+					</hint>
+				</field>
+				<field id="search_options_categories_all_in_one" type="select">
+					<value type="langfile"/>
+					<title>
+						<english>Extended search mode</english>
+						<russian>Режим расширенного поиска</russian>
+					</title>
+					<options>
+						<option id="true">
+							<title>
+								<english>Match should be found in all selected categories</english>
+								<russian>Совпадение во всех выбранных категориях</russian>
+							</title>
+						</option>
+						<option id="false">
+							<title>
+								<english>Match can be found in any of the selected categories</english>
+								<russian>Совпадение в любой выбранной категории</russian>
+							</title>
+						</option>
+					</options>
+				</field>
+				<field id="search_options_categories_grouped" type="checkbox">
+					<value type="langfile"/>
+					<title>
+						<english>Categories grouping</english>
+						<russian>Группировка категорий</russian>
+					</title>
+					<hint>
+						<english>enables categories grouping in extended search, which will be used for advanced search like "select content where (year = 2016 OR 2017) AND (genre = Thriller OR Detective)"; use only when your categories are grouped in the correct way</english>
+						<russian>при использовании расширенного поиска включает разбиение категорий по группам, поиск в которых будет идти отдельными совпадениями, например "выбрать контент где (год = 2017 ИЛИ 2016) И (жанр = Триллер ИЛИ Детектив)"; используйте только если ваши категории сгруппированы нужным образом</russian>
+					</hint>
+				</field>
+				<field type="block">
+					<title>
+						<english>More search options</english>
+						<russian>Больше опций поиска</russian>
+					</title>
+					<hint>
+						<english>use parameters having [kt|b]search[/kt|b] in their names to customize search behavior</english>
+						<russian>за настройки поиска отвечают параметры с [kt|b]search[/kt|b] в названии</russian>
+					</hint>
+					<blocks>
+						<block id="search||list_videos||videos_list_search_result"/>
+						<block id="search||list_albums||albums_list_search_result" package="4"/>
+					</blocks>
+				</field>
+			</fields>
+		</section>
+		<section>
+			<title>
+				<english>Functionality options</english>
+				<russian>Опции функциональности</russian>
+			</title>
+			<fields>
+				<field type="block">
+					<title>
+						<english>Сomments options</english>
+						<russian>Опции комментариев</russian>
+					</title>
+					<hint>
+						<english>comments blocks parameters allow you to enable or disable comments from anonymous users, configure when comments are required to be approved by administrator, configure captcha protection, enable comments editing</english>
+						<russian>параметры блоков комментариев позволяют разрешить или запретить анонимным пользователям отправлять комментарии, установить в каких случаях комментарии будут утверждаться администратором, в каких случаях использовать защиту от автосабмита, включить возможность редактирования своих комментариев</russian>
+					</hint>
+					<blocks>
+						<block id="view_video||video_comments||video_comments"/>
+						<block id="view_album||album_comments||album_comments" package="4"/>
+						<block id="view_playlist||playlist_comments||playlist_comments" package="2"/>
+					</blocks>
+				</field>
+				<field type="block" package="2">
+					<value type="htaccess"/>
+					<title>
+						<english>Login options</english>
+						<russian>Опции логина</russian>
+					</title>
+					<hint>
+						<english>login block parameters allow you to configure bruteforce protection and user session duration, enable protection from using the same account by multiple users</english>
+						<russian>параметры блока логина позволяют настроить защиту от перебора пароля, длительность запоминания пользователя, включить защиту от входа нескольких разных пользователей в один профиль</russian>
+					</hint>
+					<blocks>
+						<block id="$global||logon||logon_form"/>
+					</blocks>
+				</field>
+				<field type="block" package="2">
+					<value type="htaccess"/>
+					<title>
+						<english>Signup options</english>
+						<russian>Опции регистрации</russian>
+					</title>
+					<hint>
+						<english>
+							Signup block parameters allow you to configure email confirmation, set which fields are required, configure premium access purchase.
+							This theme supports several variations of signup block, in order to switch between them you should change block ID in .htaccess file in the following rule:
+							[kt|br]
+							RewriteRule ^signup/$ /index.php?mode=async&amp;function=get_block&amp;block_id=[kt|b]%BLOCK_ID%[/kt|b]&amp;global=true
+							[kt|br]
+							- [kt|b]signup_signup_form_simple[/kt|b]: simple signup form used by default, user's display name is automatically taken from login;
+							[kt|br]
+							- [kt|b]signup_signup_form_simple2[/kt|b]: simple signup form, but email is used as a login and users should specify their display name separately;
+							[kt|br]
+							- [kt|b]signup_signup_form_advanced[/kt|b]: advanced signup form, where users can also upload avatar and tell more details about them;
+							[kt|br]
+							- [kt|b]signup_signup_form_premium[/kt|b]: users can select premium package to purchase.
+						</english>
+						<russian>
+							Параметры блока регистрации позволяют настроить подтверждение регистрации по email, установить обязательные к заполнению поля, настроить выбор платного доступа при регистрации.
+							Данная тема поддерживает несколько вариаций блоков регистрации, для переключения которых необходимо изменить ID блока в файле .htaccess в данном правиле:
+							[kt|br]
+							RewriteRule ^signup/$ /index.php?mode=async&amp;function=get_block&amp;block_id=[kt|b]%BLOCK_ID%[/kt|b]&amp;global=true
+							[kt|br]
+							- [kt|b]signup_signup_form_simple[/kt|b]: простая форма регистрации по умолчанию, ник пользователя берется на основе логина;
+							[kt|br]
+							- [kt|b]signup_signup_form_simple2[/kt|b]: простая форма регистрации, но вместо логина автоматически используется email, а пользователь должен отдельно указать свой ник;
+							[kt|br]
+							- [kt|b]signup_signup_form_advanced[/kt|b]: усложненная форма регистрации, где пользователь может также указать некоторые данные о себе и загрузить аватар;
+							[kt|br]
+							- [kt|b]signup_signup_form_premium[/kt|b]: пользователь может выбрать пакет платного доступа.
+						</russian>
+					</hint>
+					<blocks>
+						<block id="$global||signup||signup_form_simple"/>
+						<block id="$global||signup||signup_form_simple2"/>
+						<block id="$global||signup||signup_form_advanced"/>
+						<block id="$global||signup||signup_form_premium"/>
+					</blocks>
+				</field>
+				<field type="block" package="2">
+					<value type="htaccess"/>
+					<title>
+						<english>Profile options</english>
+						<russian>Опции профиля</russian>
+					</title>
+					<hint>
+						<english>
+							Profile edit block parameters allow you to configure email change confirmation, set which fields are required.
+							This theme supports several variations of profile edit block, in order to switch between them you should change block ID in .htaccess file in the following rules:
+							[kt|br]
+							RewriteRule ^edit-profile/$ /index.php?mode=async&amp;function=get_block&amp;block_id=[kt|b]%BLOCK_ID%[/kt|b]&amp;global=true&amp;action=change_profile
+							[kt|br]
+							RewriteRule ^change-password/$ /index.php?mode=async&amp;function=get_block&amp;block_id=[kt|b]%BLOCK_ID%[/kt|b]&amp;global=true&amp;action=change_pass
+							[kt|br]
+							RewriteRule ^change-email/$ /index.php?mode=async&amp;function=get_block&amp;block_id=[kt|b]%BLOCK_ID%[/kt|b]&amp;global=true&amp;action=change_email
+							[kt|br]
+							- [kt|b]member_profile_edit_edit_profile_forms_simple[/kt|b]: simple profile edit form, only minimum options are supported;
+							[kt|br]
+							- [kt|b]member_profile_edit_edit_profile_forms_advanced[/kt|b]: advanced profile edit form used by default, where users can tell more details about them.
+						</english>
+						<russian>
+							Параметры блока редактирования профиля позволяют настроить подтверждение смены email, установить обязательные к заполнению поля.
+							Данная тема поддерживает несколько вариаций блоков редактирования профиля, для переключения которых необходимо изменить ID блока в файле .htaccess в данных правилах:
+							[kt|br]
+							RewriteRule ^edit-profile/$ /index.php?mode=async&amp;function=get_block&amp;block_id=[kt|b]%BLOCK_ID%[/kt|b]&amp;global=true&amp;action=change_profile
+							[kt|br]
+							RewriteRule ^change-password/$ /index.php?mode=async&amp;function=get_block&amp;block_id=[kt|b]%BLOCK_ID%[/kt|b]&amp;global=true&amp;action=change_pass
+							[kt|br]
+							RewriteRule ^change-email/$ /index.php?mode=async&amp;function=get_block&amp;block_id=[kt|b]%BLOCK_ID%[/kt|b]&amp;global=true&amp;action=change_email
+							[kt|br]
+							- [kt|b]member_profile_edit_edit_profile_forms_simple[/kt|b]: простая форма смены профиля, поддерживает лишь базовые поля;
+							[kt|br]
+							- [kt|b]member_profile_edit_edit_profile_forms_advanced[/kt|b]: сложная форма смены профиля по умолчанию, где пользователь может также указать больше данных о себе.
+						</russian>
+					</hint>
+					<blocks>
+						<block id="$global||member_profile_edit||edit_profile_forms_simple"/>
+						<block id="$global||member_profile_edit||edit_profile_forms_advanced"/>
+					</blocks>
+				</field>
+				<field type="block" package="3">
+					<title>
+						<english>Videos options</english>
+						<russian>Опции видео</russian>
+					</title>
+					<hint>
+						<english>video edit block parameters allow you to set which fields are required, enable captcha protection, allow adding embed codes, configure whether new videos are visible on site automatically or require administator's approval</english>
+						<russian>параметры блока редактирования видео позволяют установить обязательные к заполнению поля, включить защиту от автосабмита, разрешить добавление embed кодов, настроить, появляются ли видео на сайте сразу после обработки или администратору требуется активировать их вручную</russian>
+					</hint>
+					<blocks>
+						<block id="member_profile_my||video_edit||video_edit"/>
+					</blocks>
+				</field>
+				<field type="block" package="4">
+					<title>
+						<english>Albums options</english>
+						<russian>Опции альбомов</russian>
+					</title>
+					<hint>
+						<english>album edit block parameters allow you to set which fields are required, enable captcha protection, configure whether new albums are visible on site automatically or require administator's approval</english>
+						<russian>параметры блока редактирования альбомов позволяют установить обязательные к заполнению поля, включить защиту от автосабмита, настроить, появляются ли альбомы на сайте сразу после обработки или администратору требуется активировать их вручную</russian>
+					</hint>
+					<blocks>
+						<block id="member_profile_my||album_edit||album_edit"/>
+					</blocks>
+				</field>
+				<field type="block" package="2">
+					<value type="htaccess"/>
+					<title>
+						<english>Playlists options</english>
+						<russian>Опции плэйлистов</russian>
+					</title>
+					<hint>
+						<english>playlist edit block parameters allow you to set which fields are required, configure whether new playlists are visible on site automatically or require administator's approval</english>
+						<russian>параметры блока редактирования плэйлиста позволяют установить обязательные к заполнению поля, настроить, появляются ли плэйлисты на сайте сразу после создания или администратору требуется активировать их вручную</russian>
+					</hint>
+					<blocks>
+						<block id="$global||playlist_edit||edit_playlist_form"/>
+					</blocks>
+				</field>
+				<field type="block" package="4">
+					<value type="htaccess"/>
+					<title>
+						<english>Channels options</english>
+						<russian>Опции каналов</russian>
+					</title>
+					<hint>
+						<english>channel edit block parameters allow you to set which fields are required</english>
+						<russian>параметры блока редактирования канала позволяют установить обязательные к заполнению поля</russian>
+					</hint>
+					<blocks>
+						<block id="$global||dvd_edit||edit_channel_form"/>
+					</blocks>
+				</field>
+			</fields>
+		</section>
+	</sections>
+</theme>

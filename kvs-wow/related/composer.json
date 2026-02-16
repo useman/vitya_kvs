@@ -1,0 +1,12 @@
+{
+    "name": "vagrant/related",
+    "autoload": {
+        "psr-4": {
+            "Vagrant\\Related\\": "src/"
+        }
+    },
+    "require": {
+        "jaybizzle/crawler-detect": "^1.2",
+        "mlocati/ip-lib": "^1.18"
+    }
+}
